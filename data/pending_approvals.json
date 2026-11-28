@@ -17738,7 +17738,8 @@
     "confidence": 83,
     "detected_teams": "Manchester United vs Brentford",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw12_MarshsyYT_112",
@@ -17764,7 +17765,8 @@
     "confidence": 94,
     "detected_teams": "Brighton & Hove Albion vs Newcastle United",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw12_MarshsyYT_111",
@@ -17790,7 +17792,8 @@
     "confidence": 88,
     "detected_teams": "Arsenal vs Manchester City",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw12_ThegrandtravelNerd_116",
@@ -17819,7 +17822,8 @@
     "confidence": 96,
     "detected_teams": "Ipswich Town vs Aston Villa",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw12_Jovanij3k_112",
