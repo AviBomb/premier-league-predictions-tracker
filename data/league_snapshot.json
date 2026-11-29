@@ -3,29 +3,56 @@
     {
       "team": "Arsenal",
       "logo": "https://resources.premierleague.com/premierleague/badges/70/t3.png",
-      "played": 11,
+      "played": 12,
       "won": 9,
-      "drawn": 1,
+      "drawn": 2,
       "lost": 1,
-      "gf": 17,
-      "ga": 7,
+      "gf": 19,
+      "ga": 9,
       "form": [
         "W",
         "W",
         "W",
-        "W",
+        "D",
         "D"
       ],
       "next": {
-        "opponent": "Manchester City",
-        "logo": "https://resources.premierleague.com/premierleague/badges/70/t43.png",
-        "venue": "H",
-        "kickoff": "2026-11-29T16:30:00Z",
-        "gw": 12
+        "opponent": "Brentford",
+        "logo": "https://resources.premierleague.com/premierleague/badges/70/t94.png",
+        "venue": "A",
+        "kickoff": "2026-12-02T20:15:00Z",
+        "gw": 13
       },
       "gd": 10,
-      "points": 28,
+      "points": 29,
       "position": 1
+    },
+    {
+      "team": "Manchester City",
+      "logo": "https://resources.premierleague.com/premierleague/badges/70/t43.png",
+      "played": 12,
+      "won": 7,
+      "drawn": 2,
+      "lost": 3,
+      "gf": 24,
+      "ga": 16,
+      "form": [
+        "L",
+        "L",
+        "L",
+        "D",
+        "D"
+      ],
+      "next": {
+        "opponent": "Leeds United",
+        "logo": "https://resources.premierleague.com/premierleague/badges/70/t2.png",
+        "venue": "H",
+        "kickoff": "2026-12-02T19:30:00Z",
+        "gw": 13
+      },
+      "gd": 8,
+      "points": 23,
+      "position": 2
     },
     {
       "team": "Brighton & Hove Albion",
@@ -51,33 +78,6 @@
         "gw": 13
       },
       "gd": 16,
-      "points": 22,
-      "position": 2
-    },
-    {
-      "team": "Manchester City",
-      "logo": "https://resources.premierleague.com/premierleague/badges/70/t43.png",
-      "played": 11,
-      "won": 7,
-      "drawn": 1,
-      "lost": 3,
-      "gf": 22,
-      "ga": 14,
-      "form": [
-        "W",
-        "L",
-        "L",
-        "L",
-        "D"
-      ],
-      "next": {
-        "opponent": "Arsenal",
-        "logo": "https://resources.premierleague.com/premierleague/badges/70/t3.png",
-        "venue": "A",
-        "kickoff": "2026-11-29T16:30:00Z",
-        "gw": 12
-      },
-      "gd": 8,
       "points": 22,
       "position": 3
     },
@@ -542,22 +542,157 @@
     }
   ],
   "predictions": {
-    "gw": 12,
+    "gw": 13,
     "matches": [
       {
-        "id": 111,
-        "home": "Arsenal",
-        "away": "Manchester City",
-        "home_logo": "https://resources.premierleague.com/premierleague/badges/70/t3.png",
-        "away_logo": "https://resources.premierleague.com/premierleague/badges/70/t43.png",
-        "kickoff": "2026-11-29T16:30:00Z",
+        "id": 125,
+        "home": "Coventry City",
+        "away": "Ipswich Town",
+        "home_logo": "https://resources.premierleague.com/premierleague/badges/70/t9.png",
+        "away_logo": "https://resources.premierleague.com/premierleague/badges/70/t40.png",
+        "kickoff": "2026-12-01T20:00:00Z",
+        "pred_home": 2,
+        "pred_away": 1,
+        "xg_home": 1.71,
+        "xg_away": 1.62,
+        "p_home": 41,
+        "p_draw": 23,
+        "p_away": 37
+      },
+      {
+        "id": 124,
+        "home": "Chelsea",
+        "away": "Crystal Palace",
+        "home_logo": "https://resources.premierleague.com/premierleague/badges/70/t8.png",
+        "away_logo": "https://resources.premierleague.com/premierleague/badges/70/t31.png",
+        "kickoff": "2026-12-02T19:30:00Z",
+        "pred_home": 2,
+        "pred_away": 1,
+        "xg_home": 2.97,
+        "xg_away": 1.37,
+        "p_home": 70,
+        "p_draw": 15,
+        "p_away": 15
+      },
+      {
+        "id": 126,
+        "home": "Hull City",
+        "away": "Nottingham Forest",
+        "home_logo": "https://resources.premierleague.com/premierleague/badges/70/t88.png",
+        "away_logo": "https://resources.premierleague.com/premierleague/badges/70/t17.png",
+        "kickoff": "2026-12-02T19:30:00Z",
         "pred_home": 1,
         "pred_away": 0,
-        "xg_home": 1.58,
-        "xg_away": 1.0,
-        "p_home": 51,
+        "xg_home": 1.53,
+        "xg_away": 0.83,
+        "p_home": 54,
+        "p_draw": 26,
+        "p_away": 20
+      },
+      {
+        "id": 127,
+        "home": "Liverpool",
+        "away": "Sunderland",
+        "home_logo": "https://resources.premierleague.com/premierleague/badges/70/t14.png",
+        "away_logo": "https://resources.premierleague.com/premierleague/badges/70/t56.png",
+        "kickoff": "2026-12-02T19:30:00Z",
+        "pred_home": 1,
+        "pred_away": 0,
+        "xg_home": 1.87,
+        "xg_away": 0.59,
+        "p_home": 68,
+        "p_draw": 21,
+        "p_away": 11
+      },
+      {
+        "id": 128,
+        "home": "Manchester City",
+        "away": "Leeds United",
+        "home_logo": "https://resources.premierleague.com/premierleague/badges/70/t43.png",
+        "away_logo": "https://resources.premierleague.com/premierleague/badges/70/t2.png",
+        "kickoff": "2026-12-02T19:30:00Z",
+        "pred_home": 1,
+        "pred_away": 0,
+        "xg_home": 1.37,
+        "xg_away": 1.2,
+        "p_home": 41,
+        "p_draw": 26,
+        "p_away": 33
+      },
+      {
+        "id": 121,
+        "home": "Aston Villa",
+        "away": "Everton",
+        "home_logo": "https://resources.premierleague.com/premierleague/badges/70/t7.png",
+        "away_logo": "https://resources.premierleague.com/premierleague/badges/70/t11.png",
+        "kickoff": "2026-12-02T20:15:00Z",
+        "pred_home": 1,
+        "pred_away": 0,
+        "xg_home": 1.4,
+        "xg_away": 1.13,
+        "p_home": 43,
+        "p_draw": 27,
+        "p_away": 30
+      },
+      {
+        "id": 122,
+        "home": "AFC Bournemouth",
+        "away": "Brighton & Hove Albion",
+        "home_logo": "https://resources.premierleague.com/premierleague/badges/70/t91.png",
+        "away_logo": "https://resources.premierleague.com/premierleague/badges/70/t36.png",
+        "kickoff": "2026-12-02T20:15:00Z",
+        "pred_home": 1,
+        "pred_away": 2,
+        "xg_home": 1.27,
+        "xg_away": 1.58,
+        "p_home": 31,
         "p_draw": 25,
-        "p_away": 24
+        "p_away": 45
+      },
+      {
+        "id": 123,
+        "home": "Brentford",
+        "away": "Arsenal",
+        "home_logo": "https://resources.premierleague.com/premierleague/badges/70/t94.png",
+        "away_logo": "https://resources.premierleague.com/premierleague/badges/70/t3.png",
+        "kickoff": "2026-12-02T20:15:00Z",
+        "pred_home": 1,
+        "pred_away": 0,
+        "xg_home": 1.37,
+        "xg_away": 1.02,
+        "p_home": 45,
+        "p_draw": 27,
+        "p_away": 28
+      },
+      {
+        "id": 129,
+        "home": "Newcastle United",
+        "away": "Manchester United",
+        "home_logo": "https://resources.premierleague.com/premierleague/badges/70/t4.png",
+        "away_logo": "https://resources.premierleague.com/premierleague/badges/70/t1.png",
+        "kickoff": "2026-12-02T20:15:00Z",
+        "pred_home": 2,
+        "pred_away": 1,
+        "xg_home": 2.16,
+        "xg_away": 1.14,
+        "p_home": 61,
+        "p_draw": 20,
+        "p_away": 19
+      },
+      {
+        "id": 130,
+        "home": "Tottenham Hotspur",
+        "away": "Fulham",
+        "home_logo": "https://resources.premierleague.com/premierleague/badges/70/t6.png",
+        "away_logo": "https://resources.premierleague.com/premierleague/badges/70/t54.png",
+        "kickoff": "2026-12-03T20:00:00Z",
+        "pred_home": 1,
+        "pred_away": 0,
+        "xg_home": 1.28,
+        "xg_away": 0.74,
+        "p_home": 49,
+        "p_draw": 29,
+        "p_away": 22
       }
     ]
   },
@@ -605,7 +740,7 @@
     "points": 67,
     "exacts": 7,
     "outcomes": 46,
-    "matches": 119,
+    "matches": 120,
     "gws": [
       {
         "gw": 1,
@@ -700,7 +835,7 @@
         "points": 4,
         "exacts": 0,
         "outcomes": 4,
-        "matches": 9,
+        "matches": 10,
         "backtest": false
       }
     ]
