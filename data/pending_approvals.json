@@ -18506,9 +18506,9 @@
     "admin_corrected": true
   },
   {
-    "id": "cand_gw12_Subsausage2567_111",
+    "id": "cand_gw12_FATBEX_111",
     "gameweek": 12,
-    "author": "@Sub_sausage2567",
+    "author": "@FAT_BEX",
     "comment_id": "UgybroFotpCRcT03l1t4AaABAg",
     "published_at": "2026-11-27T15:41:07Z",
     "raw_line": "Arsenal 3 Manchester 1",
@@ -18531,8 +18531,7 @@
     "confidence": 91,
     "detected_teams": "Arsenal vs Manchester City",
     "reason": "typo",
-    "status": "approved",
-    "admin_corrected": true
+    "status": "pending"
   },
   {
     "id": "cand_gw12_IRS17_115",
