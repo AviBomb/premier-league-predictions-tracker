@@ -18676,5 +18676,24 @@
     "reason": "unusual score",
     "status": "rejected",
     "admin_corrected": true
+  },
+  {
+    "id": "cand_gw13_andrewlineham5670_122",
+    "gameweek": 13,
+    "author": "@andrewlineham5670",
+    "comment_id": "UgwT1_YK7E6QWLiDZ3x4AaABAg",
+    "published_at": "2026-08-22T02:15:32Z",
+    "raw_line": "My predictions game week 1         Man united 4 hull city 1                Everton 1 Crystal Palace 1           Forest 3 Leeds 1                            Ipswich 0 Sunderland 2               Newcastle 1 Liverpool 3             Brentford 1 Tottenham 2              Man City 1 Bournemouth 1         Brighton 1 Aston Villa 2              Fulham 0 Chelsea 1                     Was late with predictions so left out arsenal",
+    "full_comment": "My predictions game week 1         Man united 4 hull city 1                Everton 1 Crystal Palace 1           Forest 3 Leeds 1                            Ipswich 0 Sunderland 2               Newcastle 1 Liverpool 3             Brentford 1 Tottenham 2              Man City 1 Bournemouth 1         Brighton 1 Aston Villa 2              Fulham 0 Chelsea 1                     Was late with predictions so left out arsenal",
+    "other_predictions": {},
+    "fixture_id": 122,
+    "home_team": "AFC Bournemouth",
+    "away_team": "Brighton & Hove Albion",
+    "pred_home": 1,
+    "pred_away": 1,
+    "confidence": 100,
+    "detected_teams": "AFC Bournemouth vs Brighton & Hove Albion",
+    "reason": "typo",
+    "status": "pending"
   }
 ]
