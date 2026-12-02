@@ -6888,10 +6888,19 @@
     "@optterapp": {
       "126": {
         "status": "rejected",
-        "timestamp": "2026-12-02T19:08:11.265Z",
+        "timestamp": "2026-12-02T19:08:17.870Z",
         "by": "av***b@gmail.com",
+        "batch": "user-2026-12-02T19:08:17.870Z",
         "pred_home": 2,
         "pred_away": 0
+      },
+      "130": {
+        "status": "rejected",
+        "timestamp": "2026-12-02T19:08:17.870Z",
+        "by": "av***b@gmail.com",
+        "batch": "user-2026-12-02T19:08:17.870Z",
+        "pred_home": 2,
+        "pred_away": 1
       }
     }
   }
