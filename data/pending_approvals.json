@@ -18703,7 +18703,8 @@
     "confidence": 98,
     "detected_teams": "AFC Bournemouth vs Brighton & Hove Albion",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw13_DaleongL_130",
@@ -18727,12 +18728,13 @@
     "fixture_id": 130,
     "home_team": "Tottenham Hotspur",
     "away_team": "Fulham",
-    "pred_home": 0,
-    "pred_away": 2,
+    "pred_home": 2,
+    "pred_away": 0,
     "confidence": 60,
     "detected_teams": "Fulham vs Tottenham Hotspur",
     "reason": "prose",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw13_Activegamer04_122",
@@ -18761,7 +18763,8 @@
     "confidence": 100,
     "detected_teams": "AFC Bournemouth vs Brighton & Hove Albion",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw13_Ppky2_126",
@@ -18789,7 +18792,8 @@
     "confidence": 83,
     "detected_teams": "Hull City vs Nottingham Forest",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw13_razza119_124",
@@ -18818,7 +18822,8 @@
     "confidence": 75,
     "detected_teams": "Chelsea vs Crystal Palace",
     "reason": "extra word",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw13_bingoper4844_122",
@@ -18847,7 +18852,8 @@
     "confidence": 100,
     "detected_teams": "AFC Bournemouth vs Brighton & Hove Albion",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw13_thandomthembu1216_129",
@@ -18876,7 +18882,8 @@
     "confidence": 83,
     "detected_teams": "Newcastle United vs Manchester United",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw13_Gullpatron_122",
@@ -18905,7 +18912,8 @@
     "confidence": 100,
     "detected_teams": "AFC Bournemouth vs Brighton & Hove Albion",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw13_nohadayle_129",
@@ -18934,7 +18942,8 @@
     "confidence": 96,
     "detected_teams": "Newcastle United vs Manchester United",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw13_nickpro2899_122",
@@ -18963,7 +18972,8 @@
     "confidence": 98,
     "detected_teams": "AFC Bournemouth vs Brighton & Hove Albion",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw13_archiewells15_125",
@@ -18992,7 +19002,8 @@
     "confidence": 88,
     "detected_teams": "Coventry City vs Ipswich Town",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw13_JSongy3s_125",
@@ -19019,7 +19030,8 @@
     "confidence": 97,
     "detected_teams": "Coventry City vs Ipswich Town",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw13_JSongy3s_123",
@@ -19046,7 +19058,8 @@
     "confidence": 94,
     "detected_teams": "Arsenal vs Brentford",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw13_JSongy3s_130",
@@ -19073,7 +19086,8 @@
     "confidence": 90,
     "detected_teams": "Tottenham Hotspur vs Fulham",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw13_NZCOYSSPURS_127",
@@ -19102,7 +19116,8 @@
     "confidence": 75,
     "detected_teams": "Liverpool vs Sunderland",
     "reason": "extra word",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw13_sazhaxeramezha449_121",
@@ -19121,7 +19136,8 @@
     "confidence": 60,
     "detected_teams": "Aston Villa vs Everton",
     "reason": "prose",
-    "status": "pending"
+    "status": "rejected",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw13_williamkirksey1669_124",
@@ -19149,7 +19165,8 @@
     "confidence": 96,
     "detected_teams": "Chelsea vs Crystal Palace",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw13_williamkirksey1669_129",
@@ -19177,7 +19194,8 @@
     "confidence": 100,
     "detected_teams": "Newcastle United vs Manchester United",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw13_natgames2207_122",
@@ -19206,7 +19224,8 @@
     "confidence": 97,
     "detected_teams": "AFC Bournemouth vs Brighton & Hove Albion",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw13_charlienotcharles4137_125",
@@ -19235,7 +19254,8 @@
     "confidence": 97,
     "detected_teams": "Coventry City vs Ipswich Town",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw13_MakuBagef3g_121",
@@ -19264,7 +19284,8 @@
     "confidence": 98,
     "detected_teams": "Aston Villa vs Everton",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw13_optterapp_126",
@@ -19283,7 +19304,8 @@
     "confidence": 91,
     "detected_teams": "Hull City vs Nottingham Forest",
     "reason": "typo",
-    "status": "pending"
+    "status": "rejected",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw13_optterapp_130",
@@ -19302,7 +19324,8 @@
     "confidence": 77,
     "detected_teams": "Tottenham Hotspur vs Fulham",
     "reason": "typo",
-    "status": "pending"
+    "status": "rejected",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw13_Stonix737_125",
@@ -19331,7 +19354,8 @@
     "confidence": 96,
     "detected_teams": "Coventry City vs Ipswich Town",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw13_rupamaditya0_122",
@@ -19360,7 +19384,8 @@
     "confidence": 95,
     "detected_teams": "AFC Bournemouth vs Brighton & Hove Albion",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw13_LurDurr_125",
@@ -19389,7 +19414,8 @@
     "confidence": 96,
     "detected_teams": "Coventry City vs Ipswich Town",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw13_Haybalez_125",
@@ -19418,7 +19444,8 @@
     "confidence": 93,
     "detected_teams": "Coventry City vs Ipswich Town",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw13_DinotheDOG2_125",
@@ -19447,7 +19474,8 @@
     "confidence": 93,
     "detected_teams": "Coventry City vs Ipswich Town",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw13_honxgames_122",
@@ -19476,7 +19504,8 @@
     "confidence": 87,
     "detected_teams": "AFC Bournemouth vs Brighton & Hove Albion",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw13_CosminsssAlex_125",
@@ -19505,7 +19534,8 @@
     "confidence": 93,
     "detected_teams": "Coventry City vs Ipswich Town",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw13_eliashaugenberg5879_122",
@@ -19534,7 +19564,8 @@
     "confidence": 93,
     "detected_teams": "AFC Bournemouth vs Brighton & Hove Albion",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw13_Mwangij6g_127",
@@ -19562,7 +19593,8 @@
     "confidence": 97,
     "detected_teams": "Liverpool vs Sunderland",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw13_Nathan0403_125",
@@ -19590,7 +19622,8 @@
     "confidence": 97,
     "detected_teams": "Coventry City vs Ipswich Town",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw13_missleafeatheleafeon2593_125",
@@ -19616,7 +19649,8 @@
     "confidence": 60,
     "detected_teams": "Coventry City vs Ipswich Town",
     "reason": "prose",
-    "status": "pending"
+    "status": "rejected",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw13_missleafeatheleafeon2593_124",
@@ -19642,7 +19676,8 @@
     "confidence": 50,
     "detected_teams": "Crystal Palace vs Chelsea",
     "reason": "unusual score",
-    "status": "pending"
+    "status": "rejected",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw13_missleafeatheleafeon2593_129",
@@ -19668,7 +19703,8 @@
     "confidence": 50,
     "detected_teams": "Manchester United vs Newcastle United",
     "reason": "unusual score",
-    "status": "pending"
+    "status": "rejected",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw13_missleafeatheleafeon2593_130",
@@ -19694,6 +19730,7 @@
     "confidence": 60,
     "detected_teams": "Tottenham Hotspur vs Fulham",
     "reason": "prose",
-    "status": "pending"
+    "status": "rejected",
+    "admin_corrected": true
   }
 ]
