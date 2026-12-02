@@ -26,7 +26,7 @@
     "10": "https://www.youtube.com/watch?v=vRUw_8DCdgQ",
     "11": "https://www.youtube.com/watch?v=9ITwWC8BZAE",
     "12": "https://www.youtube.com/watch?v=9kQz5r_X_98",
-    "13": "https://youtu.be/QcAipxdYWTw?si=SXKpVllRSOD_vz2q"
+    "13": "https://www.youtube.com/watch?v=QcAipxdYWTw"
   },
   "team_aliases": {
     "Arsenal": [
@@ -4923,12 +4923,18 @@
           "status": "UPCOMING"
         }
       ],
-      "video_url": "https://youtu.be/QcAipxdYWTw?si=SXKpVllRSOD_vz2q",
+      "video_url": "https://www.youtube.com/watch?v=QcAipxdYWTw",
       "use_live_fpl_api": true
     }
   },
   "cloud_sync_worker_url": "https://pl-tracker-sync.theirishguy-pl.workers.dev",
   "audit_log": [
+    {
+      "at": "2026-12-02T04:22:20.737Z",
+      "by": "av***b@gmail.com",
+      "action": "Set the live gameweek",
+      "detail": "Gameweek 13"
+    },
     {
       "at": "2026-12-02T03:58:06.035Z",
       "by": "av***b@gmail.com",
