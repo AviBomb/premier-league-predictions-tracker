@@ -409,6 +409,88 @@
       "pred_home": 1
     }
   },
+  "14": {
+    "131": {
+      "away": "Crystal Palace",
+      "backtest": false,
+      "home": "Aston Villa",
+      "kickoff": "2026-12-05T15:00:00Z",
+      "pred_away": 1,
+      "pred_home": 2
+    },
+    "132": {
+      "away": "Hull City",
+      "backtest": false,
+      "home": "AFC Bournemouth",
+      "kickoff": "2026-12-05T15:00:00Z",
+      "pred_away": 0,
+      "pred_home": 1
+    },
+    "133": {
+      "away": "Manchester City",
+      "backtest": false,
+      "home": "Brentford",
+      "kickoff": "2026-12-05T20:00:00Z",
+      "pred_away": 1,
+      "pred_home": 2
+    },
+    "134": {
+      "away": "Liverpool",
+      "backtest": false,
+      "home": "Chelsea",
+      "kickoff": "2026-12-05T12:30:00Z",
+      "pred_away": 2,
+      "pred_home": 1
+    },
+    "135": {
+      "away": "Fulham",
+      "backtest": false,
+      "home": "Everton",
+      "kickoff": "2026-12-06T14:00:00Z",
+      "pred_away": 0,
+      "pred_home": 1
+    },
+    "136": {
+      "away": "Ipswich Town",
+      "backtest": false,
+      "home": "Leeds United",
+      "kickoff": "2026-12-05T15:00:00Z",
+      "pred_away": 0,
+      "pred_home": 1
+    },
+    "137": {
+      "away": "Coventry City",
+      "backtest": false,
+      "home": "Manchester United",
+      "kickoff": "2026-12-05T15:00:00Z",
+      "pred_away": 1,
+      "pred_home": 2
+    },
+    "138": {
+      "away": "Sunderland",
+      "backtest": false,
+      "home": "Newcastle United",
+      "kickoff": "2026-12-06T14:00:00Z",
+      "pred_away": 0,
+      "pred_home": 1
+    },
+    "139": {
+      "away": "Brighton & Hove Albion",
+      "backtest": false,
+      "home": "Nottingham Forest",
+      "kickoff": "2026-12-05T17:30:00Z",
+      "pred_away": 1,
+      "pred_home": 0
+    },
+    "140": {
+      "away": "Arsenal",
+      "backtest": false,
+      "home": "Tottenham Hotspur",
+      "kickoff": "2026-12-06T16:30:00Z",
+      "pred_away": 1,
+      "pred_home": 0
+    }
+  },
   "2": {
     "11": {
       "away": "Manchester City",
