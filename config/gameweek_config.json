@@ -5070,7 +5070,7 @@
           "away": "Liverpool",
           "home_logo": "https://resources.premierleague.com/premierleague/badges/70/t8.png",
           "away_logo": "https://resources.premierleague.com/premierleague/badges/70/t14.png",
-          "home_act": 1,
+          "home_act": 3,
           "away_act": 0,
           "home_goals": [
             {
@@ -5078,17 +5078,28 @@
               "scorer": "Moisés Caicedo",
               "assist": "Pedro Neto",
               "type": "G"
+            },
+            {
+              "minute": "82'",
+              "scorer": "Emmanuel Emegha",
+              "assist": null,
+              "type": "G"
+            },
+            {
+              "minute": "87'",
+              "scorer": "Estêvão",
+              "assist": "Moisés Caicedo",
+              "type": "G"
             }
           ],
           "away_goals": [],
-          "home_goals_summary": "Moisés Caicedo 17' (assist: Pedro Neto)",
+          "home_goals_summary": "Moisés Caicedo 17' (assist: Pedro Neto), Emmanuel Emegha 82', Estêvão 87' (assist: Moisés Caicedo)",
           "away_goals_summary": "",
           "kickoff": "2026-12-05T12:30:00Z",
-          "finished": false,
+          "finished": true,
           "started": true,
-          "minutes": 65,
-          "status": "ONGOING",
-          "clock": "66'"
+          "minutes": 90,
+          "status": "FT"
         },
         {
           "id": 131,
@@ -5096,17 +5107,55 @@
           "away": "Crystal Palace",
           "home_logo": "https://resources.premierleague.com/premierleague/badges/70/t7.png",
           "away_logo": "https://resources.premierleague.com/premierleague/badges/70/t31.png",
-          "home_act": 0,
-          "away_act": 0,
-          "home_goals": [],
-          "away_goals": [],
-          "home_goals_summary": "",
-          "away_goals_summary": "",
+          "home_act": 3,
+          "away_act": 3,
+          "home_goals": [
+            {
+              "minute": "79'",
+              "scorer": "Alysson",
+              "assist": null,
+              "type": "G"
+            },
+            {
+              "minute": "84'",
+              "scorer": "Brian Madjo",
+              "assist": "Ibrahim Mbaye",
+              "type": "G"
+            },
+            {
+              "minute": "90+5'",
+              "scorer": "Ibrahim Mbaye",
+              "assist": null,
+              "type": "G"
+            }
+          ],
+          "away_goals": [
+            {
+              "minute": "13'",
+              "scorer": "Jean-Philippe Mateta",
+              "assist": "Axel Disasi",
+              "type": "G"
+            },
+            {
+              "minute": "35'",
+              "scorer": "Yéremy Pino",
+              "assist": "Darío Osorio",
+              "type": "G"
+            },
+            {
+              "minute": "42'",
+              "scorer": "Jean-Philippe Mateta",
+              "assist": "Yéremy Pino",
+              "type": "G"
+            }
+          ],
+          "home_goals_summary": "Alysson 79', Brian Madjo 84' (assist: Ibrahim Mbaye), Ibrahim Mbaye 90+5'",
+          "away_goals_summary": "Jean-Philippe Mateta 13' (assist: Axel Disasi), Yéremy Pino 35' (assist: Darío Osorio), Jean-Philippe Mateta 42' (assist: Yéremy Pino)",
           "kickoff": "2026-12-05T15:00:00Z",
-          "finished": false,
-          "started": false,
-          "minutes": 0,
-          "status": "UPCOMING"
+          "finished": true,
+          "started": true,
+          "minutes": 90,
+          "status": "FT"
         },
         {
           "id": 132,
@@ -5114,17 +5163,30 @@
           "away": "Hull City",
           "home_logo": "https://resources.premierleague.com/premierleague/badges/70/t91.png",
           "away_logo": "https://resources.premierleague.com/premierleague/badges/70/t88.png",
-          "home_act": null,
-          "away_act": null,
+          "home_act": 0,
+          "away_act": 2,
           "home_goals": [],
-          "away_goals": [],
+          "away_goals": [
+            {
+              "minute": "",
+              "scorer": "Belloumi",
+              "assist": null,
+              "type": "G"
+            },
+            {
+              "minute": "",
+              "scorer": "Gourna-Douath",
+              "assist": null,
+              "type": "G"
+            }
+          ],
           "home_goals_summary": "",
-          "away_goals_summary": "",
+          "away_goals_summary": "Belloumi, Gourna-Douath",
           "kickoff": "2026-12-05T15:00:00Z",
-          "finished": false,
-          "started": false,
-          "minutes": 0,
-          "status": "UPCOMING"
+          "finished": true,
+          "started": true,
+          "minutes": 90,
+          "status": "FT"
         },
         {
           "id": 136,
@@ -5132,17 +5194,37 @@
           "away": "Ipswich Town",
           "home_logo": "https://resources.premierleague.com/premierleague/badges/70/t2.png",
           "away_logo": "https://resources.premierleague.com/premierleague/badges/70/t40.png",
-          "home_act": 0,
-          "away_act": 0,
-          "home_goals": [],
-          "away_goals": [],
-          "home_goals_summary": "",
-          "away_goals_summary": "",
+          "home_act": 2,
+          "away_act": 1,
+          "home_goals": [
+            {
+              "minute": "04'",
+              "scorer": "Dominic Calvert-Lewin",
+              "assist": "Nico Elvedi",
+              "type": "G"
+            },
+            {
+              "minute": "90+1'",
+              "scorer": "Dominic Calvert-Lewin",
+              "assist": "Lukas Nmecha",
+              "type": "G"
+            }
+          ],
+          "away_goals": [
+            {
+              "minute": "68'",
+              "scorer": "Florentino",
+              "assist": "Jack Clarke",
+              "type": "G"
+            }
+          ],
+          "home_goals_summary": "Dominic Calvert-Lewin 04' (assist: Nico Elvedi), Dominic Calvert-Lewin 90+1' (assist: Lukas Nmecha)",
+          "away_goals_summary": "Florentino 68' (assist: Jack Clarke)",
           "kickoff": "2026-12-05T15:00:00Z",
-          "finished": false,
-          "started": false,
-          "minutes": 0,
-          "status": "UPCOMING"
+          "finished": true,
+          "started": true,
+          "minutes": 90,
+          "status": "FT"
         },
         {
           "id": 137,
@@ -5150,17 +5232,43 @@
           "away": "Coventry City",
           "home_logo": "https://resources.premierleague.com/premierleague/badges/70/t1.png",
           "away_logo": "https://resources.premierleague.com/premierleague/badges/70/t9.png",
-          "home_act": 0,
-          "away_act": 0,
-          "home_goals": [],
-          "away_goals": [],
-          "home_goals_summary": "",
-          "away_goals_summary": "",
-          "kickoff": "2026-12-05T15:00:00Z",
-          "finished": false,
-          "started": false,
-          "minutes": 0,
-          "status": "UPCOMING"
+          "home_act": 3,
+          "away_act": 1,
+          "home_goals": [
+            {
+              "minute": "08'",
+              "scorer": "Matheus Cunha",
+              "assist": "Bruno Fernandes",
+              "type": "G"
+            },
+            {
+              "minute": "10'",
+              "scorer": "Matheus Cunha",
+              "assist": "Bruno Fernandes",
+              "type": "G"
+            },
+            {
+              "minute": "30'",
+              "scorer": "Bruno Fernandes",
+              "assist": "Diogo Dalot",
+              "type": "G"
+            }
+          ],
+          "away_goals": [
+            {
+              "minute": "53'",
+              "scorer": "Jack Rudoni",
+              "assist": null,
+              "type": "P"
+            }
+          ],
+          "home_goals_summary": "Matheus Cunha 08' (assist: Bruno Fernandes), Matheus Cunha 10' (assist: Bruno Fernandes), Bruno Fernandes 30' (assist: Diogo Dalot)",
+          "away_goals_summary": "Jack Rudoni 53' (P)",
+          "kickoff": "2026-12-05T16:35:00Z",
+          "finished": true,
+          "started": true,
+          "minutes": 90,
+          "status": "FT"
         },
         {
           "id": 139,
@@ -5168,17 +5276,18 @@
           "away": "Brighton & Hove Albion",
           "home_logo": "https://resources.premierleague.com/premierleague/badges/70/t17.png",
           "away_logo": "https://resources.premierleague.com/premierleague/badges/70/t36.png",
-          "home_act": null,
-          "away_act": null,
+          "home_act": 0,
+          "away_act": 0,
           "home_goals": [],
           "away_goals": [],
           "home_goals_summary": "",
           "away_goals_summary": "",
           "kickoff": "2026-12-05T17:30:00Z",
           "finished": false,
-          "started": false,
-          "minutes": 0,
-          "status": "UPCOMING"
+          "started": true,
+          "minutes": 87,
+          "status": "ONGOING",
+          "clock": "89'"
         },
         {
           "id": 133,
@@ -5186,8 +5295,8 @@
           "away": "Manchester City",
           "home_logo": "https://resources.premierleague.com/premierleague/badges/70/t94.png",
           "away_logo": "https://resources.premierleague.com/premierleague/badges/70/t43.png",
-          "home_act": null,
-          "away_act": null,
+          "home_act": 0,
+          "away_act": 0,
           "home_goals": [],
           "away_goals": [],
           "home_goals_summary": "",

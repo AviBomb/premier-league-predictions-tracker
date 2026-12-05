@@ -19760,7 +19760,8 @@
     "confidence": 95,
     "detected_teams": "Manchester United vs Coventry City",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw14_Akarii_132",
@@ -19788,7 +19789,8 @@
     "confidence": 98,
     "detected_teams": "AFC Bournemouth vs Hull City",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw14_Akarii_135",
@@ -19816,7 +19818,8 @@
     "confidence": 90,
     "detected_teams": "Everton vs Fulham",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw14_IAmRonny_140",
@@ -19845,7 +19848,8 @@
     "confidence": 60,
     "detected_teams": "Arsenal vs Tottenham Hotspur",
     "reason": "prose",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw14_andyw8025_133",
