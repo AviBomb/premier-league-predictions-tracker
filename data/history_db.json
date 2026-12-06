@@ -512499,8 +512499,8 @@
       "valid_matches_count": 6,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "outcome_scores": 1,
+      "total_points": 1,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "N/A",
@@ -512546,9 +512546,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -512643,7 +512643,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -512692,9 +512692,9 @@
       "matches_found": 10,
       "valid_matches_count": 6,
       "late_matches_count": 4,
-      "exact_scores": 0,
+      "exact_scores": 1,
       "outcome_scores": 1,
-      "total_points": 1,
+      "total_points": 4,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "3-0",
@@ -512740,9 +512740,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -512790,8 +512790,8 @@
       "valid_matches_count": 8,
       "late_matches_count": 0,
       "exact_scores": 1,
-      "outcome_scores": 3,
-      "total_points": 6,
+      "outcome_scores": 2,
+      "total_points": 5,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "N/A",
@@ -512837,9 +512837,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-3",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -512887,8 +512887,8 @@
       "valid_matches_count": 9,
       "late_matches_count": 1,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-1",
@@ -512934,9 +512934,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -512983,9 +512983,9 @@
       "matches_found": 9,
       "valid_matches_count": 9,
       "late_matches_count": 0,
-      "exact_scores": 1,
+      "exact_scores": 0,
       "outcome_scores": 2,
-      "total_points": 5,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "N/A",
@@ -513031,9 +513031,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "0-1",
-          "actual": "0-1",
-          "points": 3,
-          "result": "Exact",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -513081,8 +513081,8 @@
       "valid_matches_count": 9,
       "late_matches_count": 1,
       "exact_scores": 1,
-      "outcome_scores": 2,
-      "total_points": 5,
+      "outcome_scores": 3,
+      "total_points": 6,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-2",
@@ -513128,9 +513128,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -513225,7 +513225,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -513275,8 +513275,8 @@
       "valid_matches_count": 9,
       "late_matches_count": 1,
       "exact_scores": 1,
-      "outcome_scores": 1,
-      "total_points": 4,
+      "outcome_scores": 0,
+      "total_points": 3,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "0-3",
@@ -513322,9 +513322,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -513371,9 +513371,9 @@
       "matches_found": 10,
       "valid_matches_count": 9,
       "late_matches_count": 1,
-      "exact_scores": 0,
+      "exact_scores": 1,
       "outcome_scores": 2,
-      "total_points": 2,
+      "total_points": 5,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-3",
@@ -513419,9 +513419,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -513469,8 +513469,8 @@
       "valid_matches_count": 9,
       "late_matches_count": 1,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -513516,9 +513516,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -513566,8 +513566,8 @@
       "valid_matches_count": 9,
       "late_matches_count": 1,
       "exact_scores": 0,
-      "outcome_scores": 4,
-      "total_points": 4,
+      "outcome_scores": 3,
+      "total_points": 3,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-3",
@@ -513613,9 +513613,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "0-3",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -513663,8 +513663,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -513710,9 +513710,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-3",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -513807,7 +513807,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-0",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -513857,8 +513857,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 1,
-      "outcome_scores": 2,
-      "total_points": 5,
+      "outcome_scores": 1,
+      "total_points": 4,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -513904,9 +513904,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -514001,7 +514001,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -514051,8 +514051,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 1,
-      "total_points": 1,
+      "outcome_scores": 0,
+      "total_points": 0,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-3",
@@ -514098,9 +514098,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-3",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -514148,8 +514148,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 1,
-      "total_points": 1,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -514195,9 +514195,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -514245,8 +514245,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "outcome_scores": 1,
+      "total_points": 1,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -514292,9 +514292,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-4",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -514341,9 +514341,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 2,
+      "exact_scores": 1,
       "outcome_scores": 0,
-      "total_points": 6,
+      "total_points": 3,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-3",
@@ -514389,9 +514389,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "0-1",
-          "actual": "0-1",
-          "points": 3,
-          "result": "Exact",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -514438,9 +514438,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 1,
+      "exact_scores": 2,
       "outcome_scores": 1,
-      "total_points": 4,
+      "total_points": 7,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-2",
@@ -514486,9 +514486,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -514536,8 +514536,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 1,
-      "total_points": 1,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-4",
@@ -514583,9 +514583,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -514633,8 +514633,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "outcome_scores": 3,
+      "total_points": 3,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -514680,9 +514680,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -514777,7 +514777,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -514874,7 +514874,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -514923,9 +514923,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 1,
+      "exact_scores": 0,
       "outcome_scores": 1,
-      "total_points": 4,
+      "total_points": 1,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-1",
@@ -514971,9 +514971,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "0-1",
-          "actual": "0-1",
-          "points": 3,
-          "result": "Exact",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -515021,8 +515021,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 1,
-      "outcome_scores": 1,
-      "total_points": 4,
+      "outcome_scores": 0,
+      "total_points": 3,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-3",
@@ -515068,9 +515068,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-3",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -515118,8 +515118,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 4,
-      "total_points": 4,
+      "outcome_scores": 3,
+      "total_points": 3,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-2",
@@ -515165,9 +515165,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -515214,9 +515214,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
+      "exact_scores": 1,
       "outcome_scores": 2,
-      "total_points": 2,
+      "total_points": 5,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-1",
@@ -515262,9 +515262,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -515311,9 +515311,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 2,
+      "exact_scores": 1,
       "outcome_scores": 1,
-      "total_points": 7,
+      "total_points": 4,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-2",
@@ -515359,9 +515359,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "0-1",
-          "actual": "0-1",
-          "points": 3,
-          "result": "Exact",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -515456,7 +515456,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "3-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -515506,8 +515506,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "outcome_scores": 3,
+      "total_points": 3,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -515553,9 +515553,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -515603,8 +515603,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 4,
+      "total_points": 4,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -515650,9 +515650,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -515700,8 +515700,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "outcome_scores": 3,
+      "total_points": 3,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-1",
@@ -515747,9 +515747,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -515797,8 +515797,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 1,
-      "outcome_scores": 0,
-      "total_points": 3,
+      "outcome_scores": 1,
+      "total_points": 4,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-2",
@@ -515844,9 +515844,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -515894,8 +515894,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 5,
-      "total_points": 5,
+      "outcome_scores": 4,
+      "total_points": 4,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-1",
@@ -515941,9 +515941,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -515991,8 +515991,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 4,
+      "total_points": 4,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "0-2",
@@ -516038,9 +516038,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -516088,8 +516088,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "outcome_scores": 1,
+      "total_points": 1,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "0-1",
@@ -516135,9 +516135,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-3",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -516232,7 +516232,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -516281,9 +516281,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
+      "exact_scores": 1,
       "outcome_scores": 1,
-      "total_points": 1,
+      "total_points": 4,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-1",
@@ -516329,9 +516329,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -516379,8 +516379,8 @@
       "valid_matches_count": 9,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 1,
-      "total_points": 1,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-3",
@@ -516426,9 +516426,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -516475,9 +516475,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 1,
+      "exact_scores": 2,
       "outcome_scores": 1,
-      "total_points": 4,
+      "total_points": 7,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-2",
@@ -516523,9 +516523,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -516573,8 +516573,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 4,
+      "total_points": 4,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -516620,9 +516620,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -516717,7 +516717,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-0",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -516767,8 +516767,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 1,
-      "total_points": 1,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -516814,9 +516814,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -516864,8 +516864,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 1,
-      "outcome_scores": 2,
-      "total_points": 5,
+      "outcome_scores": 1,
+      "total_points": 4,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-2",
@@ -516911,9 +516911,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -516961,8 +516961,8 @@
       "valid_matches_count": 9,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 0,
-      "total_points": 0,
+      "outcome_scores": 1,
+      "total_points": 1,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-4",
@@ -517008,9 +517008,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "3-3",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -517058,8 +517058,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 4,
+      "total_points": 4,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-4",
@@ -517105,9 +517105,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "3-3",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -517155,8 +517155,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-3",
@@ -517202,9 +517202,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -517252,8 +517252,8 @@
       "valid_matches_count": 9,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 1,
-      "total_points": 1,
+      "outcome_scores": 0,
+      "total_points": 0,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-3",
@@ -517299,9 +517299,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-3",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -517349,8 +517349,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "0-2",
@@ -517396,9 +517396,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-3",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -517446,8 +517446,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "outcome_scores": 1,
+      "total_points": 1,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-3",
@@ -517493,9 +517493,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -517590,7 +517590,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -517640,8 +517640,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "outcome_scores": 3,
+      "total_points": 3,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-1",
@@ -517687,9 +517687,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -517784,7 +517784,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -517834,8 +517834,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-3",
@@ -517881,9 +517881,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -517978,7 +517978,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "3-0",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -518028,8 +518028,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 4,
-      "total_points": 4,
+      "outcome_scores": 3,
+      "total_points": 3,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-1",
@@ -518075,9 +518075,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -518125,8 +518125,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 1,
-      "outcome_scores": 3,
-      "total_points": 6,
+      "outcome_scores": 2,
+      "total_points": 5,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -518172,9 +518172,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -518222,8 +518222,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 4,
-      "total_points": 4,
+      "outcome_scores": 3,
+      "total_points": 3,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -518269,9 +518269,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -518319,8 +518319,8 @@
       "valid_matches_count": 9,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "outcome_scores": 1,
+      "total_points": 1,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-3",
@@ -518366,9 +518366,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -518416,8 +518416,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 1,
-      "outcome_scores": 2,
-      "total_points": 5,
+      "outcome_scores": 1,
+      "total_points": 4,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -518463,9 +518463,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "0-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -518513,8 +518513,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 1,
-      "outcome_scores": 2,
-      "total_points": 5,
+      "outcome_scores": 1,
+      "total_points": 4,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -518560,9 +518560,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "0-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -518609,9 +518609,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
+      "exact_scores": 1,
       "outcome_scores": 2,
-      "total_points": 2,
+      "total_points": 5,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -518657,9 +518657,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -518706,9 +518706,9 @@
       "matches_found": 9,
       "valid_matches_count": 9,
       "late_matches_count": 0,
-      "exact_scores": 0,
+      "exact_scores": 1,
       "outcome_scores": 2,
-      "total_points": 2,
+      "total_points": 5,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -518754,9 +518754,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -518851,7 +518851,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-0",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -518901,8 +518901,8 @@
       "valid_matches_count": 9,
       "late_matches_count": 0,
       "exact_scores": 1,
-      "outcome_scores": 0,
-      "total_points": 3,
+      "outcome_scores": 1,
+      "total_points": 4,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-3",
@@ -518948,9 +518948,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -519045,7 +519045,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -519142,7 +519142,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -519239,7 +519239,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "3-2",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -519336,7 +519336,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -519385,9 +519385,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
+      "exact_scores": 1,
       "outcome_scores": 1,
-      "total_points": 1,
+      "total_points": 4,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -519433,9 +519433,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -519482,9 +519482,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
+      "exact_scores": 1,
       "outcome_scores": 2,
-      "total_points": 2,
+      "total_points": 5,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -519530,9 +519530,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -519627,7 +519627,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -519676,9 +519676,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 1,
+      "exact_scores": 2,
       "outcome_scores": 1,
-      "total_points": 4,
+      "total_points": 7,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-1",
@@ -519724,9 +519724,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -519774,8 +519774,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-3",
@@ -519821,9 +519821,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -519870,9 +519870,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 1,
+      "exact_scores": 2,
       "outcome_scores": 0,
-      "total_points": 3,
+      "total_points": 6,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -519918,9 +519918,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -519968,8 +519968,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 1,
-      "total_points": 1,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -520015,9 +520015,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -520065,8 +520065,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 1,
-      "outcome_scores": 3,
-      "total_points": 6,
+      "outcome_scores": 2,
+      "total_points": 5,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-1",
@@ -520112,9 +520112,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -520209,7 +520209,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -520259,8 +520259,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "outcome_scores": 1,
+      "total_points": 1,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-3",
@@ -520306,9 +520306,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-3",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -520356,8 +520356,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-1",
@@ -520403,9 +520403,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -520453,8 +520453,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-1",
@@ -520500,9 +520500,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-3",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -520550,8 +520550,8 @@
       "valid_matches_count": 9,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-1",
@@ -520597,9 +520597,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-3",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -520647,8 +520647,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 5,
-      "total_points": 5,
+      "outcome_scores": 4,
+      "total_points": 4,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-3",
@@ -520694,9 +520694,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -520744,8 +520744,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "outcome_scores": 1,
+      "total_points": 1,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -520791,9 +520791,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -520841,8 +520841,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 4,
+      "total_points": 4,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-3",
@@ -520888,9 +520888,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -520985,7 +520985,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -521035,8 +521035,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "outcome_scores": 3,
+      "total_points": 3,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-1",
@@ -521082,9 +521082,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -521179,7 +521179,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -521229,8 +521229,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 1,
-      "total_points": 1,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "0-1",
@@ -521276,9 +521276,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -521326,8 +521326,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "outcome_scores": 1,
+      "total_points": 1,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -521373,9 +521373,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-4",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -521423,8 +521423,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "outcome_scores": 3,
+      "total_points": 3,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "0-2",
@@ -521470,9 +521470,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -521520,8 +521520,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -521567,9 +521567,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -521617,8 +521617,8 @@
       "valid_matches_count": 9,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-3",
@@ -521664,9 +521664,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-3",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -521714,8 +521714,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 4,
-      "total_points": 4,
+      "outcome_scores": 3,
+      "total_points": 3,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-3",
@@ -521761,9 +521761,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-3",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -521811,8 +521811,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 1,
-      "outcome_scores": 2,
-      "total_points": 5,
+      "outcome_scores": 1,
+      "total_points": 4,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -521858,9 +521858,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -521908,8 +521908,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-3",
@@ -521955,9 +521955,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "0-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -522004,9 +522004,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
+      "exact_scores": 1,
       "outcome_scores": 2,
-      "total_points": 2,
+      "total_points": 5,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-2",
@@ -522052,9 +522052,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -522102,8 +522102,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-1",
@@ -522149,9 +522149,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -522199,8 +522199,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "outcome_scores": 3,
+      "total_points": 3,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -522246,9 +522246,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -522295,9 +522295,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
+      "exact_scores": 1,
       "outcome_scores": 3,
-      "total_points": 3,
+      "total_points": 6,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-2",
@@ -522343,9 +522343,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -522392,9 +522392,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
+      "exact_scores": 1,
       "outcome_scores": 1,
-      "total_points": 1,
+      "total_points": 4,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -522440,9 +522440,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -522490,8 +522490,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 4,
-      "total_points": 4,
+      "outcome_scores": 5,
+      "total_points": 5,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-1",
@@ -522537,9 +522537,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -522634,7 +522634,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -522731,7 +522731,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -522828,7 +522828,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -522877,9 +522877,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 1,
+      "exact_scores": 2,
       "outcome_scores": 1,
-      "total_points": 4,
+      "total_points": 7,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -522925,9 +522925,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -523022,7 +523022,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -523119,7 +523119,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -523216,7 +523216,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "3-0",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -523266,8 +523266,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 1,
-      "outcome_scores": 1,
-      "total_points": 4,
+      "outcome_scores": 2,
+      "total_points": 5,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-2",
@@ -523313,9 +523313,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -523362,9 +523362,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 2,
+      "exact_scores": 1,
       "outcome_scores": 0,
-      "total_points": 6,
+      "total_points": 3,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -523410,9 +523410,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "0-1",
-          "actual": "0-1",
-          "points": 3,
-          "result": "Exact",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -523507,7 +523507,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -523604,7 +523604,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "3-2",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -523654,8 +523654,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "outcome_scores": 3,
+      "total_points": 3,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-3",
@@ -523701,9 +523701,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -523798,7 +523798,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -523895,7 +523895,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -523945,8 +523945,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 1,
-      "outcome_scores": 3,
-      "total_points": 6,
+      "outcome_scores": 2,
+      "total_points": 5,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -523992,9 +523992,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -524042,8 +524042,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -524089,9 +524089,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -524138,9 +524138,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 1,
+      "exact_scores": 0,
       "outcome_scores": 2,
-      "total_points": 5,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "0-2",
@@ -524186,9 +524186,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "0-1",
-          "actual": "0-1",
-          "points": 3,
-          "result": "Exact",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -524235,9 +524235,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
+      "exact_scores": 1,
       "outcome_scores": 2,
-      "total_points": 2,
+      "total_points": 5,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -524283,9 +524283,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -524332,9 +524332,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
+      "exact_scores": 1,
       "outcome_scores": 2,
-      "total_points": 2,
+      "total_points": 5,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "0-2",
@@ -524380,9 +524380,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -524430,8 +524430,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 1,
-      "total_points": 1,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -524477,9 +524477,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -524527,8 +524527,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "outcome_scores": 1,
+      "total_points": 1,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-4",
@@ -524574,9 +524574,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "0-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -524624,8 +524624,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "outcome_scores": 1,
+      "total_points": 1,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-3",
@@ -524671,9 +524671,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -524721,8 +524721,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 4,
+      "total_points": 4,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -524768,9 +524768,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -524865,7 +524865,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -524915,8 +524915,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 4,
+      "total_points": 4,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-0",
@@ -524962,9 +524962,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -525011,9 +525011,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 1,
+      "exact_scores": 2,
       "outcome_scores": 1,
-      "total_points": 4,
+      "total_points": 7,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-3",
@@ -525059,9 +525059,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -525109,8 +525109,8 @@
       "valid_matches_count": 9,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-3",
@@ -525156,9 +525156,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -525205,9 +525205,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 1,
+      "exact_scores": 2,
       "outcome_scores": 1,
-      "total_points": 4,
+      "total_points": 7,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-1",
@@ -525253,9 +525253,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -525303,8 +525303,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 4,
-      "total_points": 4,
+      "outcome_scores": 3,
+      "total_points": 3,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "3-2",
@@ -525350,9 +525350,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -525400,8 +525400,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 4,
-      "total_points": 4,
+      "outcome_scores": 3,
+      "total_points": 3,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-3",
@@ -525447,9 +525447,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "0-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -525544,7 +525544,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -525594,8 +525594,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 5,
-      "total_points": 5,
+      "outcome_scores": 4,
+      "total_points": 4,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-1",
@@ -525641,9 +525641,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "0-4",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -525691,8 +525691,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 1,
-      "outcome_scores": 1,
-      "total_points": 4,
+      "outcome_scores": 0,
+      "total_points": 3,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "0-3",
@@ -525738,9 +525738,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-3",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -525788,8 +525788,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 1,
-      "total_points": 1,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -525835,9 +525835,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -525885,8 +525885,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 5,
-      "total_points": 5,
+      "outcome_scores": 4,
+      "total_points": 4,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -525932,9 +525932,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -525982,8 +525982,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 1,
-      "outcome_scores": 2,
-      "total_points": 5,
+      "outcome_scores": 3,
+      "total_points": 6,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "0-2",
@@ -526029,9 +526029,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -526126,7 +526126,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -526176,8 +526176,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "outcome_scores": 1,
+      "total_points": 1,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -526223,9 +526223,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-3",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -526320,7 +526320,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-0",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -526370,8 +526370,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "outcome_scores": 1,
+      "total_points": 1,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-1",
@@ -526417,9 +526417,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-3",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -526466,9 +526466,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
+      "exact_scores": 1,
       "outcome_scores": 2,
-      "total_points": 2,
+      "total_points": 5,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -526514,9 +526514,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -526563,9 +526563,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
+      "exact_scores": 1,
       "outcome_scores": 3,
-      "total_points": 3,
+      "total_points": 6,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-1",
@@ -526611,9 +526611,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -526661,8 +526661,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "outcome_scores": 3,
+      "total_points": 3,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-3",
@@ -526708,9 +526708,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -526758,8 +526758,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "0-3",
@@ -526805,9 +526805,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "0-3",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -526902,7 +526902,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -526999,7 +526999,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -527049,8 +527049,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 4,
-      "total_points": 4,
+      "outcome_scores": 3,
+      "total_points": 3,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -527096,9 +527096,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -527145,9 +527145,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
+      "exact_scores": 1,
       "outcome_scores": 2,
-      "total_points": 2,
+      "total_points": 5,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-1",
@@ -527193,9 +527193,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -527243,8 +527243,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 1,
-      "total_points": 1,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-3",
@@ -527290,9 +527290,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -527340,8 +527340,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "outcome_scores": 1,
+      "total_points": 1,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -527387,9 +527387,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "0-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -527484,7 +527484,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -527533,9 +527533,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 1,
+      "exact_scores": 2,
       "outcome_scores": 3,
-      "total_points": 6,
+      "total_points": 9,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "3-2",
@@ -527581,9 +527581,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -527630,9 +527630,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 2,
+      "exact_scores": 1,
       "outcome_scores": 0,
-      "total_points": 6,
+      "total_points": 3,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-1",
@@ -527678,9 +527678,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "0-1",
-          "actual": "0-1",
-          "points": 3,
-          "result": "Exact",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -527728,8 +527728,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 4,
-      "total_points": 4,
+      "outcome_scores": 3,
+      "total_points": 3,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -527775,9 +527775,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -527872,7 +527872,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -527969,7 +527969,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -528019,8 +528019,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 1,
-      "total_points": 1,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-4",
@@ -528066,9 +528066,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -528116,8 +528116,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "outcome_scores": 3,
+      "total_points": 3,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -528163,9 +528163,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -528213,8 +528213,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 1,
-      "total_points": 1,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -528260,9 +528260,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -528310,8 +528310,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 4,
+      "total_points": 4,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-3",
@@ -528357,9 +528357,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -528407,8 +528407,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 4,
-      "total_points": 4,
+      "outcome_scores": 3,
+      "total_points": 3,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-2",
@@ -528454,9 +528454,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -528551,7 +528551,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "3-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -528648,7 +528648,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -528698,8 +528698,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "outcome_scores": 1,
+      "total_points": 1,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -528745,9 +528745,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -528795,8 +528795,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "outcome_scores": 3,
+      "total_points": 3,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-4",
@@ -528842,9 +528842,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -528892,8 +528892,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 4,
+      "total_points": 4,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-3",
@@ -528939,9 +528939,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -529036,7 +529036,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "3-2",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -529086,8 +529086,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-3",
@@ -529133,9 +529133,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "0-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -529230,7 +529230,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -529280,8 +529280,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 1,
-      "outcome_scores": 2,
-      "total_points": 5,
+      "outcome_scores": 3,
+      "total_points": 6,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "0-1",
@@ -529327,9 +529327,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -529377,8 +529377,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "outcome_scores": 3,
+      "total_points": 3,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "0-3",
@@ -529424,9 +529424,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -529521,7 +529521,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "3-2",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -529618,7 +529618,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-0",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -529668,8 +529668,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 1,
-      "outcome_scores": 1,
-      "total_points": 4,
+      "outcome_scores": 2,
+      "total_points": 5,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-3",
@@ -529715,9 +529715,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -529765,8 +529765,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "outcome_scores": 3,
+      "total_points": 3,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "0-2",
@@ -529812,9 +529812,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "3-3",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -529862,8 +529862,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "outcome_scores": 3,
+      "total_points": 3,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-4",
@@ -529909,9 +529909,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -529959,8 +529959,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-1",
@@ -530006,9 +530006,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -530056,8 +530056,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-2",
@@ -530103,9 +530103,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-4",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -530152,9 +530152,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
+      "exact_scores": 1,
       "outcome_scores": 2,
-      "total_points": 2,
+      "total_points": 5,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-4",
@@ -530200,9 +530200,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -530250,8 +530250,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 1,
-      "total_points": 1,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -530297,9 +530297,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -530347,8 +530347,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -530394,9 +530394,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-3",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -530444,8 +530444,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "outcome_scores": 3,
+      "total_points": 3,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -530491,9 +530491,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -530588,7 +530588,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -530685,7 +530685,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -530782,7 +530782,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "3-2",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -530879,7 +530879,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "3-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -530929,8 +530929,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "outcome_scores": 3,
+      "total_points": 3,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-1",
@@ -530976,9 +530976,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -531025,9 +531025,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
+      "exact_scores": 1,
       "outcome_scores": 1,
-      "total_points": 1,
+      "total_points": 4,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "0-1",
@@ -531073,9 +531073,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -531170,7 +531170,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "3-2",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -531219,9 +531219,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
+      "exact_scores": 1,
       "outcome_scores": 2,
-      "total_points": 2,
+      "total_points": 5,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-1",
@@ -531267,9 +531267,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -531317,8 +531317,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 5,
-      "total_points": 5,
+      "outcome_scores": 4,
+      "total_points": 4,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -531364,9 +531364,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-3",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -531414,8 +531414,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 1,
-      "total_points": 1,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "0-2",
@@ -531461,9 +531461,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -531558,7 +531558,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -531608,8 +531608,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "outcome_scores": 1,
+      "total_points": 1,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -531655,9 +531655,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -531752,7 +531752,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -531849,7 +531849,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -531946,7 +531946,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -532043,7 +532043,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-0",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -532093,8 +532093,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-2",
@@ -532140,9 +532140,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "0-3",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -532190,8 +532190,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 1,
-      "outcome_scores": 3,
-      "total_points": 6,
+      "outcome_scores": 2,
+      "total_points": 5,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-2",
@@ -532237,9 +532237,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -532287,8 +532287,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-1",
@@ -532334,9 +532334,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-4",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -532431,7 +532431,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "3-2",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -532528,7 +532528,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "3-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -532625,7 +532625,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -532722,7 +532722,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "4-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -532772,8 +532772,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-1",
@@ -532819,9 +532819,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-3",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -532916,7 +532916,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "3-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -532966,8 +532966,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 1,
-      "total_points": 1,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -533013,9 +533013,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -533063,8 +533063,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "outcome_scores": 1,
+      "total_points": 1,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-3",
@@ -533110,9 +533110,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -533160,8 +533160,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-1",
@@ -533207,9 +533207,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "0-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -533304,7 +533304,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-0",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -533353,9 +533353,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
+      "exact_scores": 1,
       "outcome_scores": 1,
-      "total_points": 1,
+      "total_points": 4,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -533401,9 +533401,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -533451,8 +533451,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 1,
-      "outcome_scores": 1,
-      "total_points": 4,
+      "outcome_scores": 0,
+      "total_points": 3,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-2",
@@ -533498,9 +533498,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "0-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -533548,8 +533548,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 4,
-      "total_points": 4,
+      "outcome_scores": 3,
+      "total_points": 3,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-1",
@@ -533595,9 +533595,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-3",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -533645,8 +533645,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -533692,9 +533692,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -533742,8 +533742,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -533789,9 +533789,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -533838,9 +533838,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
+      "exact_scores": 1,
       "outcome_scores": 3,
-      "total_points": 3,
+      "total_points": 6,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-1",
@@ -533886,9 +533886,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -533936,8 +533936,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 1,
-      "outcome_scores": 0,
-      "total_points": 3,
+      "outcome_scores": 1,
+      "total_points": 4,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -533983,9 +533983,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -534033,8 +534033,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "outcome_scores": 3,
+      "total_points": 3,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "3-1",
@@ -534080,9 +534080,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -534177,7 +534177,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-0",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -534274,7 +534274,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -534371,7 +534371,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -534420,9 +534420,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
+      "exact_scores": 1,
       "outcome_scores": 2,
-      "total_points": 2,
+      "total_points": 5,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-2",
@@ -534468,9 +534468,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -534518,8 +534518,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "outcome_scores": 1,
+      "total_points": 1,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -534565,9 +534565,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -534614,9 +534614,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 1,
+      "exact_scores": 0,
       "outcome_scores": 2,
-      "total_points": 5,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -534662,9 +534662,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "0-1",
-          "actual": "0-1",
-          "points": 3,
-          "result": "Exact",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -534712,8 +534712,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 5,
-      "total_points": 5,
+      "outcome_scores": 4,
+      "total_points": 4,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-1",
@@ -534759,9 +534759,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-3",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -534856,7 +534856,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-0",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -534906,8 +534906,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 4,
+      "total_points": 4,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "0-2",
@@ -534953,9 +534953,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -535003,8 +535003,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "outcome_scores": 1,
+      "total_points": 1,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "0-2",
@@ -535050,9 +535050,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -535099,9 +535099,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
+      "exact_scores": 1,
       "outcome_scores": 1,
-      "total_points": 1,
+      "total_points": 4,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-3",
@@ -535147,9 +535147,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -535197,8 +535197,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 4,
-      "total_points": 4,
+      "outcome_scores": 3,
+      "total_points": 3,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-2",
@@ -535244,9 +535244,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -535294,8 +535294,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "outcome_scores": 1,
+      "total_points": 1,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -535341,9 +535341,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-3",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -535391,8 +535391,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 1,
-      "outcome_scores": 1,
-      "total_points": 4,
+      "outcome_scores": 2,
+      "total_points": 5,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -535438,9 +535438,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -535488,8 +535488,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-2",
@@ -535535,9 +535535,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-3",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -535584,9 +535584,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 1,
+      "exact_scores": 0,
       "outcome_scores": 3,
-      "total_points": 6,
+      "total_points": 3,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-1",
@@ -535632,9 +535632,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "0-1",
-          "actual": "0-1",
-          "points": 3,
-          "result": "Exact",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -535682,8 +535682,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 1,
-      "outcome_scores": 2,
-      "total_points": 5,
+      "outcome_scores": 1,
+      "total_points": 4,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-1",
@@ -535729,9 +535729,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "0-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -535779,8 +535779,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 1,
-      "outcome_scores": 3,
-      "total_points": 6,
+      "outcome_scores": 2,
+      "total_points": 5,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -535826,9 +535826,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-3",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -535875,9 +535875,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
+      "exact_scores": 1,
       "outcome_scores": 1,
-      "total_points": 1,
+      "total_points": 4,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -535923,9 +535923,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -535973,8 +535973,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 1,
-      "outcome_scores": 0,
-      "total_points": 3,
+      "outcome_scores": 1,
+      "total_points": 4,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-3",
@@ -536020,9 +536020,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -536070,8 +536070,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 1,
-      "outcome_scores": 3,
-      "total_points": 6,
+      "outcome_scores": 2,
+      "total_points": 5,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -536117,9 +536117,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -536167,8 +536167,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 1,
-      "total_points": 1,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-3",
@@ -536214,9 +536214,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -536264,8 +536264,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-1",
@@ -536311,9 +536311,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-3",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -536361,8 +536361,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-3",
@@ -536408,9 +536408,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -536458,8 +536458,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-3",
@@ -536505,9 +536505,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-3",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -536555,8 +536555,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 1,
-      "total_points": 1,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -536602,9 +536602,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -536652,8 +536652,8 @@
       "valid_matches_count": 8,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "outcome_scores": 1,
+      "total_points": 1,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-3",
@@ -536699,9 +536699,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-4",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -536749,8 +536749,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 1,
-      "outcome_scores": 1,
-      "total_points": 4,
+      "outcome_scores": 2,
+      "total_points": 5,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-3",
@@ -536796,9 +536796,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -536846,8 +536846,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 1,
-      "total_points": 1,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-1",
@@ -536893,9 +536893,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -536943,8 +536943,8 @@
       "valid_matches_count": 9,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -536990,9 +536990,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -537040,8 +537040,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 4,
-      "total_points": 4,
+      "outcome_scores": 5,
+      "total_points": 5,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -537087,9 +537087,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -537136,9 +537136,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
+      "exact_scores": 1,
       "outcome_scores": 1,
-      "total_points": 1,
+      "total_points": 4,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-3",
@@ -537184,9 +537184,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -537281,7 +537281,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-0",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -537378,7 +537378,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -537428,8 +537428,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 1,
-      "outcome_scores": 2,
-      "total_points": 5,
+      "outcome_scores": 1,
+      "total_points": 4,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -537475,9 +537475,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -537524,9 +537524,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
+      "exact_scores": 1,
       "outcome_scores": 3,
-      "total_points": 3,
+      "total_points": 6,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "0-2",
@@ -537572,9 +537572,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -537622,8 +537622,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 4,
-      "total_points": 4,
+      "outcome_scores": 3,
+      "total_points": 3,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -537669,9 +537669,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -537718,9 +537718,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
+      "exact_scores": 1,
       "outcome_scores": 1,
-      "total_points": 1,
+      "total_points": 4,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-3",
@@ -537766,9 +537766,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -537863,7 +537863,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -537912,9 +537912,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 2,
+      "exact_scores": 1,
       "outcome_scores": 1,
-      "total_points": 7,
+      "total_points": 4,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-1",
@@ -537960,9 +537960,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "0-1",
-          "actual": "0-1",
-          "points": 3,
-          "result": "Exact",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -538010,8 +538010,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-3",
@@ -538057,9 +538057,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -538154,7 +538154,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -538204,8 +538204,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -538251,9 +538251,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-3",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -538348,7 +538348,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-0",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -538398,8 +538398,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "0-2",
@@ -538445,9 +538445,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "0-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -538542,7 +538542,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -538592,8 +538592,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "outcome_scores": 3,
+      "total_points": 3,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -538639,9 +538639,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -538736,7 +538736,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -538786,8 +538786,8 @@
       "valid_matches_count": 9,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-1",
@@ -538833,9 +538833,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-3",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -538883,8 +538883,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 4,
-      "total_points": 4,
+      "outcome_scores": 3,
+      "total_points": 3,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -538930,9 +538930,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-3",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -538980,8 +538980,8 @@
       "valid_matches_count": 9,
       "late_matches_count": 0,
       "exact_scores": 1,
-      "outcome_scores": 3,
-      "total_points": 6,
+      "outcome_scores": 2,
+      "total_points": 5,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-3",
@@ -539027,9 +539027,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -539077,8 +539077,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 1,
-      "outcome_scores": 1,
-      "total_points": 4,
+      "outcome_scores": 0,
+      "total_points": 3,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -539124,9 +539124,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -539174,8 +539174,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "outcome_scores": 3,
+      "total_points": 3,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "0-2",
@@ -539221,9 +539221,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -539270,9 +539270,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 1,
+      "exact_scores": 0,
       "outcome_scores": 4,
-      "total_points": 7,
+      "total_points": 4,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-1",
@@ -539318,9 +539318,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "0-1",
-          "actual": "0-1",
-          "points": 3,
-          "result": "Exact",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -539368,8 +539368,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 2,
-      "outcome_scores": 1,
-      "total_points": 7,
+      "outcome_scores": 2,
+      "total_points": 8,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-2",
@@ -539415,9 +539415,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -539464,9 +539464,9 @@
       "matches_found": 9,
       "valid_matches_count": 9,
       "late_matches_count": 0,
-      "exact_scores": 0,
+      "exact_scores": 1,
       "outcome_scores": 2,
-      "total_points": 2,
+      "total_points": 5,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-3",
@@ -539512,9 +539512,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -539562,8 +539562,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "0-3",
@@ -539609,9 +539609,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -539658,9 +539658,9 @@
       "matches_found": 9,
       "valid_matches_count": 9,
       "late_matches_count": 0,
-      "exact_scores": 0,
+      "exact_scores": 1,
       "outcome_scores": 3,
-      "total_points": 3,
+      "total_points": 6,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-2",
@@ -539706,9 +539706,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -539803,7 +539803,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -539900,7 +539900,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -539950,8 +539950,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 1,
-      "total_points": 1,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-2",
@@ -539997,9 +539997,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -540094,7 +540094,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-0",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -540144,8 +540144,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "outcome_scores": 1,
+      "total_points": 1,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-3",
@@ -540191,9 +540191,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -540240,9 +540240,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 1,
+      "exact_scores": 2,
       "outcome_scores": 2,
-      "total_points": 5,
+      "total_points": 8,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "0-2",
@@ -540288,9 +540288,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -540338,8 +540338,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "outcome_scores": 3,
+      "total_points": 3,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "0-3",
@@ -540385,9 +540385,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -540482,7 +540482,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -540532,8 +540532,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "outcome_scores": 1,
+      "total_points": 1,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -540579,9 +540579,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -540629,8 +540629,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 4,
-      "total_points": 4,
+      "outcome_scores": 3,
+      "total_points": 3,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -540676,9 +540676,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -540726,8 +540726,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "outcome_scores": 3,
+      "total_points": 3,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "0-2",
@@ -540773,9 +540773,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -540823,8 +540823,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 4,
-      "total_points": 4,
+      "outcome_scores": 3,
+      "total_points": 3,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-3",
@@ -540870,9 +540870,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -540920,8 +540920,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "outcome_scores": 1,
+      "total_points": 1,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-3",
@@ -540967,9 +540967,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -541016,9 +541016,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 1,
+      "exact_scores": 0,
       "outcome_scores": 1,
-      "total_points": 4,
+      "total_points": 1,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-3",
@@ -541064,9 +541064,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "0-1",
-          "actual": "0-1",
-          "points": 3,
-          "result": "Exact",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -541161,7 +541161,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -541210,9 +541210,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 1,
+      "exact_scores": 2,
       "outcome_scores": 1,
-      "total_points": 4,
+      "total_points": 7,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-2",
@@ -541258,9 +541258,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -541355,7 +541355,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -541452,7 +541452,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-0",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -541502,8 +541502,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 4,
+      "total_points": 4,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-3",
@@ -541549,9 +541549,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -541646,7 +541646,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "3-2",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -541696,8 +541696,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 4,
-      "total_points": 4,
+      "outcome_scores": 3,
+      "total_points": 3,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-3",
@@ -541743,9 +541743,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-4",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -541840,7 +541840,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -541937,7 +541937,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -541987,8 +541987,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 1,
-      "total_points": 1,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-3",
@@ -542034,9 +542034,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -542084,8 +542084,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-3",
@@ -542131,9 +542131,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -542180,9 +542180,9 @@
       "matches_found": 7,
       "valid_matches_count": 7,
       "late_matches_count": 0,
-      "exact_scores": 0,
+      "exact_scores": 1,
       "outcome_scores": 3,
-      "total_points": 3,
+      "total_points": 6,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "0-2",
@@ -542228,9 +542228,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -542278,8 +542278,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-1",
@@ -542325,9 +542325,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-3",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -542422,7 +542422,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -542472,8 +542472,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-4",
@@ -542519,9 +542519,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "0-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -542569,8 +542569,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-1",
@@ -542616,9 +542616,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -542666,8 +542666,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "0-2",
@@ -542713,9 +542713,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -542763,8 +542763,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 1,
-      "outcome_scores": 1,
-      "total_points": 4,
+      "outcome_scores": 2,
+      "total_points": 5,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -542810,9 +542810,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -542907,7 +542907,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -542957,8 +542957,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 1,
-      "total_points": 1,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-4",
@@ -543004,9 +543004,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -543101,7 +543101,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -543151,8 +543151,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "0-3",
@@ -543198,9 +543198,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-3",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -543248,8 +543248,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 4,
-      "total_points": 4,
+      "outcome_scores": 3,
+      "total_points": 3,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-3",
@@ -543295,9 +543295,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "0-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -543344,9 +543344,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
+      "exact_scores": 1,
       "outcome_scores": 3,
-      "total_points": 3,
+      "total_points": 6,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "0-2",
@@ -543392,9 +543392,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -543442,8 +543442,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 1,
-      "outcome_scores": 1,
-      "total_points": 4,
+      "outcome_scores": 2,
+      "total_points": 5,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-3",
@@ -543489,9 +543489,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -543586,7 +543586,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "3-2",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -543636,8 +543636,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 4,
-      "total_points": 4,
+      "outcome_scores": 3,
+      "total_points": 3,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-2",
@@ -543683,9 +543683,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -543780,7 +543780,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "3-2",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -543877,7 +543877,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-0",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -543927,8 +543927,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 1,
-      "outcome_scores": 0,
-      "total_points": 3,
+      "outcome_scores": 1,
+      "total_points": 4,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-1",
@@ -543974,9 +543974,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -544023,9 +544023,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
+      "exact_scores": 1,
       "outcome_scores": 3,
-      "total_points": 3,
+      "total_points": 6,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-3",
@@ -544071,9 +544071,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -544121,8 +544121,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 1,
-      "outcome_scores": 0,
-      "total_points": 3,
+      "outcome_scores": 1,
+      "total_points": 4,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-3",
@@ -544168,9 +544168,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -544265,7 +544265,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -544315,8 +544315,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 1,
-      "total_points": 1,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-3",
@@ -544362,9 +544362,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -544412,8 +544412,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "outcome_scores": 1,
+      "total_points": 1,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -544459,9 +544459,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -544509,8 +544509,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 1,
-      "total_points": 1,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -544556,9 +544556,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -544606,8 +544606,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -544653,9 +544653,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -544703,8 +544703,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "outcome_scores": 1,
+      "total_points": 1,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -544750,9 +544750,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -544799,9 +544799,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
+      "exact_scores": 1,
       "outcome_scores": 1,
-      "total_points": 1,
+      "total_points": 4,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-1",
@@ -544847,9 +544847,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -544897,8 +544897,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -544944,9 +544944,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-3",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -544994,8 +544994,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-2",
@@ -545041,9 +545041,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -545091,8 +545091,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-2",
@@ -545138,9 +545138,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -545235,7 +545235,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -545285,8 +545285,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 1,
-      "total_points": 1,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-3",
@@ -545332,9 +545332,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -545429,7 +545429,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -545479,8 +545479,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "outcome_scores": 1,
+      "total_points": 1,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "0-3",
@@ -545526,9 +545526,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-3",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -545575,9 +545575,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
+      "exact_scores": 1,
       "outcome_scores": 1,
-      "total_points": 1,
+      "total_points": 4,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "0-2",
@@ -545623,9 +545623,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -545720,7 +545720,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -545817,7 +545817,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "8-7",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -545914,7 +545914,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -545964,8 +545964,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "outcome_scores": 3,
+      "total_points": 3,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-2",
@@ -546011,9 +546011,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "3-3",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -546061,8 +546061,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 1,
-      "outcome_scores": 2,
-      "total_points": 5,
+      "outcome_scores": 1,
+      "total_points": 4,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -546108,9 +546108,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -546205,7 +546205,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -546302,7 +546302,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -546352,8 +546352,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 4,
-      "total_points": 4,
+      "outcome_scores": 3,
+      "total_points": 3,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "3-2",
@@ -546399,9 +546399,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "0-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -546496,7 +546496,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -546545,9 +546545,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
+      "exact_scores": 1,
       "outcome_scores": 2,
-      "total_points": 2,
+      "total_points": 5,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-2",
@@ -546593,9 +546593,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -546643,8 +546643,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-1",
@@ -546690,9 +546690,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -546787,7 +546787,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -546837,8 +546837,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 4,
-      "total_points": 4,
+      "outcome_scores": 3,
+      "total_points": 3,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-3",
@@ -546884,9 +546884,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -546934,8 +546934,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 1,
-      "outcome_scores": 1,
-      "total_points": 4,
+      "outcome_scores": 2,
+      "total_points": 5,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -546981,9 +546981,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -547031,8 +547031,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-3",
@@ -547078,9 +547078,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -547128,8 +547128,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -547175,9 +547175,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -547224,9 +547224,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
+      "exact_scores": 1,
       "outcome_scores": 3,
-      "total_points": 3,
+      "total_points": 6,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "0-2",
@@ -547272,9 +547272,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -547322,8 +547322,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "outcome_scores": 1,
+      "total_points": 1,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -547369,9 +547369,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-3",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -547419,8 +547419,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 4,
-      "total_points": 4,
+      "outcome_scores": 3,
+      "total_points": 3,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-4",
@@ -547466,9 +547466,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-3",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -547516,8 +547516,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "outcome_scores": 1,
+      "total_points": 1,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -547563,9 +547563,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-3",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -547613,8 +547613,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "outcome_scores": 3,
+      "total_points": 3,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "2-3",
@@ -547660,9 +547660,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -547709,9 +547709,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
+      "exact_scores": 1,
       "outcome_scores": 3,
-      "total_points": 3,
+      "total_points": 6,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-1",
@@ -547757,9 +547757,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -547807,8 +547807,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 1,
-      "total_points": 1,
+      "outcome_scores": 0,
+      "total_points": 0,
       "fixtures": {
         "Chelsea vs Liverpool": {
           "pred": "1-2",
@@ -547854,9 +547854,9 @@
         },
         "Brentford vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 0,
+          "result": "Miss",
           "is_late": false
         },
         "Everton vs Fulham": {
@@ -547951,7 +547951,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -548048,7 +548048,7 @@
         },
         "Brentford vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
