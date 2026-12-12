@@ -20600,7 +20600,8 @@
     "confidence": 95,
     "detected_teams": "Arsenal vs AFC Bournemouth",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw15_yowwzz_141",
@@ -20629,7 +20630,8 @@
     "confidence": 95,
     "detected_teams": "Arsenal vs AFC Bournemouth",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw15_Omar18AFC_141",
@@ -20658,7 +20660,8 @@
     "confidence": 97,
     "detected_teams": "Arsenal vs AFC Bournemouth",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw15_Kaltyre_147",
@@ -20687,7 +20690,8 @@
     "confidence": 87,
     "detected_teams": "Ipswich Town vs Newcastle United",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw15_natgames2207_145",
@@ -20714,7 +20718,8 @@
     "confidence": 93,
     "detected_teams": "Fulham vs Brentford",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw15_natgames2207_141",
@@ -20741,7 +20746,8 @@
     "confidence": 97,
     "detected_teams": "Arsenal vs AFC Bournemouth",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw15_wackamichael_150",
@@ -20770,7 +20776,8 @@
     "confidence": 75,
     "detected_teams": "Sunderland vs Nottingham Forest",
     "reason": "extra word",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw15_Ultimate23Dragon_143",
@@ -20799,7 +20806,8 @@
     "confidence": 97,
     "detected_teams": "Coventry City vs Aston Villa",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw15_Activegamer04_143",
@@ -20827,7 +20835,8 @@
     "confidence": 60,
     "detected_teams": "Coventry City vs Aston Villa",
     "reason": "prose",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw15_Activegamer04_141",
@@ -20855,7 +20864,8 @@
     "confidence": 100,
     "detected_teams": "Arsenal vs AFC Bournemouth",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw15_eliashaugenberg5879_141",
@@ -20884,7 +20894,8 @@
     "confidence": 95,
     "detected_teams": "Arsenal vs AFC Bournemouth",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw15_andyw8025_149",
@@ -20913,7 +20924,8 @@
     "confidence": 94,
     "detected_teams": "Manchester City vs Chelsea",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw15_JSongy3s_145",
@@ -20940,7 +20952,8 @@
     "confidence": 94,
     "detected_teams": "Brentford vs Fulham",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw15_JSongy3s_147",
@@ -20967,7 +20980,8 @@
     "confidence": 97,
     "detected_teams": "Newcastle United vs Ipswich Town",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw15_JSongy3s_141",
@@ -20994,7 +21008,8 @@
     "confidence": 94,
     "detected_teams": "AFC Bournemouth vs Arsenal",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw15_niiadotey4020_141",
@@ -21023,7 +21038,8 @@
     "confidence": 100,
     "detected_teams": "Arsenal vs AFC Bournemouth",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw15_HridaySen_146",
@@ -21052,7 +21068,8 @@
     "confidence": 94,
     "detected_teams": "Hull City vs Tottenham Hotspur",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw15_EddieMajolaj9g_146",
@@ -21081,7 +21098,8 @@
     "confidence": 100,
     "detected_teams": "Hull City vs Tottenham Hotspur",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw15_missleafeatheleafeon2593_148",
@@ -21107,7 +21125,8 @@
     "confidence": 50,
     "detected_teams": "Leeds United vs Liverpool",
     "reason": "unusual score",
-    "status": "pending"
+    "status": "rejected",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw15_missleafeatheleafeon2593_142",
@@ -21133,7 +21152,8 @@
     "confidence": 50,
     "detected_teams": "Everton vs Brighton & Hove Albion",
     "reason": "unusual score",
-    "status": "pending"
+    "status": "rejected",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw15_missleafeatheleafeon2593_144",
@@ -21159,7 +21179,8 @@
     "confidence": 50,
     "detected_teams": "Manchester United vs Crystal Palace",
     "reason": "unusual score",
-    "status": "pending"
+    "status": "rejected",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw15_missleafeatheleafeon2593_146",
@@ -21185,7 +21206,8 @@
     "confidence": 50,
     "detected_teams": "Tottenham Hotspur vs Hull City",
     "reason": "unusual score",
-    "status": "pending"
+    "status": "rejected",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw15_traverseroberts_150",
@@ -21214,7 +21236,8 @@
     "confidence": 60,
     "detected_teams": "Sunderland vs Nottingham Forest",
     "reason": "prose",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw15_NZCOYSSPURS_150",
@@ -21243,6 +21266,7 @@
     "confidence": 75,
     "detected_teams": "Sunderland vs Nottingham Forest",
     "reason": "extra word",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   }
 ]
