@@ -548272,6 +548272,103 @@
     }
   },
   "GW_15": {
+    "@KuzeClipsyt": {
+      "comment_id": "UgwOrdRUBM80cTkiVdV4AaABAg",
+      "author": "@KuzeClipsyt",
+      "channel_url": "http://www.youtube.com/@KuzeClipsyt",
+      "published_at": "2026-12-13T18:01:09Z",
+      "updated_at": "2026-12-13T18:01:09Z",
+      "submission_gmt": "2026-12-13 18:01:09 GMT",
+      "updated_gmt": "2026-12-13 18:01:09 GMT",
+      "edit_delta_str": "",
+      "lateness_str": "",
+      "timing_analysis": "Submitted 27h 1m before earliest kickoff (2026-12-13 18:01:09 GMT)",
+      "is_edited": false,
+      "has_recorded_diff": false,
+      "status": "Valid",
+      "raw_text": "CRY 2-2 MUN\nHUL 2-0 TOT",
+      "original_comment_text": "CRY 2-2 MUN\nHUL 2-0 TOT",
+      "revisions": [],
+      "diff_html": "",
+      "matches_found": 2,
+      "valid_matches_count": 2,
+      "late_matches_count": 0,
+      "exact_scores": 0,
+      "outcome_scores": 1,
+      "total_points": 1,
+      "fixtures": {
+        "Fulham vs Brentford": {
+          "pred": "N/A",
+          "actual": "0-2",
+          "points": 0,
+          "result": "No Prediction",
+          "is_late": true
+        },
+        "Ipswich Town vs Newcastle United": {
+          "pred": "N/A",
+          "actual": "0-3",
+          "points": 0,
+          "result": "No Prediction",
+          "is_late": true
+        },
+        "Liverpool vs Leeds United": {
+          "pred": "N/A",
+          "actual": "0-0",
+          "points": 0,
+          "result": "No Prediction",
+          "is_late": true
+        },
+        "Manchester City vs Chelsea": {
+          "pred": "N/A",
+          "actual": "3-3",
+          "points": 0,
+          "result": "No Prediction",
+          "is_late": true
+        },
+        "Arsenal vs AFC Bournemouth": {
+          "pred": "N/A",
+          "actual": "4-1",
+          "points": 0,
+          "result": "No Prediction",
+          "is_late": true
+        },
+        "Brighton & Hove Albion vs Everton": {
+          "pred": "N/A",
+          "actual": "2-1",
+          "points": 0,
+          "result": "No Prediction",
+          "is_late": true
+        },
+        "Sunderland vs Nottingham Forest": {
+          "pred": "N/A",
+          "actual": "2-2",
+          "points": 0,
+          "result": "No Prediction",
+          "is_late": true
+        },
+        "Coventry City vs Aston Villa": {
+          "pred": "N/A",
+          "actual": "0-6",
+          "points": 0,
+          "result": "No Prediction",
+          "is_late": true
+        },
+        "Crystal Palace vs Manchester United": {
+          "pred": "2-2",
+          "actual": "0-0",
+          "points": 1,
+          "result": "Outcome",
+          "is_late": false
+        },
+        "Hull City vs Tottenham Hotspur": {
+          "pred": "2-0",
+          "actual": "TBD",
+          "points": 0,
+          "result": "Pending",
+          "is_late": false
+        }
+      }
+    },
     "@dominictyler1766": {
       "comment_id": "UgwxzlbM_9Gnme4WyBd4AaABAg",
       "author": "@dominictyler1766",
@@ -548348,7 +548445,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -548445,7 +548542,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "3-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -548542,7 +548639,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -548639,7 +548736,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-4",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -548736,7 +548833,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -548833,7 +548930,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -548930,7 +549027,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -549027,7 +549124,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -549124,7 +549221,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -549221,7 +549318,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -549318,7 +549415,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "3-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -549415,7 +549512,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -549512,7 +549609,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -549609,7 +549706,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -549706,7 +549803,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -549803,7 +549900,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -549900,7 +549997,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -549997,7 +550094,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -550039,9 +550136,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 2,
-      "outcome_scores": 2,
-      "total_points": 8,
+      "exact_scores": 1,
+      "outcome_scores": 3,
+      "total_points": 6,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "0-2",
@@ -550094,9 +550191,9 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-3",
-          "actual": "0-3",
-          "points": 3,
-          "result": "Exact",
+          "actual": "0-6",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Crystal Palace vs Manchester United": {
@@ -550191,7 +550288,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -550233,9 +550330,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 2,
-      "outcome_scores": 2,
-      "total_points": 8,
+      "exact_scores": 1,
+      "outcome_scores": 3,
+      "total_points": 6,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "0-3",
@@ -550288,9 +550385,9 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-3",
-          "actual": "0-3",
-          "points": 3,
-          "result": "Exact",
+          "actual": "0-6",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Crystal Palace vs Manchester United": {
@@ -550385,7 +550482,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-0",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -550399,103 +550496,6 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-3",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
-          "is_late": false
-        }
-      }
-    },
-    "@Nastaranjafarharasi": {
-      "comment_id": "Ugy3G05Z8YXpnA5EhNZ4AaABAg",
-      "author": "@Nastaranjafarharasi",
-      "channel_url": "http://www.youtube.com/@Nastaranjafarharasi",
-      "published_at": "2026-12-12T14:03:51Z",
-      "updated_at": "2026-12-12T14:03:51Z",
-      "submission_gmt": "2026-12-12 14:03:51 GMT",
-      "updated_gmt": "2026-12-12 14:03:51 GMT",
-      "edit_delta_str": "",
-      "lateness_str": "",
-      "timing_analysis": "Submitted 56m before earliest kickoff (2026-12-12 14:03:51 GMT)",
-      "is_edited": false,
-      "has_recorded_diff": false,
-      "status": "Valid",
-      "raw_text": "My Gameweek 15 predictions:\n\nFulham 1 Brentford 2\nIpswich Town 1 Newcastle United 2 \nLiverpool 2 Leeds United 2 \nManchester City 2 Chelsea 1\nBrighton 1 Everton 1 \nSunderland 1 Nottingham Forest 1 \nArsenal 1 Bournemouth 1 \nCoventry City 1 Aston Villa 2 \nCrystal Palace 2 Manchester United 1 \nHull City 0 Tottenham Hotspur 1",
-      "original_comment_text": "My Gameweek 15 predictions:\n\nFulham 1 Brentford 2\nIpswich Town 1 Newcastle United 2 \nLiverpool 2 Leeds United 2 \nManchester City 2 Chelsea 1\nBrighton 1 Everton 1 \nSunderland 1 Nottingham Forest 1 \nArsenal 1 Bournemouth 1 \nCoventry City 1 Aston Villa 2 \nCrystal Palace 2 Manchester United 1 \nHull City 0 Tottenham Hotspur 1",
-      "revisions": [],
-      "diff_html": "",
-      "matches_found": 10,
-      "valid_matches_count": 10,
-      "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 5,
-      "total_points": 5,
-      "fixtures": {
-        "Fulham vs Brentford": {
-          "pred": "1-2",
-          "actual": "0-2",
-          "points": 1,
-          "result": "Outcome",
-          "is_late": false
-        },
-        "Ipswich Town vs Newcastle United": {
-          "pred": "1-2",
-          "actual": "0-3",
-          "points": 1,
-          "result": "Outcome",
-          "is_late": false
-        },
-        "Liverpool vs Leeds United": {
-          "pred": "2-2",
-          "actual": "0-0",
-          "points": 1,
-          "result": "Outcome",
-          "is_late": false
-        },
-        "Manchester City vs Chelsea": {
-          "pred": "2-1",
-          "actual": "3-3",
-          "points": 0,
-          "result": "Miss",
-          "is_late": false
-        },
-        "Arsenal vs AFC Bournemouth": {
-          "pred": "1-1",
-          "actual": "4-1",
-          "points": 0,
-          "result": "Miss",
-          "is_late": false
-        },
-        "Brighton & Hove Albion vs Everton": {
-          "pred": "1-1",
-          "actual": "2-1",
-          "points": 0,
-          "result": "Miss",
-          "is_late": false
-        },
-        "Sunderland vs Nottingham Forest": {
-          "pred": "1-1",
-          "actual": "2-2",
-          "points": 1,
-          "result": "Outcome",
-          "is_late": false
-        },
-        "Coventry City vs Aston Villa": {
-          "pred": "1-2",
-          "actual": "0-3",
-          "points": 1,
-          "result": "Outcome",
-          "is_late": false
-        },
-        "Crystal Palace vs Manchester United": {
-          "pred": "2-1",
-          "actual": "0-0",
-          "points": 0,
-          "result": "Miss",
-          "is_late": false
-        },
-        "Hull City vs Tottenham Hotspur": {
-          "pred": "0-1",
           "actual": "TBD",
           "points": 0,
           "result": "Pending",
@@ -550579,7 +550579,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -550676,7 +550676,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-4",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -550773,7 +550773,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -550870,7 +550870,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-0",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -550912,9 +550912,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 1,
-      "outcome_scores": 3,
-      "total_points": 6,
+      "exact_scores": 0,
+      "outcome_scores": 4,
+      "total_points": 4,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "3-1",
@@ -550967,9 +550967,9 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-3",
-          "actual": "0-3",
-          "points": 3,
-          "result": "Exact",
+          "actual": "0-6",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Crystal Palace vs Manchester United": {
@@ -551009,9 +551009,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 2,
-      "outcome_scores": 1,
-      "total_points": 7,
+      "exact_scores": 1,
+      "outcome_scores": 2,
+      "total_points": 5,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "0-2",
@@ -551064,9 +551064,9 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-3",
-          "actual": "0-3",
-          "points": 3,
-          "result": "Exact",
+          "actual": "0-6",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Crystal Palace vs Manchester United": {
@@ -551161,7 +551161,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -551258,7 +551258,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-4",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -551355,7 +551355,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -551452,7 +551452,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -551549,7 +551549,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -551646,7 +551646,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -551743,7 +551743,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -551840,7 +551840,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -551937,7 +551937,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -552034,7 +552034,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -552131,7 +552131,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -552173,9 +552173,9 @@
       "matches_found": 9,
       "valid_matches_count": 9,
       "late_matches_count": 0,
-      "exact_scores": 1,
-      "outcome_scores": 2,
-      "total_points": 5,
+      "exact_scores": 0,
+      "outcome_scores": 3,
+      "total_points": 3,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "1-1",
@@ -552228,9 +552228,9 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-3",
-          "actual": "0-3",
-          "points": 3,
-          "result": "Exact",
+          "actual": "0-6",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Crystal Palace vs Manchester United": {
@@ -552325,7 +552325,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-0",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -552422,7 +552422,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -552519,7 +552519,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -552616,7 +552616,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -552713,7 +552713,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -552810,7 +552810,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -552907,7 +552907,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -553004,7 +553004,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -553101,7 +553101,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -553198,7 +553198,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -553295,7 +553295,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -553392,7 +553392,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -553489,7 +553489,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-4",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -553586,7 +553586,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -553683,7 +553683,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -553780,7 +553780,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -553877,7 +553877,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -553974,7 +553974,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -554071,7 +554071,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -554168,7 +554168,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -554265,7 +554265,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -554362,7 +554362,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-4",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -554459,7 +554459,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -554556,7 +554556,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -554653,7 +554653,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -554750,7 +554750,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -554847,7 +554847,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -554944,7 +554944,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -555041,7 +555041,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -555083,9 +555083,9 @@
       "matches_found": 9,
       "valid_matches_count": 9,
       "late_matches_count": 0,
-      "exact_scores": 2,
-      "outcome_scores": 2,
-      "total_points": 8,
+      "exact_scores": 1,
+      "outcome_scores": 3,
+      "total_points": 6,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "0-2",
@@ -555138,9 +555138,9 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-3",
-          "actual": "0-3",
-          "points": 3,
-          "result": "Exact",
+          "actual": "0-6",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Crystal Palace vs Manchester United": {
@@ -555235,7 +555235,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -555332,7 +555332,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -555429,7 +555429,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -555471,9 +555471,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 3,
-      "outcome_scores": 2,
-      "total_points": 11,
+      "exact_scores": 2,
+      "outcome_scores": 3,
+      "total_points": 9,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "0-2",
@@ -555526,9 +555526,9 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-3",
-          "actual": "0-3",
-          "points": 3,
-          "result": "Exact",
+          "actual": "0-6",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Crystal Palace vs Manchester United": {
@@ -555568,9 +555568,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 3,
-      "outcome_scores": 2,
-      "total_points": 11,
+      "exact_scores": 2,
+      "outcome_scores": 3,
+      "total_points": 9,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "0-2",
@@ -555623,9 +555623,9 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-3",
-          "actual": "0-3",
-          "points": 3,
-          "result": "Exact",
+          "actual": "0-6",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Crystal Palace vs Manchester United": {
@@ -555720,7 +555720,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -555817,7 +555817,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -555859,9 +555859,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 1,
-      "outcome_scores": 6,
-      "total_points": 9,
+      "exact_scores": 0,
+      "outcome_scores": 7,
+      "total_points": 7,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "1-2",
@@ -555914,9 +555914,9 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-3",
-          "actual": "0-3",
-          "points": 3,
-          "result": "Exact",
+          "actual": "0-6",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Crystal Palace vs Manchester United": {
@@ -556011,7 +556011,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-4",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -556108,7 +556108,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -556205,7 +556205,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -556302,7 +556302,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -556399,7 +556399,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -556496,7 +556496,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -556593,7 +556593,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -556690,7 +556690,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -556787,7 +556787,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -556884,7 +556884,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -556981,7 +556981,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -557078,7 +557078,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -557175,7 +557175,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-4",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -557272,7 +557272,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -557369,7 +557369,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -557466,7 +557466,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -557563,7 +557563,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -557660,7 +557660,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -557757,7 +557757,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -557854,7 +557854,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -557951,7 +557951,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -558048,7 +558048,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -558145,7 +558145,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-4",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -558242,7 +558242,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-4",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -558339,7 +558339,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -558436,7 +558436,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "3-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -558533,7 +558533,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -558630,7 +558630,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -558672,9 +558672,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 1,
-      "outcome_scores": 5,
-      "total_points": 8,
+      "exact_scores": 0,
+      "outcome_scores": 6,
+      "total_points": 6,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "0-3",
@@ -558727,9 +558727,9 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-3",
-          "actual": "0-3",
-          "points": 3,
-          "result": "Exact",
+          "actual": "0-6",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Crystal Palace vs Manchester United": {
@@ -558824,7 +558824,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -558921,7 +558921,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -559018,7 +559018,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -559115,7 +559115,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -559212,7 +559212,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-0",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -559309,7 +559309,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "N/A",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "No Prediction",
           "is_late": false
@@ -559406,7 +559406,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -559503,7 +559503,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -559545,9 +559545,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 2,
-      "outcome_scores": 3,
-      "total_points": 9,
+      "exact_scores": 1,
+      "outcome_scores": 4,
+      "total_points": 7,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "1-3",
@@ -559600,9 +559600,9 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-3",
-          "actual": "0-3",
-          "points": 3,
-          "result": "Exact",
+          "actual": "0-6",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Crystal Palace vs Manchester United": {
@@ -559697,7 +559697,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -559794,7 +559794,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -559891,7 +559891,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -559988,7 +559988,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -560085,7 +560085,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -560182,7 +560182,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -560279,7 +560279,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -560376,7 +560376,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -560473,7 +560473,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -560570,7 +560570,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -560667,7 +560667,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-0",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -560764,7 +560764,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -560861,7 +560861,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -560958,7 +560958,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -561055,7 +561055,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -561152,7 +561152,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -561249,7 +561249,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -561346,7 +561346,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -561443,7 +561443,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -561540,7 +561540,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -561637,7 +561637,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -561679,9 +561679,9 @@
       "matches_found": 9,
       "valid_matches_count": 9,
       "late_matches_count": 0,
-      "exact_scores": 1,
-      "outcome_scores": 5,
-      "total_points": 8,
+      "exact_scores": 0,
+      "outcome_scores": 6,
+      "total_points": 6,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "0-3",
@@ -561734,9 +561734,9 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-3",
-          "actual": "0-3",
-          "points": 3,
-          "result": "Exact",
+          "actual": "0-6",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Crystal Palace vs Manchester United": {
@@ -561831,7 +561831,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -561928,7 +561928,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -562025,7 +562025,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -562122,7 +562122,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -562219,7 +562219,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -562316,7 +562316,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -562413,7 +562413,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -562510,7 +562510,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -562607,7 +562607,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -562704,7 +562704,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -562746,9 +562746,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 2,
-      "outcome_scores": 1,
-      "total_points": 7,
+      "exact_scores": 1,
+      "outcome_scores": 2,
+      "total_points": 5,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "0-2",
@@ -562801,9 +562801,9 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-3",
-          "actual": "0-3",
-          "points": 3,
-          "result": "Exact",
+          "actual": "0-6",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Crystal Palace vs Manchester United": {
@@ -562898,7 +562898,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -562940,9 +562940,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 2,
-      "outcome_scores": 3,
-      "total_points": 9,
+      "exact_scores": 1,
+      "outcome_scores": 4,
+      "total_points": 7,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "0-2",
@@ -562995,9 +562995,9 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-3",
-          "actual": "0-3",
-          "points": 3,
-          "result": "Exact",
+          "actual": "0-6",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Crystal Palace vs Manchester United": {
@@ -563092,7 +563092,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -563134,9 +563134,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 2,
-      "outcome_scores": 3,
-      "total_points": 9,
+      "exact_scores": 1,
+      "outcome_scores": 4,
+      "total_points": 7,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "0-2",
@@ -563189,9 +563189,9 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-3",
-          "actual": "0-3",
-          "points": 3,
-          "result": "Exact",
+          "actual": "0-6",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Crystal Palace vs Manchester United": {
@@ -563286,7 +563286,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -563383,7 +563383,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -563480,7 +563480,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -563577,7 +563577,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-4",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -563674,7 +563674,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -563771,7 +563771,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -563868,7 +563868,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "3-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -563965,7 +563965,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -564062,7 +564062,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -564159,7 +564159,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -564256,7 +564256,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -564353,7 +564353,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -564450,7 +564450,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -564547,7 +564547,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -564644,7 +564644,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -564741,7 +564741,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -564838,7 +564838,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-4",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -564880,9 +564880,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 1,
-      "outcome_scores": 5,
-      "total_points": 8,
+      "exact_scores": 0,
+      "outcome_scores": 6,
+      "total_points": 6,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "1-0",
@@ -564935,9 +564935,9 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-3",
-          "actual": "0-3",
-          "points": 3,
-          "result": "Exact",
+          "actual": "0-6",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Crystal Palace vs Manchester United": {
@@ -565032,7 +565032,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -565129,7 +565129,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -565226,7 +565226,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -565323,7 +565323,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -565420,7 +565420,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -565517,7 +565517,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "3-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -565614,7 +565614,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -565711,7 +565711,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -565808,7 +565808,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-0",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -565905,7 +565905,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "3-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -566002,7 +566002,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -566099,7 +566099,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -566196,7 +566196,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -566293,7 +566293,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-0",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -566390,7 +566390,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -566487,7 +566487,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-0",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -566584,7 +566584,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-0",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -566681,7 +566681,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-0",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -566778,7 +566778,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -566875,7 +566875,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -566972,7 +566972,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -567069,7 +567069,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -567166,7 +567166,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -567263,7 +567263,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -567360,7 +567360,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -567457,7 +567457,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -567554,7 +567554,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -567651,7 +567651,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -567748,7 +567748,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -567845,7 +567845,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -567942,7 +567942,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -568039,7 +568039,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -568136,7 +568136,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -568233,7 +568233,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -568330,7 +568330,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -568427,7 +568427,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -568524,7 +568524,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -568621,7 +568621,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -568663,9 +568663,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 1,
-      "outcome_scores": 5,
-      "total_points": 8,
+      "exact_scores": 0,
+      "outcome_scores": 6,
+      "total_points": 6,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "1-2",
@@ -568718,9 +568718,9 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-3",
-          "actual": "0-3",
-          "points": 3,
-          "result": "Exact",
+          "actual": "0-6",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Crystal Palace vs Manchester United": {
@@ -568815,7 +568815,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -568912,7 +568912,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-0",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -569009,7 +569009,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -569106,7 +569106,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -569203,7 +569203,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -569300,7 +569300,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -569397,7 +569397,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -569494,7 +569494,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -569591,7 +569591,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -569688,7 +569688,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -569785,7 +569785,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -569882,7 +569882,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -569979,7 +569979,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -570076,7 +570076,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -570173,7 +570173,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -570270,7 +570270,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -570367,7 +570367,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -570464,7 +570464,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -570561,7 +570561,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -570658,7 +570658,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-4",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -570755,7 +570755,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -570852,7 +570852,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-0",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -570949,7 +570949,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -571046,7 +571046,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "N/A",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "No Prediction",
           "is_late": false
@@ -571143,7 +571143,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -571240,7 +571240,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -571337,7 +571337,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -571434,7 +571434,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -571531,7 +571531,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -571628,7 +571628,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -571725,7 +571725,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -571822,7 +571822,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -571919,7 +571919,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "N/A",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "No Prediction",
           "is_late": false
@@ -572016,7 +572016,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-4",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -572113,7 +572113,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -572210,7 +572210,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -572307,7 +572307,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -572404,7 +572404,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -572501,7 +572501,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -572598,7 +572598,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -572695,7 +572695,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-4",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -572792,7 +572792,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -572889,7 +572889,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -572986,7 +572986,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -573083,7 +573083,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -573180,7 +573180,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -573277,7 +573277,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -573374,7 +573374,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-0",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -573471,7 +573471,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-0",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -573568,7 +573568,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -573665,7 +573665,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -573762,7 +573762,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -573859,7 +573859,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -573956,7 +573956,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -574053,7 +574053,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -574150,7 +574150,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -574247,7 +574247,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -574344,7 +574344,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -574441,7 +574441,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -574538,7 +574538,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -574635,7 +574635,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "3-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -574732,7 +574732,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-4",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -574829,7 +574829,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -574926,7 +574926,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -575023,7 +575023,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -575120,7 +575120,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -575217,7 +575217,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -575314,7 +575314,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -575411,7 +575411,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -575508,7 +575508,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -575605,7 +575605,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -575702,7 +575702,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -575799,7 +575799,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -575896,7 +575896,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -575938,9 +575938,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 1,
-      "outcome_scores": 5,
-      "total_points": 8,
+      "exact_scores": 0,
+      "outcome_scores": 6,
+      "total_points": 6,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "0-3",
@@ -575993,9 +575993,9 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-3",
-          "actual": "0-3",
-          "points": 3,
-          "result": "Exact",
+          "actual": "0-6",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Crystal Palace vs Manchester United": {
@@ -576090,7 +576090,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -576187,7 +576187,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -576284,7 +576284,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -576381,7 +576381,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -576478,7 +576478,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -576575,7 +576575,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -576672,7 +576672,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-4",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -576769,7 +576769,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -576866,7 +576866,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -576963,7 +576963,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -577060,7 +577060,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -577157,7 +577157,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -577254,7 +577254,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -577351,7 +577351,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-0",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -577448,7 +577448,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -577545,7 +577545,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -577642,7 +577642,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -577684,9 +577684,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 1,
-      "outcome_scores": 1,
-      "total_points": 4,
+      "exact_scores": 0,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "2-0",
@@ -577739,9 +577739,9 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-3",
-          "actual": "0-3",
-          "points": 3,
-          "result": "Exact",
+          "actual": "0-6",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Crystal Palace vs Manchester United": {
@@ -577836,7 +577836,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -577933,7 +577933,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -578030,7 +578030,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -578127,7 +578127,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -578224,7 +578224,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -578266,9 +578266,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 2,
-      "outcome_scores": 3,
-      "total_points": 9,
+      "exact_scores": 1,
+      "outcome_scores": 4,
+      "total_points": 7,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "0-2",
@@ -578321,9 +578321,9 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-3",
-          "actual": "0-3",
-          "points": 3,
-          "result": "Exact",
+          "actual": "0-6",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Crystal Palace vs Manchester United": {
@@ -578418,7 +578418,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -578515,7 +578515,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -578612,7 +578612,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -578709,7 +578709,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -578806,7 +578806,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -578903,7 +578903,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -579000,7 +579000,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -579097,7 +579097,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-0",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -579194,7 +579194,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -579291,7 +579291,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -579388,7 +579388,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -579485,7 +579485,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -579582,7 +579582,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "0-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -579679,7 +579679,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -579776,7 +579776,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -579873,7 +579873,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "3-8",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -579970,7 +579970,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -580067,7 +580067,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-4",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -580164,7 +580164,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -580261,7 +580261,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -580358,7 +580358,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -580455,7 +580455,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -580552,7 +580552,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -580649,7 +580649,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -580746,7 +580746,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -580843,7 +580843,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -580940,7 +580940,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -581037,7 +581037,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -581134,7 +581134,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -581231,7 +581231,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -581328,7 +581328,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -581425,7 +581425,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -581522,7 +581522,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -581619,7 +581619,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -581716,7 +581716,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -581813,7 +581813,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -581910,7 +581910,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -582007,7 +582007,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -582104,7 +582104,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -582201,7 +582201,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-2",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -582298,7 +582298,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "2-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -582395,7 +582395,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-3",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -582492,7 +582492,7 @@
         },
         "Coventry City vs Aston Villa": {
           "pred": "1-1",
-          "actual": "0-3",
+          "actual": "0-6",
           "points": 0,
           "result": "Miss",
           "is_late": false
