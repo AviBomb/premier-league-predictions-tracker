@@ -20599,7 +20599,8 @@
     "confidence": 93,
     "detected_teams": "Ipswich Town vs Newcastle United",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw15_nickpro2899_143",
@@ -20628,7 +20629,8 @@
     "confidence": 97,
     "detected_teams": "Coventry City vs Aston Villa",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw15_Ppky2_149",
@@ -20655,7 +20657,8 @@
     "confidence": 94,
     "detected_teams": "Manchester City vs Chelsea",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw15_Ppky2_150",
@@ -20682,7 +20685,8 @@
     "confidence": 61,
     "detected_teams": "Sunderland vs Nottingham Forest",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw15_nohadayle_149",
@@ -20710,7 +20714,8 @@
     "confidence": 93,
     "detected_teams": "Manchester City vs Chelsea",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw15_antonio5219_147",
@@ -20739,7 +20744,8 @@
     "confidence": 60,
     "detected_teams": "Ipswich Town vs Newcastle United",
     "reason": "prose",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw15_joet2505_150",
@@ -20768,7 +20774,8 @@
     "confidence": 60,
     "detected_teams": "Sunderland vs Nottingham Forest",
     "reason": "prose",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw15_razza119_144",
@@ -20796,7 +20803,8 @@
     "confidence": 75,
     "detected_teams": "Crystal Palace vs Manchester United",
     "reason": "extra word",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw15_razza119_141",
@@ -20824,7 +20832,8 @@
     "confidence": 93,
     "detected_teams": "Arsenal vs AFC Bournemouth",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw15_JuniorG107_149",
@@ -20852,7 +20861,8 @@
     "confidence": 93,
     "detected_teams": "Manchester City vs Chelsea",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw15_JuniorG107_141",
@@ -20880,7 +20890,8 @@
     "confidence": 93,
     "detected_teams": "Arsenal vs AFC Bournemouth",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw15_kyeflint1_143",
@@ -20899,7 +20910,8 @@
     "confidence": 60,
     "detected_teams": "Aston Villa vs Coventry City",
     "reason": "prose",
-    "status": "pending"
+    "status": "rejected",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw15_sjdbdkoswq_144",
@@ -20928,7 +20940,8 @@
     "confidence": 60,
     "detected_teams": "Manchester United vs Crystal Palace",
     "reason": "prose",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw15_TheShaun8109_143",
@@ -20957,7 +20970,8 @@
     "confidence": 100,
     "detected_teams": "Coventry City vs Aston Villa",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw15_hanizahab8032_145",
@@ -20986,7 +21000,8 @@
     "confidence": 95,
     "detected_teams": "Fulham vs Brentford",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw15_LibanAbdin5l_148",
@@ -21005,7 +21020,8 @@
     "confidence": 60,
     "detected_teams": "Leeds United vs Liverpool",
     "reason": "prose",
-    "status": "pending"
+    "status": "rejected",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw15_MarshsyYT_149",
@@ -21032,7 +21048,8 @@
     "confidence": 94,
     "detected_teams": "Manchester City vs Chelsea",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw15_MarshsyYT_143",
@@ -21059,7 +21076,8 @@
     "confidence": 94,
     "detected_teams": "Coventry City vs Aston Villa",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw15_Akarii_141",
@@ -21088,7 +21106,8 @@
     "confidence": 98,
     "detected_teams": "Arsenal vs AFC Bournemouth",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw15_ChristianGonzalezfs9so_147",
@@ -21117,7 +21136,8 @@
     "confidence": 97,
     "detected_teams": "Ipswich Town vs Newcastle United",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw15_denzelrafael2953_141",
