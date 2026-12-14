@@ -569700,17 +569700,37 @@
         "away": "Manchester United",
         "home_logo": "https://resources.premierleague.com/premierleague/badges/70/t31.png",
         "away_logo": "https://resources.premierleague.com/premierleague/badges/70/t1.png",
-        "home_act": 0,
-        "away_act": 0,
-        "home_goals": [],
-        "away_goals": [],
-        "home_goals_summary": "",
-        "away_goals_summary": "",
+        "home_act": 2,
+        "away_act": 1,
+        "home_goals": [
+          {
+            "minute": "35'",
+            "scorer": "Jean-Philippe Mateta",
+            "assist": "Darío Osorio",
+            "type": "G"
+          },
+          {
+            "minute": "59'",
+            "scorer": "Jean-Philippe Mateta",
+            "assist": "Darío Osorio",
+            "type": "G"
+          }
+        ],
+        "away_goals": [
+          {
+            "minute": "81'",
+            "scorer": "Bryan Mbeumo",
+            "assist": "Marcus Rashford",
+            "type": "G"
+          }
+        ],
+        "home_goals_summary": "Jean-Philippe Mateta 35' (assist: Darío Osorio), Jean-Philippe Mateta 59' (assist: Darío Osorio)",
+        "away_goals_summary": "Bryan Mbeumo 81' (assist: Marcus Rashford)",
         "kickoff": "2026-12-13T19:00:00Z",
-        "finished": false,
-        "started": false,
-        "minutes": 0,
-        "status": "UPCOMING"
+        "finished": true,
+        "started": true,
+        "minutes": 90,
+        "status": "FT"
       },
       {
         "id": 146,
@@ -569754,8 +569774,8 @@
         "valid_matches_count": 2,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 1,
-        "total_points": 1,
+        "outcome_scores": 0,
+        "total_points": 0,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "N/A",
@@ -569815,9 +569835,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-2",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -569851,8 +569871,8 @@
         "valid_matches_count": 3,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 1,
-        "total_points": 1,
+        "outcome_scores": 0,
+        "total_points": 0,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "N/A",
@@ -569912,9 +569932,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-2",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -570009,7 +570029,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "0-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -570106,7 +570126,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-3",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -570203,7 +570223,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -570239,8 +570259,8 @@
         "valid_matches_count": 7,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 4,
-        "total_points": 7,
+        "outcome_scores": 3,
+        "total_points": 6,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "N/A",
@@ -570300,9 +570320,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-2",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -570336,8 +570356,8 @@
         "valid_matches_count": 7,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 2,
-        "total_points": 2,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "N/A",
@@ -570397,9 +570417,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-1",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -570494,7 +570514,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-3",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -570591,7 +570611,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -570688,7 +570708,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "0-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -570723,9 +570743,9 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
+        "exact_scores": 0,
         "outcome_scores": 5,
-        "total_points": 8,
+        "total_points": 5,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-3",
@@ -570785,9 +570805,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "0-0",
-            "actual": "0-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -570821,8 +570841,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 2,
-        "total_points": 2,
+        "outcome_scores": 3,
+        "total_points": 3,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-2",
@@ -570882,9 +570902,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "3-2",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -570979,7 +570999,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -571014,9 +571034,9 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 0,
+        "exact_scores": 1,
         "outcome_scores": 4,
-        "total_points": 4,
+        "total_points": 7,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-0",
@@ -571076,9 +571096,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-1",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -571173,7 +571193,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-3",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -571270,7 +571290,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-3",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -571306,8 +571326,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 6,
-        "total_points": 6,
+        "outcome_scores": 5,
+        "total_points": 5,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-2",
@@ -571367,9 +571387,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-1",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -571402,9 +571422,9 @@
         "matches_found": 9,
         "valid_matches_count": 9,
         "late_matches_count": 0,
-        "exact_scores": 0,
+        "exact_scores": 1,
         "outcome_scores": 4,
-        "total_points": 4,
+        "total_points": 7,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-2",
@@ -571464,9 +571484,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-1",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -571561,7 +571581,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -571658,7 +571678,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -571694,8 +571714,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 4,
-        "total_points": 7,
+        "outcome_scores": 5,
+        "total_points": 8,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-2",
@@ -571755,9 +571775,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "3-1",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -571791,8 +571811,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 3,
-        "total_points": 6,
+        "outcome_scores": 4,
+        "total_points": 7,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "0-3",
@@ -571852,9 +571872,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "3-2",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -571887,9 +571907,9 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 0,
+        "exact_scores": 1,
         "outcome_scores": 4,
-        "total_points": 4,
+        "total_points": 7,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-3",
@@ -571949,9 +571969,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-1",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -572046,7 +572066,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-3",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -572143,7 +572163,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-3",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -572178,9 +572198,9 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 0,
+        "exact_scores": 1,
         "outcome_scores": 1,
-        "total_points": 1,
+        "total_points": 4,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-2",
@@ -572240,9 +572260,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-1",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -572276,8 +572296,8 @@
         "valid_matches_count": 9,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 3,
-        "total_points": 3,
+        "outcome_scores": 2,
+        "total_points": 2,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-3",
@@ -572337,9 +572357,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-2",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -572373,8 +572393,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 4,
-        "total_points": 4,
+        "outcome_scores": 5,
+        "total_points": 5,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "3-1",
@@ -572434,9 +572454,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-0",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -572469,9 +572489,9 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
+        "exact_scores": 2,
         "outcome_scores": 2,
-        "total_points": 5,
+        "total_points": 8,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "0-2",
@@ -572531,9 +572551,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-1",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -572566,9 +572586,9 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
+        "exact_scores": 2,
         "outcome_scores": 4,
-        "total_points": 7,
+        "total_points": 10,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-1",
@@ -572628,9 +572648,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-1",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -572725,7 +572745,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -572822,7 +572842,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -572858,8 +572878,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 2,
-        "outcome_scores": 3,
-        "total_points": 9,
+        "outcome_scores": 2,
+        "total_points": 8,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "0-2",
@@ -572919,9 +572939,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-1",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -572955,8 +572975,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 5,
-        "total_points": 5,
+        "outcome_scores": 6,
+        "total_points": 6,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "0-3",
@@ -573016,9 +573036,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "4-3",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -573113,7 +573133,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-3",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -573210,7 +573230,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "N/A",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "No Prediction",
             "is_late": false
@@ -573307,7 +573327,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-3",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -573343,8 +573363,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 4,
-        "total_points": 4,
+        "outcome_scores": 5,
+        "total_points": 5,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-2",
@@ -573404,9 +573424,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "3-1",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -573501,7 +573521,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "0-1",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -573598,7 +573618,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "N/A",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "No Prediction",
             "is_late": false
@@ -573634,8 +573654,8 @@
         "valid_matches_count": 9,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 3,
-        "total_points": 3,
+        "outcome_scores": 2,
+        "total_points": 2,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-1",
@@ -573695,9 +573715,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-2",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -573792,7 +573812,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -573828,8 +573848,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 6,
-        "total_points": 6,
+        "outcome_scores": 5,
+        "total_points": 5,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "0-1",
@@ -573889,9 +573909,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-1",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -573924,9 +573944,9 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 0,
+        "exact_scores": 1,
         "outcome_scores": 3,
-        "total_points": 3,
+        "total_points": 6,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-3",
@@ -573986,9 +574006,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-1",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -574083,7 +574103,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-3",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -574180,7 +574200,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -574277,7 +574297,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-3",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -574313,8 +574333,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 5,
-        "total_points": 5,
+        "outcome_scores": 6,
+        "total_points": 6,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "2-1",
@@ -574374,9 +574394,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "3-1",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -574471,7 +574491,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-3",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -574507,8 +574527,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 6,
-        "total_points": 6,
+        "outcome_scores": 5,
+        "total_points": 5,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "0-1",
@@ -574568,9 +574588,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-2",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -574665,7 +574685,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "0-3",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -574700,9 +574720,9 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 0,
+        "exact_scores": 1,
         "outcome_scores": 4,
-        "total_points": 4,
+        "total_points": 7,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-3",
@@ -574762,9 +574782,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-1",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -574798,8 +574818,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 5,
-        "total_points": 5,
+        "outcome_scores": 4,
+        "total_points": 4,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-2",
@@ -574859,9 +574879,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-2",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -574956,7 +574976,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-3",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -575053,7 +575073,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "0-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -575150,7 +575170,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -575186,8 +575206,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 2,
-        "total_points": 2,
+        "outcome_scores": 3,
+        "total_points": 3,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-3",
@@ -575247,9 +575267,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-0",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -575282,9 +575302,9 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
+        "exact_scores": 2,
         "outcome_scores": 3,
-        "total_points": 6,
+        "total_points": 9,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "0-1",
@@ -575344,9 +575364,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-1",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -575380,8 +575400,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 7,
-        "total_points": 10,
+        "outcome_scores": 6,
+        "total_points": 9,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-2",
@@ -575441,9 +575461,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-2",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -575538,7 +575558,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-3",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -575574,8 +575594,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 3,
-        "total_points": 6,
+        "outcome_scores": 2,
+        "total_points": 5,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-1",
@@ -575635,9 +575655,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-2",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -575732,7 +575752,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "0-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -575768,8 +575788,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 3,
-        "total_points": 3,
+        "outcome_scores": 4,
+        "total_points": 4,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-5",
@@ -575829,9 +575849,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "5-1",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -575865,8 +575885,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 3,
-        "total_points": 3,
+        "outcome_scores": 4,
+        "total_points": 4,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-3",
@@ -575926,9 +575946,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-0",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -575962,8 +575982,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 5,
-        "total_points": 5,
+        "outcome_scores": 6,
+        "total_points": 6,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-2",
@@ -576023,9 +576043,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "3-1",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -576120,7 +576140,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "0-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -576156,8 +576176,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 7,
-        "total_points": 10,
+        "outcome_scores": 6,
+        "total_points": 9,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "0-2",
@@ -576217,9 +576237,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-1",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -576314,7 +576334,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-3",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -576411,7 +576431,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -576446,9 +576466,9 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
+        "exact_scores": 2,
         "outcome_scores": 4,
-        "total_points": 7,
+        "total_points": 10,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "0-2",
@@ -576508,9 +576528,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-1",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -576605,7 +576625,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-3",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -576702,7 +576722,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "0-1",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -576737,9 +576757,9 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
+        "exact_scores": 0,
         "outcome_scores": 4,
-        "total_points": 7,
+        "total_points": 4,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-2",
@@ -576799,9 +576819,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "0-0",
-            "actual": "0-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -576896,7 +576916,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-3",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -576993,7 +577013,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-3",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -577029,8 +577049,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 2,
-        "outcome_scores": 3,
-        "total_points": 9,
+        "outcome_scores": 4,
+        "total_points": 10,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "0-2",
@@ -577090,9 +577110,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "3-1",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -577126,8 +577146,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 6,
-        "total_points": 9,
+        "outcome_scores": 5,
+        "total_points": 8,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "2-3",
@@ -577187,9 +577207,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-1",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -577284,7 +577304,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -577381,7 +577401,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -577417,8 +577437,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 4,
-        "total_points": 7,
+        "outcome_scores": 3,
+        "total_points": 6,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-1",
@@ -577478,9 +577498,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-2",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -577514,8 +577534,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 3,
-        "total_points": 3,
+        "outcome_scores": 2,
+        "total_points": 2,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "0-1",
@@ -577575,9 +577595,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-2",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -577611,8 +577631,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 4,
-        "total_points": 4,
+        "outcome_scores": 5,
+        "total_points": 5,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-2",
@@ -577672,9 +577692,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "3-1",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -577769,7 +577789,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -577805,8 +577825,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 5,
-        "total_points": 5,
+        "outcome_scores": 4,
+        "total_points": 4,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "0-3",
@@ -577866,9 +577886,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-1",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -577963,7 +577983,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "0-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -578060,7 +578080,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "0-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss (Disqualified - Edited Comment)",
             "is_late": false
@@ -578157,7 +578177,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "0-3",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -578193,8 +578213,8 @@
         "valid_matches_count": 9,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 7,
-        "total_points": 10,
+        "outcome_scores": 6,
+        "total_points": 9,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-2",
@@ -578254,9 +578274,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-2",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -578351,7 +578371,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-3",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -578448,7 +578468,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-3",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -578484,8 +578504,8 @@
         "valid_matches_count": 9,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 2,
-        "total_points": 5,
+        "outcome_scores": 1,
+        "total_points": 4,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "0-2",
@@ -578545,9 +578565,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "3-3",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -578581,8 +578601,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 7,
-        "total_points": 7,
+        "outcome_scores": 6,
+        "total_points": 6,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-2",
@@ -578642,9 +578662,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-2",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -578678,8 +578698,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 5,
-        "total_points": 5,
+        "outcome_scores": 6,
+        "total_points": 6,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-2",
@@ -578739,9 +578759,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "3-2",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -578836,7 +578856,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-3",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -578872,8 +578892,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 5,
-        "total_points": 5,
+        "outcome_scores": 4,
+        "total_points": 4,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-2",
@@ -578933,9 +578953,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-1",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -579030,7 +579050,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -579127,7 +579147,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "N/A",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "No Prediction",
             "is_late": false
@@ -579163,8 +579183,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 5,
-        "total_points": 8,
+        "outcome_scores": 6,
+        "total_points": 9,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-1",
@@ -579224,9 +579244,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "3-2",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -579260,8 +579280,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 4,
-        "total_points": 4,
+        "outcome_scores": 3,
+        "total_points": 3,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-1",
@@ -579321,9 +579341,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-1",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -579357,8 +579377,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 4,
-        "total_points": 7,
+        "outcome_scores": 3,
+        "total_points": 6,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "0-2",
@@ -579418,9 +579438,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-1",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -579515,7 +579535,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -579551,8 +579571,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 5,
-        "total_points": 5,
+        "outcome_scores": 6,
+        "total_points": 6,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-2",
@@ -579612,9 +579632,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "3-1",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -579648,8 +579668,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 6,
-        "total_points": 6,
+        "outcome_scores": 7,
+        "total_points": 7,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "0-3",
@@ -579709,9 +579729,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "3-1",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -579745,8 +579765,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 3,
-        "total_points": 6,
+        "outcome_scores": 2,
+        "total_points": 5,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "0-2",
@@ -579806,9 +579826,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-1",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -579903,7 +579923,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -579938,9 +579958,9 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 0,
+        "exact_scores": 1,
         "outcome_scores": 2,
-        "total_points": 2,
+        "total_points": 5,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "2-1",
@@ -580000,9 +580020,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-1",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -580097,7 +580117,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -580133,8 +580153,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 4,
-        "total_points": 7,
+        "outcome_scores": 3,
+        "total_points": 6,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-2",
@@ -580194,9 +580214,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-2",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -580230,8 +580250,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 6,
-        "total_points": 6,
+        "outcome_scores": 7,
+        "total_points": 7,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "0-3",
@@ -580291,9 +580311,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "5-0",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -580327,8 +580347,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 6,
-        "total_points": 6,
+        "outcome_scores": 5,
+        "total_points": 5,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-1",
@@ -580388,9 +580408,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-2",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -580424,8 +580444,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 6,
-        "total_points": 6,
+        "outcome_scores": 5,
+        "total_points": 5,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-2",
@@ -580485,9 +580505,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-1",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -580582,7 +580602,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-3",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -580679,7 +580699,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-3",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -580715,8 +580735,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 2,
-        "total_points": 5,
+        "outcome_scores": 1,
+        "total_points": 4,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "0-2",
@@ -580776,9 +580796,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-2",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -580812,8 +580832,8 @@
         "valid_matches_count": 9,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 3,
-        "total_points": 3,
+        "outcome_scores": 4,
+        "total_points": 4,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-2",
@@ -580873,9 +580893,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-0",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -580909,8 +580929,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 2,
-        "outcome_scores": 3,
-        "total_points": 9,
+        "outcome_scores": 4,
+        "total_points": 10,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "0-2",
@@ -580970,9 +580990,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-0",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -581067,7 +581087,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -581164,7 +581184,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-3",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -581200,8 +581220,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 4,
-        "total_points": 4,
+        "outcome_scores": 5,
+        "total_points": 5,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-2",
@@ -581261,9 +581281,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-0",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -581358,7 +581378,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-4",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -581455,7 +581475,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-3",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -581552,7 +581572,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -581649,7 +581669,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -581685,8 +581705,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 4,
-        "total_points": 4,
+        "outcome_scores": 5,
+        "total_points": 5,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-3",
@@ -581746,9 +581766,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-0",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -581843,7 +581863,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "3-4",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -581879,8 +581899,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 3,
-        "total_points": 6,
+        "outcome_scores": 4,
+        "total_points": 7,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-2",
@@ -581940,9 +581960,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "3-2",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -581975,9 +581995,9 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 0,
+        "exact_scores": 1,
         "outcome_scores": 5,
-        "total_points": 5,
+        "total_points": 8,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-2",
@@ -582037,9 +582057,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-1",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -582134,7 +582154,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -582170,8 +582190,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 4,
-        "total_points": 7,
+        "outcome_scores": 3,
+        "total_points": 6,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-1",
@@ -582231,9 +582251,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-2",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -582328,7 +582348,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-3",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -582364,8 +582384,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 4,
-        "total_points": 7,
+        "outcome_scores": 5,
+        "total_points": 8,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "0-2",
@@ -582425,9 +582445,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-0",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -582522,7 +582542,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "0-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -582619,7 +582639,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "0-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -582716,7 +582736,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -582752,8 +582772,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 2,
-        "total_points": 5,
+        "outcome_scores": 1,
+        "total_points": 4,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-1",
@@ -582813,9 +582833,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-2",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -582849,8 +582869,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 8,
-        "total_points": 8,
+        "outcome_scores": 7,
+        "total_points": 7,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-3",
@@ -582910,9 +582930,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-1",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -582946,8 +582966,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 4,
-        "total_points": 7,
+        "outcome_scores": 3,
+        "total_points": 6,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "2-3",
@@ -583007,9 +583027,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "3-3",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -583104,7 +583124,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "0-1",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -583139,9 +583159,9 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 2,
+        "exact_scores": 1,
         "outcome_scores": 4,
-        "total_points": 10,
+        "total_points": 7,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-2",
@@ -583201,9 +583221,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "0-0",
-            "actual": "0-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -583237,8 +583257,8 @@
         "valid_matches_count": 9,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 6,
-        "total_points": 6,
+        "outcome_scores": 7,
+        "total_points": 7,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "0-3",
@@ -583298,9 +583318,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-0",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -583334,8 +583354,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 6,
-        "total_points": 9,
+        "outcome_scores": 5,
+        "total_points": 8,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-2",
@@ -583395,9 +583415,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-2",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -583431,8 +583451,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 4,
-        "total_points": 4,
+        "outcome_scores": 5,
+        "total_points": 5,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-3",
@@ -583492,9 +583512,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "3-2",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -583589,7 +583609,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -583625,8 +583645,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 2,
-        "total_points": 5,
+        "outcome_scores": 3,
+        "total_points": 6,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "0-2",
@@ -583686,9 +583706,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "3-1",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -583783,7 +583803,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-3",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -583818,9 +583838,9 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
+        "exact_scores": 2,
         "outcome_scores": 3,
-        "total_points": 6,
+        "total_points": 9,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "2-1",
@@ -583880,9 +583900,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-1",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -583977,7 +583997,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-4",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -584013,8 +584033,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 4,
-        "total_points": 7,
+        "outcome_scores": 5,
+        "total_points": 8,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "0-2",
@@ -584074,9 +584094,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "3-1",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -584110,8 +584130,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 6,
-        "total_points": 6,
+        "outcome_scores": 5,
+        "total_points": 5,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-2",
@@ -584171,9 +584191,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-1",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -584268,7 +584288,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -584365,7 +584385,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "0-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -584401,8 +584421,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 1,
-        "total_points": 1,
+        "outcome_scores": 0,
+        "total_points": 0,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "2-1",
@@ -584462,9 +584482,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-2",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -584498,8 +584518,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 4,
-        "total_points": 7,
+        "outcome_scores": 3,
+        "total_points": 6,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "0-2",
@@ -584559,9 +584579,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-1",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -584594,9 +584614,9 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
+        "exact_scores": 2,
         "outcome_scores": 3,
-        "total_points": 6,
+        "total_points": 9,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "0-2",
@@ -584656,9 +584676,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-1",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -584753,7 +584773,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-3",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -584789,8 +584809,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 2,
-        "outcome_scores": 5,
-        "total_points": 11,
+        "outcome_scores": 4,
+        "total_points": 10,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "0-2",
@@ -584850,9 +584870,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-2",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -584947,7 +584967,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -585044,7 +585064,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "0-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -585141,7 +585161,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "N/A",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "No Prediction",
             "is_late": false
@@ -585238,7 +585258,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "0-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -585274,8 +585294,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 4,
-        "total_points": 7,
+        "outcome_scores": 5,
+        "total_points": 8,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-3",
@@ -585335,9 +585355,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-0",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -585432,7 +585452,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -585468,8 +585488,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 5,
-        "total_points": 5,
+        "outcome_scores": 6,
+        "total_points": 6,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-2",
@@ -585529,9 +585549,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-0",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -585565,8 +585585,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 6,
-        "total_points": 6,
+        "outcome_scores": 5,
+        "total_points": 5,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-2",
@@ -585626,9 +585646,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-1",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -585723,7 +585743,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-3",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -585758,9 +585778,9 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
+        "exact_scores": 0,
         "outcome_scores": 4,
-        "total_points": 7,
+        "total_points": 4,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-3",
@@ -585820,9 +585840,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "0-0",
-            "actual": "0-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -585917,7 +585937,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -585953,8 +585973,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 1,
-        "total_points": 1,
+        "outcome_scores": 2,
+        "total_points": 2,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-1",
@@ -586014,9 +586034,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "3-2",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -586111,7 +586131,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-4",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -586147,8 +586167,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 5,
-        "total_points": 8,
+        "outcome_scores": 4,
+        "total_points": 7,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-2",
@@ -586208,9 +586228,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-2",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -586305,7 +586325,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "0-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -586341,8 +586361,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 4,
-        "total_points": 7,
+        "outcome_scores": 3,
+        "total_points": 6,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "0-2",
@@ -586402,9 +586422,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "3-3",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -586438,8 +586458,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 6,
-        "total_points": 6,
+        "outcome_scores": 5,
+        "total_points": 5,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-0",
@@ -586499,9 +586519,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-1",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -586596,7 +586616,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -586693,7 +586713,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -586729,8 +586749,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 2,
-        "total_points": 5,
+        "outcome_scores": 1,
+        "total_points": 4,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-1",
@@ -586790,9 +586810,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-1",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -586887,7 +586907,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -586984,7 +587004,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "0-1",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -587020,8 +587040,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 4,
-        "total_points": 4,
+        "outcome_scores": 5,
+        "total_points": 5,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-3",
@@ -587081,9 +587101,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "3-2",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -587178,7 +587198,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -587214,8 +587234,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 7,
-        "total_points": 10,
+        "outcome_scores": 6,
+        "total_points": 9,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-2",
@@ -587275,9 +587295,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "4-4",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -587311,8 +587331,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 5,
-        "total_points": 5,
+        "outcome_scores": 4,
+        "total_points": 4,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-1",
@@ -587372,9 +587392,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-1",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -587469,7 +587489,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-4",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -587566,7 +587586,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-3",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -587602,8 +587622,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 2,
-        "total_points": 5,
+        "outcome_scores": 1,
+        "total_points": 4,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-1",
@@ -587663,9 +587683,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-1",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -587760,7 +587780,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -587857,7 +587877,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "0-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -587954,7 +587974,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -587990,8 +588010,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 1,
-        "total_points": 1,
+        "outcome_scores": 0,
+        "total_points": 0,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-1",
@@ -588051,9 +588071,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-2",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -588087,8 +588107,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 2,
-        "total_points": 2,
+        "outcome_scores": 3,
+        "total_points": 3,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "0-3",
@@ -588148,9 +588168,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-0",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -588184,8 +588204,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 3,
-        "total_points": 3,
+        "outcome_scores": 4,
+        "total_points": 4,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-3",
@@ -588245,9 +588265,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "3-2",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -588281,8 +588301,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 4,
-        "total_points": 7,
+        "outcome_scores": 3,
+        "total_points": 6,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "0-2",
@@ -588342,9 +588362,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-2",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -588378,8 +588398,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 5,
-        "total_points": 8,
+        "outcome_scores": 4,
+        "total_points": 7,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-2",
@@ -588439,9 +588459,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-1",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -588536,7 +588556,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -588633,7 +588653,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -588669,8 +588689,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 3,
-        "total_points": 3,
+        "outcome_scores": 2,
+        "total_points": 2,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-1",
@@ -588730,9 +588750,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "3-3",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -588765,9 +588785,9 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 0,
+        "exact_scores": 1,
         "outcome_scores": 4,
-        "total_points": 4,
+        "total_points": 7,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-2",
@@ -588827,9 +588847,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-1",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -588863,8 +588883,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 6,
-        "total_points": 9,
+        "outcome_scores": 5,
+        "total_points": 8,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-2",
@@ -588924,9 +588944,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-1",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -589021,7 +589041,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -589056,9 +589076,9 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
+        "exact_scores": 0,
         "outcome_scores": 4,
-        "total_points": 7,
+        "total_points": 4,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-1",
@@ -589118,9 +589138,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "0-0",
-            "actual": "0-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -589154,8 +589174,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 6,
-        "total_points": 9,
+        "outcome_scores": 5,
+        "total_points": 8,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "0-2",
@@ -589215,9 +589235,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-2",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -589312,7 +589332,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-3",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -589348,8 +589368,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 5,
-        "total_points": 5,
+        "outcome_scores": 4,
+        "total_points": 4,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "0-1",
@@ -589409,9 +589429,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-2",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -589445,8 +589465,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 6,
-        "total_points": 6,
+        "outcome_scores": 5,
+        "total_points": 5,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-2",
@@ -589506,9 +589526,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-2",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -589542,8 +589562,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 3,
-        "total_points": 3,
+        "outcome_scores": 2,
+        "total_points": 2,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "2-2",
@@ -589603,9 +589623,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-1",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -589700,7 +589720,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -589797,7 +589817,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -589833,8 +589853,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 5,
-        "total_points": 5,
+        "outcome_scores": 4,
+        "total_points": 4,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-3",
@@ -589894,9 +589914,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-1",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -589929,9 +589949,9 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 0,
+        "exact_scores": 1,
         "outcome_scores": 4,
-        "total_points": 4,
+        "total_points": 7,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-1",
@@ -589991,9 +590011,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-1",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -590027,8 +590047,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 6,
-        "total_points": 9,
+        "outcome_scores": 5,
+        "total_points": 8,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-2",
@@ -590088,9 +590108,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-2",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -590185,7 +590205,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "0-3",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -590221,8 +590241,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 6,
-        "total_points": 6,
+        "outcome_scores": 5,
+        "total_points": 5,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-2",
@@ -590282,9 +590302,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "3-3",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -590379,7 +590399,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -590476,7 +590496,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "0-1",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -590573,7 +590593,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "3-4",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -590609,8 +590629,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 3,
-        "total_points": 3,
+        "outcome_scores": 4,
+        "total_points": 4,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-2",
@@ -590670,9 +590690,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "3-1",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -590767,7 +590787,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -590864,7 +590884,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -590900,8 +590920,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 4,
-        "total_points": 4,
+        "outcome_scores": 3,
+        "total_points": 3,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-2",
@@ -590961,9 +590981,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-1",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -591058,7 +591078,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-4",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -591155,7 +591175,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -591191,8 +591211,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 3,
-        "total_points": 3,
+        "outcome_scores": 4,
+        "total_points": 4,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "3-2",
@@ -591252,9 +591272,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "3-2",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -591288,8 +591308,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 2,
-        "total_points": 2,
+        "outcome_scores": 3,
+        "total_points": 3,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "2-2",
@@ -591349,9 +591369,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "3-2",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -591385,8 +591405,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 2,
-        "outcome_scores": 6,
-        "total_points": 12,
+        "outcome_scores": 5,
+        "total_points": 11,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "2-1",
@@ -591446,9 +591466,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "3-3",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -591482,8 +591502,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 4,
-        "total_points": 4,
+        "outcome_scores": 5,
+        "total_points": 5,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-2",
@@ -591543,9 +591563,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-0",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -591640,7 +591660,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-3",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -591676,8 +591696,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 2,
-        "total_points": 2,
+        "outcome_scores": 3,
+        "total_points": 3,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-0",
@@ -591737,9 +591757,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-0",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -591834,7 +591854,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -591870,8 +591890,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 3,
-        "total_points": 3,
+        "outcome_scores": 4,
+        "total_points": 4,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-3",
@@ -591931,9 +591951,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "3-0",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -591967,8 +591987,8 @@
         "valid_matches_count": 9,
         "late_matches_count": 0,
         "exact_scores": 3,
-        "outcome_scores": 3,
-        "total_points": 12,
+        "outcome_scores": 2,
+        "total_points": 11,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "0-2",
@@ -592028,9 +592048,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-2",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -592125,7 +592145,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -592161,8 +592181,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 6,
-        "total_points": 9,
+        "outcome_scores": 5,
+        "total_points": 8,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "0-2",
@@ -592222,9 +592242,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-1",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -592258,8 +592278,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 6,
-        "total_points": 6,
+        "outcome_scores": 5,
+        "total_points": 5,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "2-2",
@@ -592319,9 +592339,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-1",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -592416,7 +592436,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "0-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -592513,7 +592533,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -592610,7 +592630,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "N/A",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "No Prediction",
             "is_late": false
@@ -592646,8 +592666,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 3,
-        "total_points": 6,
+        "outcome_scores": 4,
+        "total_points": 7,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "0-2",
@@ -592707,9 +592727,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-0",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -592743,8 +592763,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 3,
-        "total_points": 6,
+        "outcome_scores": 4,
+        "total_points": 7,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-3",
@@ -592804,9 +592824,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-0",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -592901,7 +592921,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -592937,8 +592957,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 7,
-        "total_points": 7,
+        "outcome_scores": 6,
+        "total_points": 6,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-2",
@@ -592998,9 +593018,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-2",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -593033,9 +593053,9 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 0,
+        "exact_scores": 1,
         "outcome_scores": 4,
-        "total_points": 4,
+        "total_points": 7,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-2",
@@ -593095,9 +593115,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-1",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -593192,7 +593212,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -593289,7 +593309,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -593324,9 +593344,9 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 0,
+        "exact_scores": 1,
         "outcome_scores": 3,
-        "total_points": 3,
+        "total_points": 6,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-2",
@@ -593386,9 +593406,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-1",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -593483,7 +593503,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "0-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -593519,8 +593539,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 4,
-        "total_points": 4,
+        "outcome_scores": 5,
+        "total_points": 5,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-2",
@@ -593580,9 +593600,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "3-1",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -593677,7 +593697,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "0-1",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -593774,7 +593794,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "0-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -593810,8 +593830,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 3,
-        "total_points": 6,
+        "outcome_scores": 4,
+        "total_points": 7,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-2",
@@ -593871,9 +593891,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-0",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -593968,7 +593988,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -594065,7 +594085,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -594101,8 +594121,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 5,
-        "total_points": 5,
+        "outcome_scores": 6,
+        "total_points": 6,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-3",
@@ -594162,9 +594182,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "5-1",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -594259,7 +594279,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-5",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -594356,7 +594376,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-5",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss (Disqualified - Edited Comment)",
             "is_late": false
@@ -594392,8 +594412,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 5,
-        "total_points": 5,
+        "outcome_scores": 4,
+        "total_points": 4,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-1",
@@ -594453,9 +594473,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-2",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -594488,9 +594508,9 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 0,
+        "exact_scores": 1,
         "outcome_scores": 2,
-        "total_points": 2,
+        "total_points": 5,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "2-1",
@@ -594550,9 +594570,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-1",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -594586,8 +594606,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 2,
-        "outcome_scores": 5,
-        "total_points": 11,
+        "outcome_scores": 4,
+        "total_points": 10,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "0-2",
@@ -594647,9 +594667,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-1",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -594682,9 +594702,9 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
+        "exact_scores": 2,
         "outcome_scores": 4,
-        "total_points": 7,
+        "total_points": 10,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "0-2",
@@ -594744,9 +594764,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-1",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -594780,8 +594800,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 3,
-        "total_points": 6,
+        "outcome_scores": 2,
+        "total_points": 5,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-1",
@@ -594841,9 +594861,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-2",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -594938,7 +594958,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -595035,7 +595055,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "0-1",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -595071,8 +595091,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 4,
-        "total_points": 4,
+        "outcome_scores": 5,
+        "total_points": 5,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-2",
@@ -595132,9 +595152,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "3-0",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -595168,8 +595188,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 5,
-        "total_points": 8,
+        "outcome_scores": 4,
+        "total_points": 7,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "0-2",
@@ -595229,9 +595249,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "3-3",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -595326,7 +595346,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-3",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -595423,7 +595443,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -595459,8 +595479,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 5,
-        "total_points": 8,
+        "outcome_scores": 4,
+        "total_points": 7,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "0-2",
@@ -595520,9 +595540,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-1",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -595556,8 +595576,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 5,
-        "total_points": 8,
+        "outcome_scores": 4,
+        "total_points": 7,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "0-2",
@@ -595617,9 +595637,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "3-3",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -595714,7 +595734,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -595750,8 +595770,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 3,
-        "total_points": 3,
+        "outcome_scores": 2,
+        "total_points": 2,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-2",
@@ -595811,9 +595831,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-2",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -595847,8 +595867,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 7,
-        "total_points": 10,
+        "outcome_scores": 6,
+        "total_points": 9,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-2",
@@ -595908,9 +595928,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-2",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -595944,8 +595964,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 6,
-        "total_points": 9,
+        "outcome_scores": 5,
+        "total_points": 8,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "0-2",
@@ -596005,9 +596025,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-1",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -596102,7 +596122,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -596137,9 +596157,9 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 0,
+        "exact_scores": 1,
         "outcome_scores": 4,
-        "total_points": 4,
+        "total_points": 7,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "2-1",
@@ -596199,9 +596219,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-1",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -596296,7 +596316,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -596332,8 +596352,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 4,
-        "total_points": 4,
+        "outcome_scores": 5,
+        "total_points": 5,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-1",
@@ -596393,9 +596413,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "3-2",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -596429,8 +596449,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 3,
-        "total_points": 3,
+        "outcome_scores": 2,
+        "total_points": 2,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "0-1",
@@ -596490,9 +596510,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-2",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -596526,8 +596546,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 5,
-        "total_points": 5,
+        "outcome_scores": 4,
+        "total_points": 4,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-2",
@@ -596587,9 +596607,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-1",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -596684,7 +596704,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "0-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -596781,7 +596801,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-3",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -596878,7 +596898,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-3",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -596914,8 +596934,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 2,
-        "total_points": 5,
+        "outcome_scores": 3,
+        "total_points": 6,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "0-2",
@@ -596975,9 +596995,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-0",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -597011,8 +597031,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 3,
-        "total_points": 3,
+        "outcome_scores": 4,
+        "total_points": 4,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-3",
@@ -597072,9 +597092,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "3-2",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -597107,9 +597127,9 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
+        "exact_scores": 2,
         "outcome_scores": 2,
-        "total_points": 5,
+        "total_points": 8,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-3",
@@ -597169,9 +597189,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-1",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -597205,8 +597225,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 5,
-        "total_points": 8,
+        "outcome_scores": 4,
+        "total_points": 7,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "0-2",
@@ -597266,9 +597286,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "3-3",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -597363,7 +597383,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-3",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -597460,7 +597480,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -597557,7 +597577,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-3",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -597593,8 +597613,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 6,
-        "total_points": 6,
+        "outcome_scores": 5,
+        "total_points": 5,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "0-3",
@@ -597654,9 +597674,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-2",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -597690,8 +597710,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 6,
-        "total_points": 6,
+        "outcome_scores": 5,
+        "total_points": 5,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-2",
@@ -597751,9 +597771,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-2",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -597787,8 +597807,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 1,
-        "total_points": 1,
+        "outcome_scores": 2,
+        "total_points": 2,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-1",
@@ -597848,9 +597868,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-0",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -597883,9 +597903,9 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
+        "exact_scores": 0,
         "outcome_scores": 5,
-        "total_points": 8,
+        "total_points": 5,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-2",
@@ -597945,9 +597965,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "0-0",
-            "actual": "0-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -598042,7 +598062,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -598139,7 +598159,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-3",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -598175,8 +598195,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 6,
-        "total_points": 6,
+        "outcome_scores": 5,
+        "total_points": 5,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-2",
@@ -598236,9 +598256,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-1",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -598271,9 +598291,9 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
+        "exact_scores": 2,
         "outcome_scores": 3,
-        "total_points": 6,
+        "total_points": 9,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "0-0",
@@ -598333,9 +598353,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-1",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -598430,7 +598450,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -598527,7 +598547,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "0-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -598624,7 +598644,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "0-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -598721,7 +598741,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-3",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss (Disqualified - Edited Comment)",
             "is_late": false
@@ -598818,7 +598838,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-4",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -598915,7 +598935,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "0-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -598950,9 +598970,9 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 0,
+        "exact_scores": 1,
         "outcome_scores": 2,
-        "total_points": 2,
+        "total_points": 5,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-3",
@@ -599012,9 +599032,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-1",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -599048,8 +599068,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 2,
-        "total_points": 2,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "2-0",
@@ -599109,9 +599129,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-1",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -599145,8 +599165,8 @@
         "valid_matches_count": 9,
         "late_matches_count": 0,
         "exact_scores": 2,
-        "outcome_scores": 2,
-        "total_points": 8,
+        "outcome_scores": 3,
+        "total_points": 9,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "0-2",
@@ -599206,9 +599226,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "3-2",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -599303,7 +599323,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-3",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -599400,7 +599420,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-3",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -599497,7 +599517,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-3",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -599533,8 +599553,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 6,
-        "total_points": 6,
+        "outcome_scores": 5,
+        "total_points": 5,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-2",
@@ -599594,9 +599614,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-1",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -599630,8 +599650,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 8,
-        "total_points": 8,
+        "outcome_scores": 7,
+        "total_points": 7,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-2",
@@ -599691,9 +599711,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-2",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -599788,7 +599808,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -599885,7 +599905,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -599982,7 +600002,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "0-1",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -600018,8 +600038,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 4,
-        "total_points": 7,
+        "outcome_scores": 5,
+        "total_points": 8,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "0-2",
@@ -600079,9 +600099,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "3-2",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -600115,8 +600135,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 3,
-        "total_points": 3,
+        "outcome_scores": 4,
+        "total_points": 4,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-1",
@@ -600176,9 +600196,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "3-2",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -600211,9 +600231,9 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 0,
+        "exact_scores": 1,
         "outcome_scores": 5,
-        "total_points": 5,
+        "total_points": 8,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "0-1",
@@ -600273,9 +600293,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-1",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -600370,9 +600390,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-1",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
-            "result": "Miss (Disqualified - Edited Comment)",
+            "result": "Exact (Disqualified - Edited Comment)",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -600406,8 +600426,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 6,
-        "total_points": 6,
+        "outcome_scores": 5,
+        "total_points": 5,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-2",
@@ -600467,9 +600487,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-2",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -600503,8 +600523,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 4,
-        "total_points": 7,
+        "outcome_scores": 3,
+        "total_points": 6,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-1",
@@ -600564,9 +600584,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-2",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -600661,7 +600681,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-3",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -600697,8 +600717,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 4,
-        "total_points": 4,
+        "outcome_scores": 3,
+        "total_points": 3,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-1",
@@ -600758,9 +600778,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-1",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -600794,8 +600814,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 4,
-        "total_points": 7,
+        "outcome_scores": 3,
+        "total_points": 6,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-2",
@@ -600855,9 +600875,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-2",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -600952,7 +600972,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "0-4",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -600988,8 +601008,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 5,
-        "total_points": 5,
+        "outcome_scores": 4,
+        "total_points": 4,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-2",
@@ -601049,9 +601069,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-2",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -601085,8 +601105,8 @@
         "valid_matches_count": 9,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 2,
-        "total_points": 2,
+        "outcome_scores": 3,
+        "total_points": 3,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "2-1",
@@ -601146,9 +601166,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "3-1",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -601243,7 +601263,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-3",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -601278,9 +601298,9 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
+        "exact_scores": 2,
         "outcome_scores": 3,
-        "total_points": 6,
+        "total_points": 9,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "2-0",
@@ -601340,9 +601360,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-1",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -601437,7 +601457,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "0-3",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -601534,7 +601554,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -601570,8 +601590,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 6,
-        "total_points": 6,
+        "outcome_scores": 5,
+        "total_points": 5,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-2",
@@ -601631,9 +601651,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-2",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -601728,7 +601748,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "N/A",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "No Prediction",
             "is_late": false
@@ -601825,7 +601845,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-5",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -601860,9 +601880,9 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 0,
+        "exact_scores": 1,
         "outcome_scores": 5,
-        "total_points": 5,
+        "total_points": 8,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-2",
@@ -601922,9 +601942,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-1",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -601958,8 +601978,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 7,
-        "total_points": 10,
+        "outcome_scores": 6,
+        "total_points": 9,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-3",
@@ -602019,9 +602039,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-2",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -602054,9 +602074,9 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 0,
+        "exact_scores": 1,
         "outcome_scores": 3,
-        "total_points": 3,
+        "total_points": 6,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "2-2",
@@ -602116,9 +602136,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-1",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -602213,7 +602233,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -602249,8 +602269,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 5,
-        "total_points": 8,
+        "outcome_scores": 4,
+        "total_points": 7,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "0-2",
@@ -602310,9 +602330,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-2",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -602345,9 +602365,9 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 0,
+        "exact_scores": 1,
         "outcome_scores": 3,
-        "total_points": 3,
+        "total_points": 6,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-1",
@@ -602407,9 +602427,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-1",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -602504,7 +602524,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -602601,7 +602621,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -602637,8 +602657,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 8,
-        "total_points": 8,
+        "outcome_scores": 7,
+        "total_points": 7,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "0-1",
@@ -602698,9 +602718,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-1",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -602795,7 +602815,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-2",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -602892,7 +602912,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "0-3",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -602989,7 +603009,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-3",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -603024,9 +603044,9 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
+        "exact_scores": 2,
         "outcome_scores": 1,
-        "total_points": 4,
+        "total_points": 7,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-1",
@@ -603086,9 +603106,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-1",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -603183,7 +603203,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-3",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -603280,7 +603300,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-4",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -603377,7 +603397,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-3",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -603413,8 +603433,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 6,
-        "total_points": 6,
+        "outcome_scores": 5,
+        "total_points": 5,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-1",
@@ -603474,9 +603494,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-1",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -603510,8 +603530,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 4,
-        "total_points": 4,
+        "outcome_scores": 3,
+        "total_points": 3,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "0-1",
@@ -603571,9 +603591,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-1",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -603607,8 +603627,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 4,
-        "total_points": 4,
+        "outcome_scores": 3,
+        "total_points": 3,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "0-3",
@@ -603668,9 +603688,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-1",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -603703,9 +603723,9 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 0,
+        "exact_scores": 1,
         "outcome_scores": 1,
-        "total_points": 1,
+        "total_points": 4,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "2-3",
@@ -603765,9 +603785,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-1",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -603801,8 +603821,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 1,
-        "total_points": 4,
+        "outcome_scores": 2,
+        "total_points": 5,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "0-2",
@@ -603862,9 +603882,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-0",
-            "actual": "0-0",
-            "points": 0,
-            "result": "Miss",
+            "actual": "2-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -603959,7 +603979,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "0-1",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -604056,7 +604076,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-3",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -604092,8 +604112,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 9,
-        "total_points": 9,
+        "outcome_scores": 8,
+        "total_points": 8,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-2",
@@ -604153,9 +604173,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "1-1",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -604189,8 +604209,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 6,
-        "total_points": 6,
+        "outcome_scores": 5,
+        "total_points": 5,
         "fixtures": {
           "Fulham vs Brentford": {
             "pred": "1-3",
@@ -604250,9 +604270,9 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "2-2",
-            "actual": "0-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "2-1",
+            "points": 0,
+            "result": "Miss",
             "is_late": false
           },
           "Hull City vs Tottenham Hotspur": {
@@ -604347,7 +604367,7 @@
           },
           "Crystal Palace vs Manchester United": {
             "pred": "0-3",
-            "actual": "0-0",
+            "actual": "2-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
