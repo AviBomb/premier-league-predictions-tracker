@@ -548293,9 +548293,9 @@
       "matches_found": 2,
       "valid_matches_count": 2,
       "late_matches_count": 0,
-      "exact_scores": 0,
+      "exact_scores": 1,
       "outcome_scores": 0,
-      "total_points": 0,
+      "total_points": 3,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "N/A",
@@ -548362,9 +548362,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-0",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         }
       }
@@ -548459,9 +548459,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -548556,7 +548556,7 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "N/A",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
           "result": "No Prediction",
           "is_late": false
@@ -548653,9 +548653,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -548750,9 +548750,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -548847,9 +548847,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -548944,9 +548944,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -549041,7 +549041,7 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "N/A",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
           "result": "No Prediction",
           "is_late": false
@@ -549070,8 +549070,8 @@
       "valid_matches_count": 7,
       "late_matches_count": 0,
       "exact_scores": 1,
-      "outcome_scores": 2,
-      "total_points": 5,
+      "outcome_scores": 3,
+      "total_points": 6,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "N/A",
@@ -549138,9 +549138,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-1",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -549235,9 +549235,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -549263,9 +549263,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
+      "exact_scores": 1,
       "outcome_scores": 5,
-      "total_points": 5,
+      "total_points": 8,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "1-3",
@@ -549332,9 +549332,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-0",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         }
       }
@@ -549361,8 +549361,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 4,
+      "total_points": 4,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "1-2",
@@ -549429,9 +549429,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-1",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -549458,8 +549458,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 6,
-      "total_points": 6,
+      "outcome_scores": 7,
+      "total_points": 7,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "0-3",
@@ -549526,9 +549526,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-1",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -549623,9 +549623,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -549720,9 +549720,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -549817,9 +549817,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -549914,9 +549914,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -550011,9 +550011,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -550039,9 +550039,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
+      "exact_scores": 1,
       "outcome_scores": 3,
-      "total_points": 3,
+      "total_points": 6,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "1-1",
@@ -550108,9 +550108,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-0",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         }
       }
@@ -550137,8 +550137,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 1,
-      "outcome_scores": 3,
-      "total_points": 6,
+      "outcome_scores": 4,
+      "total_points": 7,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "0-2",
@@ -550205,9 +550205,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-0",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -550302,9 +550302,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -550330,9 +550330,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 1,
+      "exact_scores": 2,
       "outcome_scores": 4,
-      "total_points": 7,
+      "total_points": 10,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "0-3",
@@ -550399,9 +550399,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-0",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         }
       }
@@ -550496,9 +550496,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-3",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -550525,8 +550525,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 1,
-      "outcome_scores": 4,
-      "total_points": 7,
+      "outcome_scores": 5,
+      "total_points": 8,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "0-2",
@@ -550593,9 +550593,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-1",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -550690,9 +550690,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -550719,8 +550719,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 1,
-      "outcome_scores": 1,
-      "total_points": 4,
+      "outcome_scores": 2,
+      "total_points": 5,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "1-2",
@@ -550787,9 +550787,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "3-2",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -550884,9 +550884,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -550981,9 +550981,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-3",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -551078,9 +551078,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -551175,9 +551175,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-3",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -551272,9 +551272,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -551369,9 +551369,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -551466,9 +551466,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -551495,8 +551495,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 6,
-      "total_points": 6,
+      "outcome_scores": 7,
+      "total_points": 7,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "0-3",
@@ -551563,9 +551563,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-0",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -551592,8 +551592,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 1,
-      "outcome_scores": 2,
-      "total_points": 5,
+      "outcome_scores": 3,
+      "total_points": 6,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "0-2",
@@ -551660,9 +551660,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-0",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -551757,9 +551757,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -551854,7 +551854,7 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "N/A",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
           "result": "No Prediction",
           "is_late": false
@@ -551882,9 +551882,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
+      "exact_scores": 1,
       "outcome_scores": 5,
-      "total_points": 5,
+      "total_points": 8,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "1-2",
@@ -551951,9 +551951,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-0",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         }
       }
@@ -551980,8 +551980,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 1,
-      "outcome_scores": 4,
-      "total_points": 7,
+      "outcome_scores": 5,
+      "total_points": 8,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "0-2",
@@ -552048,9 +552048,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-0",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -552145,9 +552145,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -552242,7 +552242,7 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "N/A",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
           "result": "No Prediction",
           "is_late": false
@@ -552339,9 +552339,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -552436,9 +552436,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -552533,9 +552533,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -552630,9 +552630,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -552727,9 +552727,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-0",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -552756,8 +552756,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 4,
-      "total_points": 4,
+      "outcome_scores": 5,
+      "total_points": 5,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "0-3",
@@ -552824,9 +552824,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-1",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -552921,9 +552921,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "3-3",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -553018,9 +553018,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-3",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -553115,9 +553115,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-0",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -553212,9 +553212,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -553309,9 +553309,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-3",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -553406,9 +553406,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -553503,9 +553503,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-0",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -553600,9 +553600,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -553697,9 +553697,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-0",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -553794,9 +553794,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -553891,9 +553891,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -553988,9 +553988,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -554085,9 +554085,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -554182,9 +554182,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -554279,9 +554279,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-3",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -554376,9 +554376,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-4",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -554405,8 +554405,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 4,
-      "total_points": 4,
+      "outcome_scores": 5,
+      "total_points": 5,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "1-3",
@@ -554473,9 +554473,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-0",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -554570,9 +554570,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -554667,9 +554667,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -554696,8 +554696,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 1,
-      "outcome_scores": 6,
-      "total_points": 9,
+      "outcome_scores": 7,
+      "total_points": 10,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "0-2",
@@ -554764,9 +554764,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-1",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -554792,9 +554792,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
+      "exact_scores": 1,
       "outcome_scores": 2,
-      "total_points": 2,
+      "total_points": 5,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "1-1",
@@ -554861,9 +554861,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-0",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         }
       }
@@ -554958,9 +554958,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -555055,9 +555055,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -555152,7 +555152,7 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "N/A",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
           "result": "No Prediction",
           "is_late": false
@@ -555249,9 +555249,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-0",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -555278,8 +555278,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 4,
-      "total_points": 4,
+      "outcome_scores": 5,
+      "total_points": 5,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "1-2",
@@ -555346,9 +555346,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-1",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -555443,9 +555443,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -555540,9 +555540,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -555637,9 +555637,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -555665,9 +555665,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 1,
+      "exact_scores": 2,
       "outcome_scores": 5,
-      "total_points": 8,
+      "total_points": 11,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "2-3",
@@ -555734,9 +555734,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-0",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         }
       }
@@ -555831,9 +555831,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -555928,9 +555928,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -556025,9 +556025,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-0",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -556122,9 +556122,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -556219,9 +556219,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -556316,9 +556316,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -556413,9 +556413,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -556510,9 +556510,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-3",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -556607,9 +556607,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -556704,7 +556704,7 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "N/A",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
           "result": "No Prediction",
           "is_late": false
@@ -556801,9 +556801,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -556898,9 +556898,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-4",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -556927,8 +556927,8 @@
       "valid_matches_count": 9,
       "late_matches_count": 0,
       "exact_scores": 1,
-      "outcome_scores": 1,
-      "total_points": 4,
+      "outcome_scores": 2,
+      "total_points": 5,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "0-2",
@@ -556995,9 +556995,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-0",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -557092,9 +557092,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -557120,9 +557120,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
+      "exact_scores": 1,
       "outcome_scores": 6,
-      "total_points": 6,
+      "total_points": 9,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "1-2",
@@ -557189,9 +557189,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-0",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         }
       }
@@ -557286,9 +557286,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -557383,9 +557383,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -557412,8 +557412,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 2,
-      "outcome_scores": 3,
-      "total_points": 9,
+      "outcome_scores": 4,
+      "total_points": 10,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "0-2",
@@ -557480,9 +557480,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-0",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -557577,9 +557577,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -557674,9 +557674,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -557771,9 +557771,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -557868,9 +557868,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-0",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -557965,9 +557965,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -557993,9 +557993,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
+      "exact_scores": 1,
       "outcome_scores": 6,
-      "total_points": 6,
+      "total_points": 9,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "1-2",
@@ -558062,9 +558062,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-0",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         }
       }
@@ -558159,9 +558159,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -558256,9 +558256,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -558353,9 +558353,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -558450,9 +558450,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -558547,9 +558547,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -558644,9 +558644,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -558741,9 +558741,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -558838,9 +558838,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -558935,9 +558935,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -559032,9 +559032,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -559061,8 +559061,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 1,
-      "outcome_scores": 2,
-      "total_points": 5,
+      "outcome_scores": 3,
+      "total_points": 6,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "0-2",
@@ -559129,9 +559129,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-0",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -559158,8 +559158,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 1,
-      "outcome_scores": 1,
-      "total_points": 4,
+      "outcome_scores": 2,
+      "total_points": 5,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "0-2",
@@ -559226,9 +559226,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-0",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -559323,9 +559323,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -559420,9 +559420,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -559517,9 +559517,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -559614,9 +559614,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -559711,9 +559711,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -559808,9 +559808,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -559837,8 +559837,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "outcome_scores": 3,
+      "total_points": 3,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "2-2",
@@ -559905,9 +559905,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-0",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -560002,9 +560002,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -560099,9 +560099,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -560128,8 +560128,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 5,
-      "total_points": 5,
+      "outcome_scores": 6,
+      "total_points": 6,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "1-3",
@@ -560196,9 +560196,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-0",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -560293,9 +560293,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-0",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -560390,9 +560390,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-3",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -560487,9 +560487,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -560584,9 +560584,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-0",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -560613,8 +560613,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 1,
-      "outcome_scores": 3,
-      "total_points": 6,
+      "outcome_scores": 4,
+      "total_points": 7,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "1-1",
@@ -560681,9 +560681,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-0",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -560778,9 +560778,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -560875,9 +560875,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -560972,9 +560972,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-0",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -561069,9 +561069,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-3",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -561097,9 +561097,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
+      "exact_scores": 1,
       "outcome_scores": 4,
-      "total_points": 4,
+      "total_points": 7,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "0-1",
@@ -561166,9 +561166,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-0",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         }
       }
@@ -561195,8 +561195,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 1,
-      "outcome_scores": 1,
-      "total_points": 4,
+      "outcome_scores": 2,
+      "total_points": 5,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "1-1",
@@ -561263,9 +561263,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-0",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -561360,9 +561360,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -561457,9 +561457,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -561554,9 +561554,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-3",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -561583,8 +561583,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 1,
-      "outcome_scores": 4,
-      "total_points": 7,
+      "outcome_scores": 5,
+      "total_points": 8,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "1-2",
@@ -561651,9 +561651,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "3-0",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -561748,7 +561748,7 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "N/A",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
           "result": "No Prediction",
           "is_late": false
@@ -561845,9 +561845,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -561942,9 +561942,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -561971,8 +561971,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 1,
-      "outcome_scores": 6,
-      "total_points": 9,
+      "outcome_scores": 7,
+      "total_points": 10,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "1-2",
@@ -562039,9 +562039,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-1",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -562067,9 +562067,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 1,
+      "exact_scores": 2,
       "outcome_scores": 3,
-      "total_points": 6,
+      "total_points": 9,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "0-2",
@@ -562136,9 +562136,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-0",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         }
       }
@@ -562233,9 +562233,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-3",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -562330,9 +562330,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -562427,9 +562427,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -562524,9 +562524,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -562621,9 +562621,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -562718,9 +562718,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -562815,9 +562815,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -562844,8 +562844,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 0,
-      "total_points": 0,
+      "outcome_scores": 1,
+      "total_points": 1,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "2-1",
@@ -562912,9 +562912,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-1",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -563009,9 +563009,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -563038,8 +563038,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 2,
-      "outcome_scores": 3,
-      "total_points": 9,
+      "outcome_scores": 4,
+      "total_points": 10,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "0-2",
@@ -563106,9 +563106,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-1",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -563203,9 +563203,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -563232,8 +563232,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 2,
-      "outcome_scores": 4,
-      "total_points": 10,
+      "outcome_scores": 5,
+      "total_points": 11,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "0-2",
@@ -563300,9 +563300,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-1",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -563397,9 +563397,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -563426,8 +563426,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 4,
-      "total_points": 4,
+      "outcome_scores": 5,
+      "total_points": 5,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "0-3",
@@ -563494,9 +563494,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-1",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -563591,7 +563591,7 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "N/A",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
           "result": "No Prediction",
           "is_late": false
@@ -563688,9 +563688,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -563785,9 +563785,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -563882,9 +563882,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -563979,9 +563979,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -564076,9 +564076,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -564105,8 +564105,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 4,
-      "total_points": 4,
+      "outcome_scores": 5,
+      "total_points": 5,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "1-3",
@@ -564173,9 +564173,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-1",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -564270,9 +564270,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -564367,9 +564367,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -564395,9 +564395,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
+      "exact_scores": 1,
       "outcome_scores": 2,
-      "total_points": 2,
+      "total_points": 5,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "1-1",
@@ -564464,9 +564464,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-0",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         }
       }
@@ -564561,9 +564561,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -564589,9 +564589,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 1,
+      "exact_scores": 2,
       "outcome_scores": 4,
-      "total_points": 7,
+      "total_points": 10,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "1-2",
@@ -564658,9 +564658,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-0",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         }
       }
@@ -564755,9 +564755,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-3",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -564852,9 +564852,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-0",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -564949,9 +564949,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-0",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -565046,9 +565046,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -565143,9 +565143,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -565240,9 +565240,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -565269,8 +565269,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 4,
-      "total_points": 4,
+      "outcome_scores": 5,
+      "total_points": 5,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "1-4",
@@ -565337,9 +565337,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-0",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -565434,9 +565434,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -565463,8 +565463,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 5,
-      "total_points": 5,
+      "outcome_scores": 6,
+      "total_points": 6,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "1-3",
@@ -565531,9 +565531,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-0",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -565628,9 +565628,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -565725,9 +565725,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-0",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -565822,9 +565822,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -565919,9 +565919,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-0",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -565947,9 +565947,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 1,
+      "exact_scores": 2,
       "outcome_scores": 1,
-      "total_points": 4,
+      "total_points": 7,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "0-2",
@@ -566016,9 +566016,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-0",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         }
       }
@@ -566113,9 +566113,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -566142,8 +566142,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 1,
-      "outcome_scores": 2,
-      "total_points": 5,
+      "outcome_scores": 3,
+      "total_points": 6,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "1-2",
@@ -566210,9 +566210,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-1",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -566307,9 +566307,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -566404,9 +566404,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -566433,8 +566433,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 0,
-      "total_points": 0,
+      "outcome_scores": 1,
+      "total_points": 1,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "1-1",
@@ -566501,9 +566501,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-0",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -566598,9 +566598,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -566627,8 +566627,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 4,
-      "total_points": 4,
+      "outcome_scores": 5,
+      "total_points": 5,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "1-3",
@@ -566695,9 +566695,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-1",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -566792,9 +566792,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -566889,9 +566889,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -566986,9 +566986,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -567083,9 +567083,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -567180,9 +567180,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -567277,9 +567277,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -567374,9 +567374,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -567471,9 +567471,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-3",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -567568,9 +567568,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-0",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -567665,9 +567665,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -567762,9 +567762,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -567859,9 +567859,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -567888,8 +567888,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 5,
-      "total_points": 5,
+      "outcome_scores": 6,
+      "total_points": 6,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "1-2",
@@ -567956,9 +567956,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-0",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -568053,9 +568053,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -568150,9 +568150,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -568179,8 +568179,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 4,
-      "total_points": 4,
+      "outcome_scores": 5,
+      "total_points": 5,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "1-1",
@@ -568247,9 +568247,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-1",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -568344,9 +568344,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -568441,9 +568441,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -568538,9 +568538,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-0",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -568635,9 +568635,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -568732,9 +568732,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -568829,9 +568829,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -568858,8 +568858,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 5,
-      "total_points": 5,
+      "outcome_scores": 6,
+      "total_points": 6,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "2-2",
@@ -568926,9 +568926,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "3-2",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -569023,9 +569023,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -569120,9 +569120,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -569217,9 +569217,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -569246,8 +569246,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 1,
-      "outcome_scores": 3,
-      "total_points": 6,
+      "outcome_scores": 4,
+      "total_points": 7,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "1-2",
@@ -569314,9 +569314,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-1",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -569411,9 +569411,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -569508,9 +569508,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -569536,9 +569536,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
+      "exact_scores": 1,
       "outcome_scores": 5,
-      "total_points": 5,
+      "total_points": 8,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "0-0",
@@ -569605,9 +569605,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-0",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         }
       }
@@ -569634,8 +569634,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 4,
-      "total_points": 4,
+      "outcome_scores": 5,
+      "total_points": 5,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "3-2",
@@ -569702,9 +569702,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-0",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -569731,8 +569731,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 4,
+      "total_points": 4,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "2-2",
@@ -569799,9 +569799,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-1",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -569827,9 +569827,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 2,
+      "exact_scores": 3,
       "outcome_scores": 5,
-      "total_points": 11,
+      "total_points": 14,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "2-1",
@@ -569896,9 +569896,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-0",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         }
       }
@@ -569993,9 +569993,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -570090,9 +570090,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -570119,8 +570119,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 4,
+      "total_points": 4,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "1-0",
@@ -570187,9 +570187,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-0",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -570284,9 +570284,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -570313,8 +570313,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 4,
-      "total_points": 4,
+      "outcome_scores": 5,
+      "total_points": 5,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "1-3",
@@ -570381,9 +570381,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "3-1",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -570478,7 +570478,7 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "N/A",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
           "result": "No Prediction",
           "is_late": false
@@ -570575,9 +570575,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -570672,9 +570672,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -570769,9 +570769,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -570797,9 +570797,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
+      "exact_scores": 1,
       "outcome_scores": 2,
-      "total_points": 2,
+      "total_points": 5,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "1-1",
@@ -570866,9 +570866,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-0",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         }
       }
@@ -570963,9 +570963,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -571060,7 +571060,7 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "N/A",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
           "result": "No Prediction",
           "is_late": false
@@ -571157,9 +571157,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -571254,9 +571254,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -571351,9 +571351,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -571448,9 +571448,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -571477,8 +571477,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 1,
-      "outcome_scores": 4,
-      "total_points": 7,
+      "outcome_scores": 5,
+      "total_points": 8,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "1-2",
@@ -571545,9 +571545,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-0",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -571574,8 +571574,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 5,
-      "total_points": 5,
+      "outcome_scores": 6,
+      "total_points": 6,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "1-2",
@@ -571642,9 +571642,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-1",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -571671,8 +571671,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 1,
-      "total_points": 1,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "2-2",
@@ -571739,9 +571739,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-1",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -571836,9 +571836,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-3",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -571933,9 +571933,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -572030,9 +572030,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-3",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -572127,9 +572127,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -572224,9 +572224,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -572253,8 +572253,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 1,
-      "outcome_scores": 4,
-      "total_points": 7,
+      "outcome_scores": 5,
+      "total_points": 8,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "1-2",
@@ -572321,9 +572321,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-0",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -572418,9 +572418,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-3",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -572515,9 +572515,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -572612,9 +572612,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-4",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -572709,9 +572709,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -572806,9 +572806,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -572903,9 +572903,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -573000,9 +573000,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -573097,9 +573097,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -573194,9 +573194,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -573291,9 +573291,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -573319,9 +573319,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
+      "exact_scores": 1,
       "outcome_scores": 3,
-      "total_points": 3,
+      "total_points": 6,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "2-2",
@@ -573388,9 +573388,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-0",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         }
       }
@@ -573485,9 +573485,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -573582,9 +573582,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -573679,9 +573679,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-0",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -573776,9 +573776,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-3",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -573873,9 +573873,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -573970,9 +573970,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -574067,9 +574067,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-0",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -574096,8 +574096,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "outcome_scores": 3,
+      "total_points": 3,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "1-2",
@@ -574164,9 +574164,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-1",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -574261,9 +574261,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -574358,9 +574358,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -574455,9 +574455,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -574552,9 +574552,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -574649,9 +574649,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -574746,9 +574746,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -574843,9 +574843,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -574872,8 +574872,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 4,
-      "total_points": 4,
+      "outcome_scores": 5,
+      "total_points": 5,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "1-2",
@@ -574940,9 +574940,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-0",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -574969,8 +574969,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 4,
+      "total_points": 4,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "1-1",
@@ -575037,9 +575037,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-1",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -575134,17 +575134,17 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
     },
-    "@FAT_BEX": {
+    "@Sub_Sausage2567": {
       "comment_id": "UgwjMpBKnsMNsg51-UR4AaABAg",
-      "author": "@FAT_BEX",
-      "channel_url": "http://www.youtube.com/@FAT_BEX",
+      "author": "@Sub_Sausage2567",
+      "channel_url": "http://www.youtube.com/@Sub_Sausage2567",
       "published_at": "2026-12-11T19:38:13Z",
       "updated_at": "2026-12-11T19:38:13Z",
       "submission_gmt": "2026-12-11 19:38:13 GMT",
@@ -575231,9 +575231,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -575328,9 +575328,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-0",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -575425,9 +575425,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -575522,9 +575522,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -575619,9 +575619,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -575648,8 +575648,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 4,
+      "total_points": 4,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "1-1",
@@ -575716,9 +575716,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-1",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -575813,9 +575813,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-3",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -575910,9 +575910,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -575938,9 +575938,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
+      "exact_scores": 1,
       "outcome_scores": 5,
-      "total_points": 5,
+      "total_points": 8,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "0-3",
@@ -576007,9 +576007,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-0",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         }
       }
@@ -576104,9 +576104,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -576133,8 +576133,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "outcome_scores": 3,
+      "total_points": 3,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "1-1",
@@ -576201,9 +576201,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-1",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -576298,9 +576298,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -576395,9 +576395,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -576492,9 +576492,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -576589,9 +576589,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -576618,8 +576618,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 2,
-      "outcome_scores": 3,
-      "total_points": 9,
+      "outcome_scores": 4,
+      "total_points": 10,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "0-0",
@@ -576686,9 +576686,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "3-1",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -576783,9 +576783,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-3",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -576880,9 +576880,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -576977,9 +576977,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-0",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -577074,9 +577074,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-4",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -577171,9 +577171,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-0",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -577200,8 +577200,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 1,
-      "outcome_scores": 2,
-      "total_points": 5,
+      "outcome_scores": 3,
+      "total_points": 6,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "1-3",
@@ -577268,9 +577268,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-1",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -577365,9 +577365,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-3",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -577394,8 +577394,8 @@
       "valid_matches_count": 9,
       "late_matches_count": 0,
       "exact_scores": 2,
-      "outcome_scores": 3,
-      "total_points": 9,
+      "outcome_scores": 4,
+      "total_points": 10,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "0-2",
@@ -577462,9 +577462,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-0",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -577559,9 +577559,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -577656,9 +577656,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -577753,9 +577753,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -577850,9 +577850,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -577947,9 +577947,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-0",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -578044,9 +578044,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -578141,9 +578141,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -578170,8 +578170,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 4,
-      "total_points": 4,
+      "outcome_scores": 5,
+      "total_points": 5,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "0-1",
@@ -578238,9 +578238,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-0",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -578335,9 +578335,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-3",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -578364,8 +578364,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 4,
-      "total_points": 4,
+      "outcome_scores": 5,
+      "total_points": 5,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "1-1",
@@ -578432,9 +578432,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-1",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -578529,9 +578529,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-3",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -578626,9 +578626,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -578723,9 +578723,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -578820,7 +578820,7 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "N/A",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
           "result": "No Prediction",
           "is_late": false
@@ -578917,9 +578917,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-3",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -579014,9 +579014,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -579043,8 +579043,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 1,
-      "outcome_scores": 2,
-      "total_points": 5,
+      "outcome_scores": 3,
+      "total_points": 6,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "1-0",
@@ -579111,9 +579111,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-1",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -579208,9 +579208,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -579305,9 +579305,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -579402,9 +579402,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -579499,9 +579499,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -579596,9 +579596,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -579624,9 +579624,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
+      "exact_scores": 1,
       "outcome_scores": 1,
-      "total_points": 1,
+      "total_points": 4,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "1-1",
@@ -579693,9 +579693,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-0",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         }
       }
@@ -579790,9 +579790,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -579887,7 +579887,7 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "N/A",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
           "result": "No Prediction",
           "is_late": false
@@ -579984,9 +579984,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-4",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -580081,9 +580081,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -580178,9 +580178,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-3",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -580275,9 +580275,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-3",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -580372,9 +580372,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -580469,9 +580469,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -580566,9 +580566,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -580595,8 +580595,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 1,
-      "outcome_scores": 4,
-      "total_points": 7,
+      "outcome_scores": 5,
+      "total_points": 8,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "0-2",
@@ -580663,9 +580663,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-0",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -580760,9 +580760,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -580789,8 +580789,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 7,
-      "total_points": 7,
+      "outcome_scores": 8,
+      "total_points": 8,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "0-1",
@@ -580857,9 +580857,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-1",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -580886,8 +580886,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 1,
-      "outcome_scores": 1,
-      "total_points": 4,
+      "outcome_scores": 2,
+      "total_points": 5,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "1-1",
@@ -580954,9 +580954,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-0",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -581051,9 +581051,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -581079,9 +581079,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
+      "exact_scores": 1,
       "outcome_scores": 1,
-      "total_points": 1,
+      "total_points": 4,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "1-1",
@@ -581148,9 +581148,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-0",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         }
       }
@@ -581245,9 +581245,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -581274,8 +581274,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 4,
-      "total_points": 4,
+      "outcome_scores": 5,
+      "total_points": 5,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "2-1",
@@ -581342,9 +581342,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-1",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -581371,8 +581371,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 5,
-      "total_points": 5,
+      "outcome_scores": 6,
+      "total_points": 6,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "1-3",
@@ -581439,9 +581439,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "3-2",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -581467,9 +581467,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 1,
+      "exact_scores": 2,
       "outcome_scores": 4,
-      "total_points": 7,
+      "total_points": 10,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "1-2",
@@ -581536,9 +581536,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-0",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         }
       }
@@ -581633,9 +581633,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -581662,8 +581662,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "outcome_scores": 4,
+      "total_points": 4,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "0-1",
@@ -581730,9 +581730,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-0",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -581827,9 +581827,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "0-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -581924,9 +581924,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -581953,8 +581953,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 1,
-      "outcome_scores": 2,
-      "total_points": 5,
+      "outcome_scores": 3,
+      "total_points": 6,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "0-2",
@@ -582021,9 +582021,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-0",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -582050,8 +582050,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 5,
-      "total_points": 5,
+      "outcome_scores": 6,
+      "total_points": 6,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "1-2",
@@ -582118,9 +582118,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-1",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -582147,8 +582147,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 5,
-      "total_points": 5,
+      "outcome_scores": 6,
+      "total_points": 6,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "1-2",
@@ -582215,9 +582215,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-1",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -582244,8 +582244,8 @@
       "valid_matches_count": 10,
       "late_matches_count": 0,
       "exact_scores": 0,
-      "outcome_scores": 8,
-      "total_points": 8,
+      "outcome_scores": 9,
+      "total_points": 9,
       "fixtures": {
         "Fulham vs Brentford": {
           "pred": "1-2",
@@ -582312,9 +582312,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-1",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
+          "actual": "2-0",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -582409,9 +582409,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "1-1",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
@@ -582506,9 +582506,9 @@
         },
         "Hull City vs Tottenham Hotspur": {
           "pred": "2-2",
-          "actual": "TBD",
+          "actual": "2-0",
           "points": 0,
-          "result": "Pending",
+          "result": "Miss",
           "is_late": false
         }
       }
