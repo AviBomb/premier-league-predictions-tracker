@@ -5439,20 +5439,20 @@
           "home_goals": [],
           "away_goals": [
             {
-              "minute": "",
-              "scorer": "Lewis-Potter",
-              "assist": "O.Dango",
+              "minute": "05'",
+              "scorer": "Jaidon Anthony",
+              "assist": null,
               "type": "G"
             },
             {
-              "minute": "",
-              "scorer": "Anthony",
-              "assist": "Yarmoliuk",
+              "minute": "12'",
+              "scorer": "Keane Lewis-Potter",
+              "assist": null,
               "type": "G"
             }
           ],
           "home_goals_summary": "",
-          "away_goals_summary": "Lewis-Potter (O.Dango), Anthony (Yarmoliuk)",
+          "away_goals_summary": "Jaidon Anthony 05', Keane Lewis-Potter 12'",
           "kickoff": "2026-12-12T15:00:00Z",
           "finished": true,
           "started": true,
@@ -5470,26 +5470,26 @@
           "home_goals": [],
           "away_goals": [
             {
-              "minute": "",
-              "scorer": "Fernandez-Pardo",
-              "assist": "J.Murphy",
+              "minute": "01'",
+              "scorer": "Matias Fernandez-Pardo",
+              "assist": "Jacob Murphy",
               "type": "G"
             },
             {
-              "minute": "",
-              "scorer": "Fernandez-Pardo",
-              "assist": "J.Murphy",
+              "minute": "07'",
+              "scorer": "Matias Fernandez-Pardo",
+              "assist": "Jacob Murphy",
               "type": "G"
             },
             {
-              "minute": "",
-              "scorer": "O'Shea",
+              "minute": "09'",
+              "scorer": "Dara O'Shea",
               "assist": null,
               "type": "OG"
             }
           ],
           "home_goals_summary": "",
-          "away_goals_summary": "Fernandez-Pardo (J.Murphy), Fernandez-Pardo (J.Murphy), O'Shea (OG)",
+          "away_goals_summary": "Matias Fernandez-Pardo 01' (assist: Jacob Murphy), Matias Fernandez-Pardo 07' (assist: Jacob Murphy), Dara O'Shea 09' (OG)",
           "kickoff": "2026-12-12T15:00:00Z",
           "finished": true,
           "started": true,
@@ -5524,46 +5524,46 @@
           "away_act": 3,
           "home_goals": [
             {
-              "minute": "",
-              "scorer": "Ndiaye",
-              "assist": "Gvardiol",
+              "minute": "52'",
+              "scorer": "Erling Haaland",
+              "assist": "Jérémy Doku",
               "type": "G"
             },
             {
-              "minute": "",
-              "scorer": "Haaland",
-              "assist": "Doku",
+              "minute": "62'",
+              "scorer": "Iliman Ndiaye",
+              "assist": "Elliot Anderson",
               "type": "G"
             },
             {
-              "minute": "",
-              "scorer": "Colwill",
+              "minute": "84'",
+              "scorer": "Levi Colwill",
               "assist": null,
               "type": "OG"
             }
           ],
           "away_goals": [
             {
-              "minute": "",
-              "scorer": "Rogers",
-              "assist": "Neto",
+              "minute": "20'",
+              "scorer": "Levi Colwill",
+              "assist": "Pedro Neto",
               "type": "G"
             },
             {
-              "minute": "",
-              "scorer": "Colwill",
-              "assist": "Neto",
+              "minute": "74'",
+              "scorer": "Morgan Rogers",
+              "assist": "Pedro Neto",
               "type": "G"
             },
             {
-              "minute": "",
-              "scorer": "Palmer",
+              "minute": "78'",
+              "scorer": "Cole Palmer",
               "assist": null,
               "type": "G"
             }
           ],
-          "home_goals_summary": "Ndiaye (Gvardiol), Haaland (Doku), Colwill (OG)",
-          "away_goals_summary": "Rogers (Neto), Colwill (Neto), Palmer",
+          "home_goals_summary": "Erling Haaland 52' (assist: Jérémy Doku), Iliman Ndiaye 62' (assist: Elliot Anderson), Levi Colwill 84' (OG)",
+          "away_goals_summary": "Levi Colwill 20' (assist: Pedro Neto), Morgan Rogers 74' (assist: Pedro Neto), Cole Palmer 78'",
           "kickoff": "2026-12-12T17:30:00Z",
           "finished": true,
           "started": true,
@@ -5630,28 +5630,28 @@
           "away_act": 1,
           "home_goals": [
             {
-              "minute": "",
-              "scorer": "Groß",
-              "assist": "Gomez",
+              "minute": "21'",
+              "scorer": "Pascal Groß",
+              "assist": "Diego Gómez",
               "type": "G"
             },
             {
-              "minute": "",
-              "scorer": "Kostoulas",
-              "assist": "Gomez",
+              "minute": "61'",
+              "scorer": "Charalampos Kostoulas",
+              "assist": "Diego Gómez",
               "type": "G"
             }
           ],
           "away_goals": [
             {
-              "minute": "",
-              "scorer": "Dibling",
-              "assist": "Röhl",
+              "minute": "72'",
+              "scorer": "Tyler Dibling",
+              "assist": "Merlin Röhl",
               "type": "G"
             }
           ],
-          "home_goals_summary": "Groß (Gomez), Kostoulas (Gomez)",
-          "away_goals_summary": "Dibling (Röhl)",
+          "home_goals_summary": "Pascal Groß 21' (assist: Diego Gómez), Charalampos Kostoulas 61' (assist: Diego Gómez)",
+          "away_goals_summary": "Tyler Dibling 72' (assist: Merlin Röhl)",
           "kickoff": "2026-12-13T14:00:00Z",
           "finished": true,
           "started": true,
@@ -5668,34 +5668,34 @@
           "away_act": 2,
           "home_goals": [
             {
-              "minute": "",
-              "scorer": "O'Nien",
-              "assist": "Mukiele",
+              "minute": "04'",
+              "scorer": "Wilson Isidor",
+              "assist": "Trai Hume",
               "type": "G"
             },
             {
-              "minute": "",
-              "scorer": "Isidor",
-              "assist": "Hume",
+              "minute": "61'",
+              "scorer": "Luke O'Nien",
+              "assist": "Nordi Mukiele",
               "type": "G"
             }
           ],
           "away_goals": [
             {
-              "minute": "",
-              "scorer": "Delap",
-              "assist": "Delap",
+              "minute": "45+2'",
+              "scorer": "Dan Ndoye",
+              "assist": null,
               "type": "G"
             },
             {
-              "minute": "",
-              "scorer": "Ndoye",
-              "assist": "Ndoye",
+              "minute": "52'",
+              "scorer": "Liam Delap",
+              "assist": "Dan Ndoye",
               "type": "G"
             }
           ],
-          "home_goals_summary": "O'Nien (Mukiele), Isidor (Hume)",
-          "away_goals_summary": "Delap (Delap), Ndoye (Ndoye)",
+          "home_goals_summary": "Wilson Isidor 04' (assist: Trai Hume), Luke O'Nien 61' (assist: Nordi Mukiele)",
+          "away_goals_summary": "Dan Ndoye 45+2', Liam Delap 52' (assist: Dan Ndoye)",
           "kickoff": "2026-12-13T14:00:00Z",
           "finished": true,
           "started": true,
@@ -5713,44 +5713,44 @@
           "home_goals": [],
           "away_goals": [
             {
-              "minute": "",
-              "scorer": "N.Jackson",
-              "assist": "Buendía",
+              "minute": "13'",
+              "scorer": "Nicolas Jackson",
+              "assist": "John McGinn",
               "type": "G"
             },
             {
-              "minute": "",
-              "scorer": "N.Jackson",
-              "assist": "McGinn",
-              "type": "G"
-            },
-            {
-              "minute": "",
-              "scorer": "N.Jackson",
-              "assist": "Manzambi",
-              "type": "G"
-            },
-            {
-              "minute": "",
-              "scorer": "Alysson",
-              "assist": "Gomes",
-              "type": "G"
-            },
-            {
-              "minute": "",
-              "scorer": "Alysson",
-              "assist": "N.Jackson",
-              "type": "G"
-            },
-            {
-              "minute": "",
-              "scorer": "Manzambi",
+              "minute": "18'",
+              "scorer": "Johan Manzambi",
               "assist": null,
+              "type": "G"
+            },
+            {
+              "minute": "49'",
+              "scorer": "Nicolas Jackson",
+              "assist": "Johan Manzambi",
+              "type": "G"
+            },
+            {
+              "minute": "78'",
+              "scorer": "Alysson",
+              "assist": null,
+              "type": "G"
+            },
+            {
+              "minute": "80'",
+              "scorer": "Alysson",
+              "assist": null,
+              "type": "G"
+            },
+            {
+              "minute": "89'",
+              "scorer": "Nicolas Jackson",
+              "assist": "Emiliano Buendía",
               "type": "G"
             }
           ],
           "home_goals_summary": "",
-          "away_goals_summary": "N.Jackson (Buendía), N.Jackson (McGinn), N.Jackson (Manzambi), Alysson (Gomes), Alysson (N.Jackson), Manzambi",
+          "away_goals_summary": "Nicolas Jackson 13' (assist: John McGinn), Johan Manzambi 18', Nicolas Jackson 49' (assist: Johan Manzambi), Alysson 78', Alysson 80', Nicolas Jackson 89' (assist: Emiliano Buendía)",
           "kickoff": "2026-12-13T16:30:00Z",
           "finished": true,
           "started": true,
@@ -5767,28 +5767,28 @@
           "away_act": 1,
           "home_goals": [
             {
-              "minute": "",
-              "scorer": "Mateta",
-              "assist": "Osorio",
+              "minute": "35'",
+              "scorer": "Jean-Philippe Mateta",
+              "assist": "Darío Osorio",
               "type": "G"
             },
             {
-              "minute": "",
-              "scorer": "Mateta",
-              "assist": "Osorio",
+              "minute": "59'",
+              "scorer": "Jean-Philippe Mateta",
+              "assist": "Darío Osorio",
               "type": "G"
             }
           ],
           "away_goals": [
             {
-              "minute": "",
-              "scorer": "Mbeumo",
-              "assist": "Rashford",
+              "minute": "81'",
+              "scorer": "Bryan Mbeumo",
+              "assist": "Marcus Rashford",
               "type": "G"
             }
           ],
-          "home_goals_summary": "Mateta (Osorio), Mateta (Osorio)",
-          "away_goals_summary": "Mbeumo (Rashford)",
+          "home_goals_summary": "Jean-Philippe Mateta 35' (assist: Darío Osorio), Jean-Philippe Mateta 59' (assist: Darío Osorio)",
+          "away_goals_summary": "Bryan Mbeumo 81' (assist: Marcus Rashford)",
           "kickoff": "2026-12-13T19:00:00Z",
           "finished": true,
           "started": true,
@@ -5805,20 +5805,20 @@
           "away_act": 0,
           "home_goals": [
             {
-              "minute": "",
-              "scorer": "McBurnie",
-              "assist": "Giles",
-              "type": "G"
-            },
-            {
-              "minute": "",
-              "scorer": "Kinsky",
+              "minute": "10'",
+              "scorer": "Antonín Kinsky",
               "assist": null,
               "type": "OG"
+            },
+            {
+              "minute": "21'",
+              "scorer": "Oliver McBurnie",
+              "assist": null,
+              "type": "P"
             }
           ],
           "away_goals": [],
-          "home_goals_summary": "McBurnie (Giles), Kinsky (OG)",
+          "home_goals_summary": "Antonín Kinsky 10' (OG), Oliver McBurnie 21' (P)",
           "away_goals_summary": "",
           "kickoff": "2026-12-14T20:00:00Z",
           "finished": true,
