@@ -569742,20 +569742,20 @@
         "away_act": 0,
         "home_goals": [
           {
-            "minute": "10'",
-            "scorer": "Antonín Kinsky",
-            "assist": null,
-            "type": "OG"
+            "minute": "",
+            "scorer": "McBurnie",
+            "assist": "Giles",
+            "type": "G"
           },
           {
-            "minute": "21'",
-            "scorer": "Oliver McBurnie",
+            "minute": "",
+            "scorer": "Kinsky",
             "assist": null,
-            "type": "P"
+            "type": "OG"
           }
         ],
         "away_goals": [],
-        "home_goals_summary": "Antonín Kinsky 10' (OG), Oliver McBurnie 21' (P)",
+        "home_goals_summary": "McBurnie (Giles), Kinsky (OG)",
         "away_goals_summary": "",
         "kickoff": "2026-12-14T20:00:00Z",
         "finished": true,
@@ -569767,8 +569767,8 @@
     "audited_records": [
       {
         "comment_id": "UgwOrdRUBM80cTkiVdV4AaABAg",
-        "author": "@KuzeClipsyt",
-        "channel_url": "http://www.youtube.com/@KuzeClipsyt",
+        "author": "@KCPhonkyt",
+        "channel_url": "http://www.youtube.com/@KCPhonkyt",
         "published_at": "2026-12-13T18:01:09Z",
         "updated_at": "2026-12-13T18:01:09Z",
         "submission_gmt": "2026-12-13 18:01:09 GMT",
