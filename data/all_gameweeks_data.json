@@ -604689,6 +604689,103 @@
     ],
     "audited_records": [
       {
+        "comment_id": "Ugz8hjpv6xNOcJgG1qN4AaABAg",
+        "author": "@leomccarron9133",
+        "channel_url": "http://www.youtube.com/@leomccarron9133",
+        "published_at": "2026-12-19T22:27:04Z",
+        "updated_at": "2026-12-19T22:27:04Z",
+        "submission_gmt": "2026-12-19 22:27:04 GMT",
+        "updated_gmt": "2026-12-19 22:27:04 GMT",
+        "edit_delta_str": "",
+        "lateness_str": "",
+        "timing_analysis": "Submitted 9h 57m before earliest kickoff (2026-12-19 22:27:04 GMT)",
+        "is_edited": false,
+        "has_recorded_diff": false,
+        "status": "Valid",
+        "raw_text": "Sorry I didn’t get these done in time. Here are my Sunday, Monday game predictions \n\nBrighton 3-1 Ipswich \nForest 1-2 Everton\nSunderland 1-2 Crystal Palace\nArsenal 5-1 Manchester United \nChelsea 2-2 Aston Villa",
+        "original_comment_text": "Sorry I didn’t get these done in time. Here are my Sunday, Monday game predictions \n\nBrighton 3-1 Ipswich \nForest 1-2 Everton\nSunderland 1-2 Crystal Palace\nArsenal 5-1 Manchester United \nChelsea 2-2 Aston Villa",
+        "revisions": [],
+        "diff_html": "",
+        "matches_found": 5,
+        "valid_matches_count": 5,
+        "late_matches_count": 0,
+        "exact_scores": 0,
+        "outcome_scores": 0,
+        "total_points": 0,
+        "fixtures": {
+          "Brentford vs Newcastle United": {
+            "pred": "N/A",
+            "actual": "1-4",
+            "points": 0,
+            "result": "No Prediction",
+            "is_late": true
+          },
+          "AFC Bournemouth vs Coventry City": {
+            "pred": "N/A",
+            "actual": "1-1",
+            "points": 0,
+            "result": "No Prediction",
+            "is_late": true
+          },
+          "Leeds United vs Fulham": {
+            "pred": "N/A",
+            "actual": "3-0",
+            "points": 0,
+            "result": "No Prediction",
+            "is_late": true
+          },
+          "Manchester City vs Hull City": {
+            "pred": "N/A",
+            "actual": "2-1",
+            "points": 0,
+            "result": "No Prediction",
+            "is_late": true
+          },
+          "Liverpool vs Tottenham Hotspur": {
+            "pred": "N/A",
+            "actual": "2-1",
+            "points": 0,
+            "result": "No Prediction",
+            "is_late": true
+          },
+          "Brighton & Hove Albion vs Ipswich Town": {
+            "pred": "3-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Nottingham Forest vs Everton": {
+            "pred": "1-2",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Sunderland vs Crystal Palace": {
+            "pred": "1-2",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Arsenal vs Manchester United": {
+            "pred": "5-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Chelsea vs Aston Villa": {
+            "pred": "2-2",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          }
+        }
+      },
+      {
         "comment_id": "Ugw7YwG_456HRRoP7M94AaABAg",
         "author": "@pratyushchandra3354",
         "channel_url": "http://www.youtube.com/@pratyushchandra3354",
