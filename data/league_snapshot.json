@@ -55,6 +55,33 @@
       "position": 2
     },
     {
+      "team": "Liverpool",
+      "logo": "https://resources.premierleague.com/premierleague/badges/70/t14.png",
+      "played": 16,
+      "won": 8,
+      "drawn": 5,
+      "lost": 3,
+      "gf": 23,
+      "ga": 16,
+      "form": [
+        "D",
+        "W",
+        "L",
+        "D",
+        "W"
+      ],
+      "next": {
+        "opponent": "Hull City",
+        "logo": "https://resources.premierleague.com/premierleague/badges/70/t88.png",
+        "venue": "A",
+        "kickoff": "2026-12-26T17:30:00Z",
+        "gw": 17
+      },
+      "gd": 7,
+      "points": 29,
+      "position": 3
+    },
+    {
       "team": "Brighton & Hove Albion",
       "logo": "https://resources.premierleague.com/premierleague/badges/70/t36.png",
       "played": 15,
@@ -79,7 +106,7 @@
       },
       "gd": 17,
       "points": 27,
-      "position": 3
+      "position": 4
     },
     {
       "team": "Leeds United",
@@ -106,33 +133,6 @@
       },
       "gd": 10,
       "points": 27,
-      "position": 4
-    },
-    {
-      "team": "Liverpool",
-      "logo": "https://resources.premierleague.com/premierleague/badges/70/t14.png",
-      "played": 15,
-      "won": 7,
-      "drawn": 5,
-      "lost": 3,
-      "gf": 21,
-      "ga": 15,
-      "form": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "D"
-      ],
-      "next": {
-        "opponent": "Tottenham Hotspur",
-        "logo": "https://resources.premierleague.com/premierleague/badges/70/t6.png",
-        "venue": "H",
-        "kickoff": "2026-12-19T17:30:00Z",
-        "gw": 16
-      },
-      "gd": 6,
-      "points": 26,
       "position": 5
     },
     {
@@ -300,27 +300,27 @@
     {
       "team": "Tottenham Hotspur",
       "logo": "https://resources.premierleague.com/premierleague/badges/70/t6.png",
-      "played": 15,
+      "played": 16,
       "won": 5,
       "drawn": 5,
-      "lost": 5,
-      "gf": 16,
-      "ga": 15,
+      "lost": 6,
+      "gf": 17,
+      "ga": 17,
       "form": [
         "W",
-        "W",
         "D",
         "D",
+        "L",
         "L"
       ],
       "next": {
-        "opponent": "Liverpool",
-        "logo": "https://resources.premierleague.com/premierleague/badges/70/t14.png",
-        "venue": "A",
-        "kickoff": "2026-12-19T17:30:00Z",
-        "gw": 16
+        "opponent": "AFC Bournemouth",
+        "logo": "https://resources.premierleague.com/premierleague/badges/70/t91.png",
+        "venue": "H",
+        "kickoff": "2026-12-26T15:00:00Z",
+        "gw": 17
       },
-      "gd": 1,
+      "gd": 0,
       "points": 20,
       "position": 12
     },
@@ -545,21 +545,6 @@
     "gw": 16,
     "matches": [
       {
-        "id": 157,
-        "home": "Liverpool",
-        "away": "Tottenham Hotspur",
-        "home_logo": "https://resources.premierleague.com/premierleague/badges/70/t14.png",
-        "away_logo": "https://resources.premierleague.com/premierleague/badges/70/t6.png",
-        "kickoff": "2026-12-19T17:30:00Z",
-        "pred_home": 1,
-        "pred_away": 0,
-        "xg_home": 1.22,
-        "xg_away": 0.8,
-        "p_home": 46,
-        "p_draw": 30,
-        "p_away": 24
-      },
-      {
         "id": 154,
         "home": "Brighton & Hove Albion",
         "away": "Ipswich Town",
@@ -613,7 +598,7 @@
         "kickoff": "2026-12-20T16:30:00Z",
         "pred_home": 2,
         "pred_away": 0,
-        "xg_home": 2.47,
+        "xg_home": 2.48,
         "xg_away": 0.78,
         "p_home": 74,
         "p_draw": 16,
@@ -677,10 +662,10 @@
     "38": "2027-05-30T15:00:00Z"
   },
   "ai_record": {
-    "points": 89,
+    "points": 90,
     "exacts": 10,
-    "outcomes": 59,
-    "matches": 154,
+    "outcomes": 60,
+    "matches": 155,
     "gws": [
       {
         "gw": 1,
@@ -804,10 +789,10 @@
       },
       {
         "gw": 16,
-        "points": 2,
+        "points": 3,
         "exacts": 0,
-        "outcomes": 2,
-        "matches": 4,
+        "outcomes": 3,
+        "matches": 5,
         "backtest": false
       }
     ]
