@@ -6209,17 +6209,30 @@
           "away": "Aston Villa",
           "home_logo": "https://resources.premierleague.com/premierleague/badges/70/t8.png",
           "away_logo": "https://resources.premierleague.com/premierleague/badges/70/t7.png",
-          "home_act": null,
-          "away_act": null,
+          "home_act": 0,
+          "away_act": 2,
           "home_goals": [],
-          "away_goals": [],
+          "away_goals": [
+            {
+              "minute": "09'",
+              "scorer": "Alysson",
+              "assist": "Johan Manzambi",
+              "type": "G"
+            },
+            {
+              "minute": "37'",
+              "scorer": "Alysson",
+              "assist": "Johan Manzambi",
+              "type": "G"
+            }
+          ],
           "home_goals_summary": "",
-          "away_goals_summary": "",
+          "away_goals_summary": "Alysson 09' (assist: Johan Manzambi), Alysson 37' (assist: Johan Manzambi)",
           "kickoff": "2026-12-21T20:00:00Z",
-          "finished": false,
-          "started": false,
-          "minutes": 0,
-          "status": "UPCOMING"
+          "finished": true,
+          "started": true,
+          "minutes": 90,
+          "status": "FT"
         }
       ],
       "video_url": "https://www.youtube.com/watch?v=1Pv-rjOc58E",

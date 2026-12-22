@@ -604777,17 +604777,30 @@
         "away": "Aston Villa",
         "home_logo": "https://resources.premierleague.com/premierleague/badges/70/t8.png",
         "away_logo": "https://resources.premierleague.com/premierleague/badges/70/t7.png",
-        "home_act": null,
-        "away_act": null,
+        "home_act": 0,
+        "away_act": 2,
         "home_goals": [],
-        "away_goals": [],
+        "away_goals": [
+          {
+            "minute": "09'",
+            "scorer": "Alysson",
+            "assist": "Johan Manzambi",
+            "type": "G"
+          },
+          {
+            "minute": "37'",
+            "scorer": "Alysson",
+            "assist": "Johan Manzambi",
+            "type": "G"
+          }
+        ],
         "home_goals_summary": "",
-        "away_goals_summary": "",
+        "away_goals_summary": "Alysson 09' (assist: Johan Manzambi), Alysson 37' (assist: Johan Manzambi)",
         "kickoff": "2026-12-21T20:00:00Z",
-        "finished": false,
-        "started": false,
-        "minutes": 0,
-        "status": "UPCOMING"
+        "finished": true,
+        "started": true,
+        "minutes": 90,
+        "status": "FT"
       }
     ],
     "audited_records": [
@@ -604881,9 +604894,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "5-1",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -604978,9 +604991,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -605007,8 +605020,8 @@
         "valid_matches_count": 5,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 1,
-        "total_points": 1,
+        "outcome_scores": 2,
+        "total_points": 2,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "N/A",
@@ -605075,9 +605088,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-3",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -605104,8 +605117,8 @@
         "valid_matches_count": 5,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 2,
-        "total_points": 5,
+        "outcome_scores": 3,
+        "total_points": 6,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "N/A",
@@ -605172,9 +605185,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-4",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -605269,9 +605282,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -605366,9 +605379,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -605463,9 +605476,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-1",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -605560,9 +605573,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -605589,8 +605602,8 @@
         "valid_matches_count": 9,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 4,
-        "total_points": 4,
+        "outcome_scores": 5,
+        "total_points": 5,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "N/A",
@@ -605657,9 +605670,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-4",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -605754,9 +605767,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-3",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -605851,9 +605864,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "4-3",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -605948,9 +605961,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "4-3",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -606045,9 +606058,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending (Disqualified - Edited Comment)",
+            "result": "Miss (Disqualified - Edited Comment)",
             "is_late": false
           }
         }
@@ -606142,9 +606155,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -606171,8 +606184,8 @@
         "valid_matches_count": 9,
         "late_matches_count": 1,
         "exact_scores": 1,
-        "outcome_scores": 3,
-        "total_points": 6,
+        "outcome_scores": 4,
+        "total_points": 7,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-1",
@@ -606239,9 +606252,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -606336,9 +606349,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -606433,9 +606446,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -606530,9 +606543,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-3",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -606627,9 +606640,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -606656,8 +606669,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 5,
-        "total_points": 5,
+        "outcome_scores": 6,
+        "total_points": 6,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-2",
@@ -606724,9 +606737,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-3",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -606752,9 +606765,9 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
+        "exact_scores": 2,
         "outcome_scores": 4,
-        "total_points": 7,
+        "total_points": 10,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-1",
@@ -606821,9 +606834,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "0-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           }
         }
@@ -606918,9 +606931,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -606947,8 +606960,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 2,
-        "total_points": 5,
+        "outcome_scores": 3,
+        "total_points": 6,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-1",
@@ -607015,9 +607028,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-3",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -607112,9 +607125,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-3",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -607209,9 +607222,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-3",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -607306,9 +607319,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -607403,9 +607416,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -607500,9 +607513,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-3",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -607597,9 +607610,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-1",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -607694,7 +607707,7 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "N/A",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
             "result": "No Prediction",
             "is_late": false
@@ -607791,9 +607804,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -607888,9 +607901,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-1",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -607985,9 +607998,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-3",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -608082,9 +608095,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -608179,9 +608192,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -608208,8 +608221,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 2,
-        "outcome_scores": 3,
-        "total_points": 9,
+        "outcome_scores": 4,
+        "total_points": 10,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "4-1",
@@ -608276,9 +608289,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -608373,9 +608386,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-1",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -608402,8 +608415,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 4,
-        "total_points": 7,
+        "outcome_scores": 5,
+        "total_points": 8,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "1-3",
@@ -608470,9 +608483,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-4",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -608567,9 +608580,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-1",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -608664,9 +608677,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -608761,9 +608774,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-1",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -608790,8 +608803,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 3,
-        "total_points": 3,
+        "outcome_scores": 4,
+        "total_points": 4,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "4-1",
@@ -608858,9 +608871,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-3",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -608955,9 +608968,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -609052,9 +609065,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-3",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -609149,9 +609162,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -609246,9 +609259,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -609343,9 +609356,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -609440,9 +609453,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -609537,9 +609550,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-1",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -609634,9 +609647,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -609663,8 +609676,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 4,
-        "total_points": 7,
+        "outcome_scores": 5,
+        "total_points": 8,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-1",
@@ -609731,9 +609744,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -609828,9 +609841,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -609925,9 +609938,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -610022,9 +610035,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -610119,9 +610132,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -610216,9 +610229,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-1",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -610245,8 +610258,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 5,
-        "total_points": 5,
+        "outcome_scores": 6,
+        "total_points": 6,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-0",
@@ -610313,9 +610326,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-3",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -610342,8 +610355,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 5,
-        "total_points": 5,
+        "outcome_scores": 6,
+        "total_points": 6,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "3-1",
@@ -610410,9 +610423,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -610507,9 +610520,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -610536,8 +610549,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 2,
-        "outcome_scores": 3,
-        "total_points": 9,
+        "outcome_scores": 4,
+        "total_points": 10,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-0",
@@ -610604,9 +610617,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -610633,8 +610646,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 5,
-        "total_points": 5,
+        "outcome_scores": 6,
+        "total_points": 6,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "4-1",
@@ -610701,9 +610714,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-3",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -610798,9 +610811,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -610827,8 +610840,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 3,
-        "total_points": 6,
+        "outcome_scores": 4,
+        "total_points": 7,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-0",
@@ -610895,9 +610908,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -610992,9 +611005,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -611089,9 +611102,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "4-4",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -611186,9 +611199,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-1",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -611283,9 +611296,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -611312,8 +611325,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 2,
-        "outcome_scores": 4,
-        "total_points": 10,
+        "outcome_scores": 5,
+        "total_points": 11,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-1",
@@ -611380,9 +611393,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -611477,9 +611490,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-0",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -611574,9 +611587,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -611671,9 +611684,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -611768,9 +611781,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -611865,9 +611878,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -611962,9 +611975,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "0-0",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -612059,9 +612072,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -612156,9 +612169,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -612185,8 +612198,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 3,
-        "total_points": 6,
+        "outcome_scores": 4,
+        "total_points": 7,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-1",
@@ -612253,9 +612266,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-3",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -612350,9 +612363,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -612447,9 +612460,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-1",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -612544,9 +612557,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -612641,9 +612654,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -612738,9 +612751,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -612835,9 +612848,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -612864,8 +612877,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 6,
-        "total_points": 6,
+        "outcome_scores": 7,
+        "total_points": 7,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-1",
@@ -612932,9 +612945,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-3",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -612961,8 +612974,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 5,
-        "total_points": 5,
+        "outcome_scores": 6,
+        "total_points": 6,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "1-1",
@@ -613029,9 +613042,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-3",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -613126,9 +613139,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -613155,8 +613168,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 4,
-        "total_points": 7,
+        "outcome_scores": 5,
+        "total_points": 8,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-0",
@@ -613223,9 +613236,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -613320,9 +613333,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-1",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -613417,9 +613430,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-1",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -613514,9 +613527,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "4-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -613611,9 +613624,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -613640,8 +613653,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 5,
-        "total_points": 5,
+        "outcome_scores": 6,
+        "total_points": 6,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-2",
@@ -613708,9 +613721,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-3",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -613805,9 +613818,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -613902,9 +613915,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -613931,8 +613944,8 @@
         "valid_matches_count": 9,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 3,
-        "total_points": 3,
+        "outcome_scores": 4,
+        "total_points": 4,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "1-0",
@@ -613999,9 +614012,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-3",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -614096,9 +614109,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -614193,9 +614206,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -614290,9 +614303,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -614387,9 +614400,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -614484,9 +614497,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-3",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -614513,8 +614526,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 4,
-        "total_points": 4,
+        "outcome_scores": 5,
+        "total_points": 5,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-0",
@@ -614581,9 +614594,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -614678,9 +614691,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -614775,9 +614788,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -614872,9 +614885,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -614969,9 +614982,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-1",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -615066,9 +615079,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-1",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -615163,9 +615176,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -615192,8 +615205,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 5,
-        "total_points": 5,
+        "outcome_scores": 6,
+        "total_points": 6,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "5-0",
@@ -615260,9 +615273,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-4",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -615357,9 +615370,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-1",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -615386,8 +615399,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 5,
-        "total_points": 8,
+        "outcome_scores": 6,
+        "total_points": 9,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "3-1",
@@ -615454,9 +615467,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-3",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -615483,8 +615496,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 4,
-        "total_points": 4,
+        "outcome_scores": 5,
+        "total_points": 5,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "3-1",
@@ -615551,9 +615564,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -615648,9 +615661,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -615745,9 +615758,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-3",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -615842,9 +615855,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-3",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -615871,8 +615884,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 2,
-        "outcome_scores": 4,
-        "total_points": 10,
+        "outcome_scores": 5,
+        "total_points": 11,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-1",
@@ -615939,9 +615952,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-3",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -616036,9 +616049,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -616133,9 +616146,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-0",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -616230,9 +616243,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-3",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -616259,8 +616272,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 5,
-        "total_points": 5,
+        "outcome_scores": 6,
+        "total_points": 6,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-0",
@@ -616327,9 +616340,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-3",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -616424,9 +616437,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-0",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -616521,9 +616534,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-3",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -616618,9 +616631,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -616715,9 +616728,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -616812,9 +616825,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -616909,9 +616922,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -617006,9 +617019,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-1",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -617103,9 +617116,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -617200,9 +617213,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-1",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -617297,9 +617310,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -617394,9 +617407,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -617491,9 +617504,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-3",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -617520,8 +617533,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 2,
-        "total_points": 2,
+        "outcome_scores": 3,
+        "total_points": 3,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-2",
@@ -617588,9 +617601,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-3",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -617685,9 +617698,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "4-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -617782,9 +617795,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -617879,9 +617892,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -617976,9 +617989,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -618005,8 +618018,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 4,
-        "total_points": 4,
+        "outcome_scores": 5,
+        "total_points": 5,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-0",
@@ -618073,9 +618086,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-3",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -618170,9 +618183,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -618267,9 +618280,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "4-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -618364,9 +618377,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -618461,9 +618474,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "4-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -618558,9 +618571,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-0",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -618587,8 +618600,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 3,
-        "total_points": 6,
+        "outcome_scores": 4,
+        "total_points": 7,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "3-1",
@@ -618655,9 +618668,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "4-5",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -618752,9 +618765,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -618849,9 +618862,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-1",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -618878,8 +618891,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 1,
-        "total_points": 4,
+        "outcome_scores": 2,
+        "total_points": 5,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "3-0",
@@ -618946,9 +618959,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-3",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -618975,8 +618988,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 2,
-        "outcome_scores": 2,
-        "total_points": 8,
+        "outcome_scores": 3,
+        "total_points": 9,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-1",
@@ -619043,9 +619056,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-4",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -619072,8 +619085,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 1,
-        "total_points": 4,
+        "outcome_scores": 2,
+        "total_points": 5,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "3-0",
@@ -619140,9 +619153,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-3",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -619237,9 +619250,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "4-3",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -619334,9 +619347,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -619431,9 +619444,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-3",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -619528,9 +619541,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-3",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -619557,8 +619570,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 5,
-        "total_points": 5,
+        "outcome_scores": 6,
+        "total_points": 6,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-1",
@@ -619625,9 +619638,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-3",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -619654,8 +619667,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 4,
-        "total_points": 4,
+        "outcome_scores": 5,
+        "total_points": 5,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-1",
@@ -619722,9 +619735,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-3",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -619751,8 +619764,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 5,
-        "total_points": 5,
+        "outcome_scores": 6,
+        "total_points": 6,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "3-1",
@@ -619819,9 +619832,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "0-1",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -619848,8 +619861,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 6,
-        "total_points": 6,
+        "outcome_scores": 7,
+        "total_points": 7,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-1",
@@ -619916,9 +619929,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -619945,8 +619958,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 5,
-        "total_points": 5,
+        "outcome_scores": 6,
+        "total_points": 6,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "3-1",
@@ -620013,9 +620026,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -620042,8 +620055,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 2,
-        "outcome_scores": 4,
-        "total_points": 10,
+        "outcome_scores": 5,
+        "total_points": 11,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-1",
@@ -620110,9 +620123,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-3",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -620207,9 +620220,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-1",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -620304,9 +620317,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "4-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -620401,9 +620414,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -620498,9 +620511,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "4-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -620595,9 +620608,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -620692,9 +620705,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-1",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -620789,9 +620802,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -620886,9 +620899,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -620983,9 +620996,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -621012,8 +621025,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 5,
-        "total_points": 5,
+        "outcome_scores": 6,
+        "total_points": 6,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-1",
@@ -621080,9 +621093,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -621109,8 +621122,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 2,
-        "outcome_scores": 2,
-        "total_points": 8,
+        "outcome_scores": 3,
+        "total_points": 9,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-1",
@@ -621177,9 +621190,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -621206,8 +621219,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 1,
-        "total_points": 4,
+        "outcome_scores": 2,
+        "total_points": 5,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "0-0",
@@ -621274,9 +621287,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -621303,8 +621316,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 2,
-        "total_points": 2,
+        "outcome_scores": 3,
+        "total_points": 3,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-1",
@@ -621371,9 +621384,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -621468,9 +621481,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -621497,8 +621510,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 2,
-        "outcome_scores": 4,
-        "total_points": 10,
+        "outcome_scores": 5,
+        "total_points": 11,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "3-0",
@@ -621565,9 +621578,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-3",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -621594,8 +621607,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 2,
-        "outcome_scores": 5,
-        "total_points": 11,
+        "outcome_scores": 6,
+        "total_points": 12,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "3-1",
@@ -621662,9 +621675,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-4",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -621691,8 +621704,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 3,
-        "total_points": 3,
+        "outcome_scores": 4,
+        "total_points": 4,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-2",
@@ -621759,9 +621772,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -621788,8 +621801,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 3,
-        "total_points": 6,
+        "outcome_scores": 4,
+        "total_points": 7,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-1",
@@ -621856,9 +621869,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-3",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -621953,9 +621966,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "4-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -622050,9 +622063,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -622147,9 +622160,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -622244,9 +622257,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-3",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -622341,9 +622354,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -622370,8 +622383,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 4,
-        "total_points": 7,
+        "outcome_scores": 5,
+        "total_points": 8,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "3-0",
@@ -622438,9 +622451,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "0-3",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -622535,9 +622548,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -622632,9 +622645,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-3",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -622729,9 +622742,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -622826,9 +622839,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "4-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -622923,9 +622936,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -623020,9 +623033,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -623049,8 +623062,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 5,
-        "total_points": 8,
+        "outcome_scores": 6,
+        "total_points": 9,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-1",
@@ -623117,9 +623130,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -623214,9 +623227,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -623311,9 +623324,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-1",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -623408,9 +623421,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-1",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -623505,9 +623518,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "4-1",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -623534,8 +623547,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 2,
-        "outcome_scores": 2,
-        "total_points": 8,
+        "outcome_scores": 3,
+        "total_points": 9,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "3-1",
@@ -623602,9 +623615,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -623699,9 +623712,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "0-0",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -623796,9 +623809,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -623893,9 +623906,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-1",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -623990,9 +624003,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -624087,9 +624100,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -624184,9 +624197,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -624281,9 +624294,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -624310,8 +624323,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 4,
-        "total_points": 7,
+        "outcome_scores": 5,
+        "total_points": 8,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "1-1",
@@ -624378,9 +624391,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -624407,8 +624420,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 6,
-        "total_points": 6,
+        "outcome_scores": 7,
+        "total_points": 7,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-1",
@@ -624475,9 +624488,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-4",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -624572,9 +624585,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -624669,9 +624682,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -624766,9 +624779,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-1",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -624863,9 +624876,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -624960,9 +624973,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-3",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -625057,9 +625070,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -625154,9 +625167,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-1",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -625251,9 +625264,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "0-0",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -625348,9 +625361,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-3",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -625445,9 +625458,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -625542,9 +625555,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -625639,9 +625652,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -625736,9 +625749,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -625765,8 +625778,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 3,
-        "outcome_scores": 3,
-        "total_points": 12,
+        "outcome_scores": 4,
+        "total_points": 13,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "3-1",
@@ -625833,9 +625846,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -625862,8 +625875,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 2,
-        "outcome_scores": 4,
-        "total_points": 10,
+        "outcome_scores": 5,
+        "total_points": 11,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-1",
@@ -625930,9 +625943,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-3",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -626027,9 +626040,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-1",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -626056,8 +626069,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 5,
-        "total_points": 5,
+        "outcome_scores": 6,
+        "total_points": 6,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-1",
@@ -626124,9 +626137,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-3",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -626221,9 +626234,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -626318,9 +626331,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-1",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -626347,8 +626360,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 2,
-        "total_points": 5,
+        "outcome_scores": 3,
+        "total_points": 6,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-1",
@@ -626415,9 +626428,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -626512,9 +626525,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-0",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -626541,8 +626554,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 3,
-        "total_points": 3,
+        "outcome_scores": 4,
+        "total_points": 4,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-1",
@@ -626609,9 +626622,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -626706,9 +626719,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-1",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -626803,9 +626816,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -626900,9 +626913,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-1",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -626997,9 +627010,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -627094,9 +627107,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-1",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -627123,8 +627136,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 4,
-        "total_points": 4,
+        "outcome_scores": 5,
+        "total_points": 5,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-0",
@@ -627191,9 +627204,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -627288,9 +627301,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "4-4",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -627317,8 +627330,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 2,
-        "outcome_scores": 5,
-        "total_points": 11,
+        "outcome_scores": 6,
+        "total_points": 12,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-1",
@@ -627385,9 +627398,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-3",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -627414,8 +627427,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 7,
-        "total_points": 7,
+        "outcome_scores": 8,
+        "total_points": 8,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-1",
@@ -627482,9 +627495,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "0-4",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -627579,9 +627592,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -627608,8 +627621,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 4,
-        "total_points": 7,
+        "outcome_scores": 5,
+        "total_points": 8,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-1",
@@ -627676,9 +627689,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-3",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -627773,9 +627786,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -627802,8 +627815,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 2,
-        "outcome_scores": 3,
-        "total_points": 9,
+        "outcome_scores": 4,
+        "total_points": 10,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-1",
@@ -627870,9 +627883,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-4",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -627967,9 +627980,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -628064,9 +628077,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-1",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -628093,8 +628106,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 5,
-        "total_points": 8,
+        "outcome_scores": 6,
+        "total_points": 9,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-2",
@@ -628161,9 +628174,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -628189,9 +628202,9 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 0,
+        "exact_scores": 1,
         "outcome_scores": 6,
-        "total_points": 6,
+        "total_points": 9,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "3-1",
@@ -628258,9 +628271,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "0-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           }
         }
@@ -628287,8 +628300,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 5,
-        "total_points": 5,
+        "outcome_scores": 6,
+        "total_points": 6,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-0",
@@ -628355,9 +628368,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-3",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -628452,9 +628465,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending (Disqualified - Edited Comment)",
+            "result": "Miss (Disqualified - Edited Comment)",
             "is_late": false
           }
         }
@@ -628481,8 +628494,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 2,
-        "total_points": 5,
+        "outcome_scores": 3,
+        "total_points": 6,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-1",
@@ -628549,9 +628562,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -628646,9 +628659,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -628743,9 +628756,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-1",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -628772,8 +628785,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 5,
-        "total_points": 8,
+        "outcome_scores": 6,
+        "total_points": 9,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-1",
@@ -628840,9 +628853,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-3",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -628937,9 +628950,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-1",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -628966,8 +628979,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 2,
-        "total_points": 5,
+        "outcome_scores": 3,
+        "total_points": 6,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "3-1",
@@ -629034,9 +629047,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-3",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -629063,8 +629076,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 2,
-        "outcome_scores": 2,
-        "total_points": 8,
+        "outcome_scores": 3,
+        "total_points": 9,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-2",
@@ -629131,9 +629144,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-3",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -629228,9 +629241,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -629257,8 +629270,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 5,
-        "total_points": 8,
+        "outcome_scores": 6,
+        "total_points": 9,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "3-4",
@@ -629325,9 +629338,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-3",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -629422,9 +629435,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -629519,9 +629532,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -629548,8 +629561,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 3,
-        "total_points": 3,
+        "outcome_scores": 4,
+        "total_points": 4,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-1",
@@ -629616,9 +629629,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -629713,9 +629726,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "4-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -629810,9 +629823,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-1",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -629907,9 +629920,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -629936,8 +629949,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 3,
-        "total_points": 3,
+        "outcome_scores": 4,
+        "total_points": 4,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-0",
@@ -630004,9 +630017,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -630101,9 +630114,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -630198,9 +630211,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-1",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -630227,8 +630240,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 3,
-        "outcome_scores": 2,
-        "total_points": 11,
+        "outcome_scores": 3,
+        "total_points": 12,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-1",
@@ -630295,9 +630308,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -630324,8 +630337,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 5,
-        "total_points": 8,
+        "outcome_scores": 6,
+        "total_points": 9,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-1",
@@ -630392,9 +630405,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-3",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -630489,9 +630502,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -630586,9 +630599,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -630683,9 +630696,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -630780,9 +630793,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -630877,9 +630890,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-1",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -630974,9 +630987,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-1",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -631071,9 +631084,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -631168,9 +631181,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -631197,8 +631210,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 6,
-        "total_points": 6,
+        "outcome_scores": 7,
+        "total_points": 7,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "1-1",
@@ -631265,9 +631278,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -631362,9 +631375,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -631459,9 +631472,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -631488,8 +631501,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 2,
-        "outcome_scores": 3,
-        "total_points": 9,
+        "outcome_scores": 4,
+        "total_points": 10,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-1",
@@ -631556,9 +631569,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-3",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -631653,9 +631666,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-1",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -631750,9 +631763,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -631847,9 +631860,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -631876,8 +631889,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 4,
-        "total_points": 4,
+        "outcome_scores": 5,
+        "total_points": 5,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-0",
@@ -631944,9 +631957,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "0-4",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -631973,8 +631986,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 4,
-        "total_points": 7,
+        "outcome_scores": 5,
+        "total_points": 8,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-2",
@@ -632041,9 +632054,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -632070,8 +632083,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 4,
-        "total_points": 7,
+        "outcome_scores": 5,
+        "total_points": 8,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "1-1",
@@ -632138,9 +632151,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -632235,9 +632248,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -632332,9 +632345,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-1",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -632361,8 +632374,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 2,
-        "outcome_scores": 5,
-        "total_points": 11,
+        "outcome_scores": 6,
+        "total_points": 12,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "3-0",
@@ -632429,9 +632442,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-3",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -632526,9 +632539,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -632555,8 +632568,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 5,
-        "total_points": 8,
+        "outcome_scores": 6,
+        "total_points": 9,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "3-2",
@@ -632623,9 +632636,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-3",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -632652,8 +632665,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 3,
-        "total_points": 6,
+        "outcome_scores": 4,
+        "total_points": 7,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-1",
@@ -632720,9 +632733,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -632817,9 +632830,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -632846,8 +632859,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 2,
-        "outcome_scores": 3,
-        "total_points": 9,
+        "outcome_scores": 4,
+        "total_points": 10,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-1",
@@ -632914,9 +632927,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -632943,8 +632956,8 @@
         "valid_matches_count": 9,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 4,
-        "total_points": 7,
+        "outcome_scores": 5,
+        "total_points": 8,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "3-1",
@@ -633011,9 +633024,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-3",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -633040,8 +633053,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 2,
-        "total_points": 2,
+        "outcome_scores": 3,
+        "total_points": 3,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-1",
@@ -633108,9 +633121,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-3",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -633205,9 +633218,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-3",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -633234,8 +633247,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 3,
-        "total_points": 3,
+        "outcome_scores": 4,
+        "total_points": 4,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "1-1",
@@ -633302,9 +633315,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-5",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -633399,9 +633412,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-1",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -633496,9 +633509,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-1",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -633593,9 +633606,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "4-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -633622,8 +633635,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 2,
-        "outcome_scores": 2,
-        "total_points": 8,
+        "outcome_scores": 3,
+        "total_points": 9,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-1",
@@ -633690,9 +633703,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-3",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -633719,8 +633732,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 5,
-        "total_points": 8,
+        "outcome_scores": 6,
+        "total_points": 9,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "4-1",
@@ -633787,9 +633800,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "0-1",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -633816,8 +633829,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 2,
-        "total_points": 5,
+        "outcome_scores": 3,
+        "total_points": 6,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-0",
@@ -633884,9 +633897,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -633913,8 +633926,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 3,
-        "total_points": 6,
+        "outcome_scores": 4,
+        "total_points": 7,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-2",
@@ -633981,9 +633994,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -634078,9 +634091,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-1",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -634107,8 +634120,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 4,
-        "total_points": 4,
+        "outcome_scores": 5,
+        "total_points": 5,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-1",
@@ -634175,9 +634188,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-3",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -634204,8 +634217,8 @@
         "valid_matches_count": 8,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 1,
-        "total_points": 1,
+        "outcome_scores": 2,
+        "total_points": 2,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "N/A",
@@ -634272,9 +634285,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-3",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -634369,9 +634382,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-1",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -634398,8 +634411,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 5,
-        "total_points": 8,
+        "outcome_scores": 6,
+        "total_points": 9,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-1",
@@ -634466,9 +634479,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-3",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -634563,9 +634576,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-1",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -634592,8 +634605,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 2,
-        "outcome_scores": 3,
-        "total_points": 9,
+        "outcome_scores": 4,
+        "total_points": 10,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-1",
@@ -634660,9 +634673,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-3",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -634757,9 +634770,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-1",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -634854,9 +634867,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -634951,9 +634964,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -635048,9 +635061,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-1",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -635145,9 +635158,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-3",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -635174,8 +635187,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 5,
-        "total_points": 5,
+        "outcome_scores": 6,
+        "total_points": 6,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-1",
@@ -635242,9 +635255,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -635339,9 +635352,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -635368,8 +635381,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 3,
-        "total_points": 3,
+        "outcome_scores": 4,
+        "total_points": 4,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "1-0",
@@ -635436,9 +635449,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-3",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -635533,9 +635546,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-1",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -635562,8 +635575,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 5,
-        "total_points": 5,
+        "outcome_scores": 6,
+        "total_points": 6,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "3-1",
@@ -635630,9 +635643,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-3",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -635727,9 +635740,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -635756,8 +635769,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 4,
-        "total_points": 7,
+        "outcome_scores": 5,
+        "total_points": 8,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-2",
@@ -635824,9 +635837,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -635921,9 +635934,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-1",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -636018,9 +636031,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -636115,9 +636128,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -636212,9 +636225,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-3",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -636309,9 +636322,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-3",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -636406,9 +636419,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-1",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -636503,9 +636516,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-1",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -636600,9 +636613,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -636629,8 +636642,8 @@
         "valid_matches_count": 7,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 1,
-        "total_points": 4,
+        "outcome_scores": 2,
+        "total_points": 5,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "6-0",
@@ -636697,9 +636710,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-6",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -636794,9 +636807,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-3",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -636891,9 +636904,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -636988,9 +637001,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -637017,8 +637030,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 5,
-        "total_points": 5,
+        "outcome_scores": 6,
+        "total_points": 6,
         "fixtures": {
           "Brentford vs Newcastle United": {
             "pred": "2-1",
@@ -637085,9 +637098,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "1-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-2",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -637182,9 +637195,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -637279,9 +637292,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -637376,9 +637389,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -637473,7 +637486,7 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "N/A",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
             "result": "No Prediction",
             "is_late": false
@@ -637570,9 +637583,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -637667,7 +637680,7 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "N/A",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
             "result": "No Prediction",
             "is_late": false
@@ -637764,9 +637777,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "3-3",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -637861,9 +637874,9 @@
           },
           "Chelsea vs Aston Villa": {
             "pred": "2-2",
-            "actual": "TBD",
+            "actual": "0-2",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           }
         }
