@@ -5843,40 +5843,40 @@
           "away_act": 4,
           "home_goals": [
             {
-              "minute": "04'",
-              "scorer": "Dango Ouattara",
-              "assist": "Igor Thiago",
+              "minute": "",
+              "scorer": "O.Dango",
+              "assist": "Thiago",
               "type": "G"
             }
           ],
           "away_goals": [
             {
-              "minute": "34'",
-              "scorer": "Harvey Barnes",
-              "assist": "Lewis Hall",
+              "minute": "",
+              "scorer": "Barnes",
+              "assist": "Hall",
               "type": "G"
             },
             {
-              "minute": "47'",
+              "minute": "",
+              "scorer": "Barnes",
+              "assist": "Barnes",
+              "type": "G"
+            },
+            {
+              "minute": "",
               "scorer": "Joelinton",
-              "assist": "Harvey Barnes",
+              "assist": "J.Ramsey",
               "type": "G"
             },
             {
-              "minute": "51'",
-              "scorer": "Harvey Barnes",
-              "assist": "Jacob Ramsey",
-              "type": "G"
-            },
-            {
-              "minute": "57'",
-              "scorer": "Matias Fernandez-Pardo",
-              "assist": "Jacob Murphy",
+              "minute": "",
+              "scorer": "Fernandez-Pardo",
+              "assist": "J.Murphy",
               "type": "G"
             }
           ],
-          "home_goals_summary": "Dango Ouattara 04' (assist: Igor Thiago)",
-          "away_goals_summary": "Harvey Barnes 34' (assist: Lewis Hall), Joelinton 47' (assist: Harvey Barnes), Harvey Barnes 51' (assist: Jacob Ramsey), Matias Fernandez-Pardo 57' (assist: Jacob Murphy)",
+          "home_goals_summary": "O.Dango (Thiago)",
+          "away_goals_summary": "Barnes (Hall), Barnes (Barnes), Joelinton (J.Ramsey), Fernandez-Pardo (J.Murphy)",
           "kickoff": "2026-12-19T12:30:00Z",
           "finished": true,
           "started": true,
@@ -5925,26 +5925,26 @@
           "away_act": 0,
           "home_goals": [
             {
-              "minute": "78'",
-              "scorer": "Dominic Calvert-Lewin",
+              "minute": "",
+              "scorer": "Calvert-Lewin",
+              "assist": "Wilson",
+              "type": "G"
+            },
+            {
+              "minute": "",
+              "scorer": "Calvert-Lewin",
+              "assist": "James",
+              "type": "G"
+            },
+            {
+              "minute": "",
+              "scorer": "James",
               "assist": null,
-              "type": "G"
-            },
-            {
-              "minute": "86'",
-              "scorer": "Daniel James",
-              "assist": "Harry Wilson",
-              "type": "G"
-            },
-            {
-              "minute": "90+2'",
-              "scorer": "Dominic Calvert-Lewin",
-              "assist": "Daniel James",
               "type": "G"
             }
           ],
           "away_goals": [],
-          "home_goals_summary": "Dominic Calvert-Lewin 78', Daniel James 86' (assist: Harry Wilson), Dominic Calvert-Lewin 90+2' (assist: Daniel James)",
+          "home_goals_summary": "Calvert-Lewin (Wilson), Calvert-Lewin (James), James",
           "away_goals_summary": "",
           "kickoff": "2026-12-19T15:00:00Z",
           "finished": true,
@@ -5962,28 +5962,28 @@
           "away_act": 1,
           "home_goals": [
             {
-              "minute": "42'",
-              "scorer": "Erling Haaland",
-              "assist": "Josko Gvardiol",
+              "minute": "",
+              "scorer": "Haaland",
+              "assist": "Enzo",
               "type": "G"
             },
             {
-              "minute": "76'",
-              "scorer": "Erling Haaland",
-              "assist": "Enzo Fernández",
+              "minute": "",
+              "scorer": "Haaland",
+              "assist": "Gvardiol",
               "type": "G"
             }
           ],
           "away_goals": [
             {
-              "minute": "86'",
-              "scorer": "Ilyas Ansah",
+              "minute": "",
+              "scorer": "Ansah",
               "assist": null,
               "type": "G"
             }
           ],
-          "home_goals_summary": "Erling Haaland 42' (assist: Josko Gvardiol), Erling Haaland 76' (assist: Enzo Fernández)",
-          "away_goals_summary": "Ilyas Ansah 86'",
+          "home_goals_summary": "Haaland (Enzo), Haaland (Gvardiol)",
+          "away_goals_summary": "Ansah",
           "kickoff": "2026-12-19T15:00:00Z",
           "finished": true,
           "started": true,
@@ -6000,28 +6000,28 @@
           "away_act": 1,
           "home_goals": [
             {
-              "minute": "37'",
-              "scorer": "Cody Gakpo",
-              "assist": "Florian Wirtz",
+              "minute": "",
+              "scorer": "Gakpo",
+              "assist": "Wirtz",
               "type": "G"
             },
             {
-              "minute": "83'",
-              "scorer": "Cody Gakpo",
-              "assist": "Bradley Barcola",
+              "minute": "",
+              "scorer": "Gakpo",
+              "assist": "Barcola",
               "type": "G"
             }
           ],
           "away_goals": [
             {
-              "minute": "55'",
-              "scorer": "James Maddison",
-              "assist": "Mohammed Kudus",
+              "minute": "",
+              "scorer": "Maddison",
+              "assist": "Kudus",
               "type": "G"
             }
           ],
-          "home_goals_summary": "Cody Gakpo 37' (assist: Florian Wirtz), Cody Gakpo 83' (assist: Bradley Barcola)",
-          "away_goals_summary": "James Maddison 55' (assist: Mohammed Kudus)",
+          "home_goals_summary": "Gakpo (Wirtz), Gakpo (Barcola)",
+          "away_goals_summary": "Maddison (Kudus)",
           "kickoff": "2026-12-19T17:30:00Z",
           "finished": true,
           "started": true,
@@ -6038,32 +6038,32 @@
           "away_act": 0,
           "home_goals": [
             {
-              "minute": "36'",
-              "scorer": "Diego Gómez",
-              "assist": null,
+              "minute": "",
+              "scorer": "Gomez",
+              "assist": "De Cuyper",
               "type": "G"
             },
             {
-              "minute": "59'",
-              "scorer": "Diego Gómez",
-              "assist": "Chema Andrés",
+              "minute": "",
+              "scorer": "Gomez",
+              "assist": "De Cuyper",
               "type": "G"
             },
             {
-              "minute": "68'",
-              "scorer": "Pascal Groß",
-              "assist": "Maxim De Cuyper",
+              "minute": "",
+              "scorer": "Minteh",
+              "assist": "Boscagli",
               "type": "G"
             },
             {
-              "minute": "82'",
-              "scorer": "Yankuba Minteh",
-              "assist": "Maxim De Cuyper",
+              "minute": "",
+              "scorer": "Groß",
+              "assist": "Andrés",
               "type": "G"
             }
           ],
           "away_goals": [],
-          "home_goals_summary": "Diego Gómez 36', Diego Gómez 59' (assist: Chema Andrés), Pascal Groß 68' (assist: Maxim De Cuyper), Yankuba Minteh 82' (assist: Maxim De Cuyper)",
+          "home_goals_summary": "Gomez (De Cuyper), Gomez (De Cuyper), Minteh (Boscagli), Groß (Andrés)",
           "away_goals_summary": "",
           "kickoff": "2026-12-20T14:00:00Z",
           "finished": true,
@@ -6081,28 +6081,28 @@
           "away_act": 1,
           "home_goals": [
             {
-              "minute": "42'",
-              "scorer": "Dan Ndoye",
-              "assist": "Nikola Milenkovic",
+              "minute": "",
+              "scorer": "Delap",
+              "assist": "Milenković",
               "type": "G"
             },
             {
-              "minute": "60'",
-              "scorer": "Liam Delap",
-              "assist": "Ibrahim Sangaré",
+              "minute": "",
+              "scorer": "Ndoye",
+              "assist": "I.Sangaré",
               "type": "G"
             }
           ],
           "away_goals": [
             {
-              "minute": "75'",
-              "scorer": "Harrison Armstrong",
-              "assist": "James Garner",
+              "minute": "",
+              "scorer": "Armstrong",
+              "assist": "Garner",
               "type": "G"
             }
           ],
-          "home_goals_summary": "Dan Ndoye 42' (assist: Nikola Milenkovic), Liam Delap 60' (assist: Ibrahim Sangaré)",
-          "away_goals_summary": "Harrison Armstrong 75' (assist: James Garner)",
+          "home_goals_summary": "Delap (Milenković), Ndoye (I.Sangaré)",
+          "away_goals_summary": "Armstrong (Garner)",
           "kickoff": "2026-12-20T14:00:00Z",
           "finished": true,
           "started": true,
@@ -6119,34 +6119,34 @@
           "away_act": 2,
           "home_goals": [
             {
-              "minute": "54'",
-              "scorer": "Nordi Mukiele",
-              "assist": "Trai Hume",
+              "minute": "",
+              "scorer": "Danso",
+              "assist": "Hume",
               "type": "G"
             },
             {
-              "minute": "90+5'",
-              "scorer": "Kevin Danso",
-              "assist": "Trai Hume",
+              "minute": "",
+              "scorer": "Mukiele",
+              "assist": "Hume",
               "type": "G"
             }
           ],
           "away_goals": [
             {
-              "minute": "18'",
-              "scorer": "Darío Osorio",
-              "assist": "Yéremy Pino",
+              "minute": "",
+              "scorer": "Osorio",
+              "assist": "Yeremy",
               "type": "G"
             },
             {
-              "minute": "45+3'",
-              "scorer": "Darío Osorio",
-              "assist": "Jefferson Lerma",
+              "minute": "",
+              "scorer": "Osorio",
+              "assist": "Lerma",
               "type": "G"
             }
           ],
-          "home_goals_summary": "Nordi Mukiele 54' (assist: Trai Hume), Kevin Danso 90+5' (assist: Trai Hume)",
-          "away_goals_summary": "Darío Osorio 18' (assist: Yéremy Pino), Darío Osorio 45+3' (assist: Jefferson Lerma)",
+          "home_goals_summary": "Danso (Hume), Mukiele (Hume)",
+          "away_goals_summary": "Osorio (Yeremy), Osorio (Lerma)",
           "kickoff": "2026-12-20T14:00:00Z",
           "finished": true,
           "started": true,
@@ -6163,40 +6163,40 @@
           "away_act": 2,
           "home_goals": [
             {
-              "minute": "07'",
-              "scorer": "Christos Tzolis",
-              "assist": "Gabriel Magalhães",
+              "minute": "",
+              "scorer": "Hincapie",
+              "assist": "White",
               "type": "G"
             },
             {
-              "minute": "32'",
-              "scorer": "Piero Hincapié",
-              "assist": "Ben White",
+              "minute": "",
+              "scorer": "Havertz",
+              "assist": "White",
               "type": "G"
             },
             {
-              "minute": "49'",
-              "scorer": "Kai Havertz",
-              "assist": "Ben White",
+              "minute": "",
+              "scorer": "Tzolis",
+              "assist": "Gabriel",
               "type": "G"
             }
           ],
           "away_goals": [
             {
-              "minute": "45+4'",
-              "scorer": "Bruno Fernandes",
-              "assist": null,
-              "type": "P"
+              "minute": "",
+              "scorer": "B.Fernandes",
+              "assist": "Maguire",
+              "type": "G"
             },
             {
-              "minute": "52'",
-              "scorer": "Bruno Fernandes",
-              "assist": "Marcus Rashford",
+              "minute": "",
+              "scorer": "B.Fernandes",
+              "assist": "Rashford",
               "type": "G"
             }
           ],
-          "home_goals_summary": "Christos Tzolis 07' (assist: Gabriel Magalhães), Piero Hincapié 32' (assist: Ben White), Kai Havertz 49' (assist: Ben White)",
-          "away_goals_summary": "Bruno Fernandes 45+4' (P), Bruno Fernandes 52' (assist: Marcus Rashford)",
+          "home_goals_summary": "Hincapie (White), Havertz (White), Tzolis (Gabriel)",
+          "away_goals_summary": "B.Fernandes (Maguire), B.Fernandes (Rashford)",
           "kickoff": "2026-12-20T16:30:00Z",
           "finished": true,
           "started": true,
@@ -6214,20 +6214,20 @@
           "home_goals": [],
           "away_goals": [
             {
-              "minute": "09'",
+              "minute": "",
               "scorer": "Alysson",
-              "assist": "Johan Manzambi",
+              "assist": "Manzambi",
               "type": "G"
             },
             {
-              "minute": "37'",
+              "minute": "",
               "scorer": "Alysson",
-              "assist": "Johan Manzambi",
+              "assist": "Manzambi",
               "type": "G"
             }
           ],
           "home_goals_summary": "",
-          "away_goals_summary": "Alysson 09' (assist: Johan Manzambi), Alysson 37' (assist: Johan Manzambi)",
+          "away_goals_summary": "Alysson (Manzambi), Alysson (Manzambi)",
           "kickoff": "2026-12-21T20:00:00Z",
           "finished": true,
           "started": true,
