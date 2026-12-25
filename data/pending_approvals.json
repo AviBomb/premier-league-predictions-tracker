@@ -22393,6 +22393,34 @@
     "admin_corrected": true
   },
   {
+    "id": "cand_gw17_LurDurr_166",
+    "gameweek": 17,
+    "author": "@LurDurr",
+    "comment_id": "UgyLR7Ay9ENrjwWtHFx4AaABAg",
+    "published_at": "2026-12-25T05:24:47Z",
+    "raw_line": "hull 0 livepool 1",
+    "full_comment": "Predictions:\n\nVilla 2 leeds 1\neverton 0 sunderland 0\nfullham 0 brighton 2\nipswich 1 brentford 1\ntottenham 2 bournemouth 2\nhull 0 livepool 1\nnewcastle 2 man city 2\nman united 1 forest 2\npalace 1 arsenal 3",
+    "other_predictions": {
+      "Aston Villa vs Leeds United": "2 - 1",
+      "Everton vs Sunderland": "0 - 0",
+      "Fulham vs Brighton & Hove Albion": "0 - 2",
+      "Ipswich Town vs Brentford": "1 - 1",
+      "Tottenham Hotspur vs AFC Bournemouth": "2 - 2",
+      "Newcastle United vs Manchester City": "2 - 2",
+      "Manchester United vs Nottingham Forest": "1 - 2",
+      "Crystal Palace vs Arsenal": "1 - 3"
+    },
+    "fixture_id": 166,
+    "home_team": "Hull City",
+    "away_team": "Liverpool",
+    "pred_home": 0,
+    "pred_away": 1,
+    "confidence": 97,
+    "detected_teams": "Hull City vs Liverpool",
+    "reason": "typo",
+    "status": "pending"
+  },
+  {
     "id": "cand_gw17_governodiarstotzka_167",
     "gameweek": 17,
     "author": "@governo_di_arstotzka",
