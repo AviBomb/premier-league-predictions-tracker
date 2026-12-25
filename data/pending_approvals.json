@@ -22393,6 +22393,35 @@
     "admin_corrected": true
   },
   {
+    "id": "cand_gw17_andyw8025_169",
+    "gameweek": 17,
+    "author": "@andyw8025",
+    "comment_id": "Ugya_pA_IhHsBTbx-N14AaABAg",
+    "published_at": "2026-12-25T10:42:33Z",
+    "raw_line": "Newcastle United 2-1 Man Cheaty",
+    "full_comment": "Week 17 Score Predictions:\nAston Villa 2-2 Leeds United \nEverton 2-1 Sunderland \nFulham 0-2 Brighton \nIpswich Town 0-3 Brentford \nTottenham 2-2 Bournemouth \nHull City 0-2 Liverpool\nNewcastle United 2-1 Man Cheaty\nCoventry City 0-4 Chelsea\nMan United 2-2 Nottingham Forest \nCrystal Palace 1-2 Arsenal",
+    "other_predictions": {
+      "Aston Villa vs Leeds United": "2 - 2",
+      "Everton vs Sunderland": "2 - 1",
+      "Fulham vs Brighton & Hove Albion": "0 - 2",
+      "Ipswich Town vs Brentford": "0 - 3",
+      "Tottenham Hotspur vs AFC Bournemouth": "2 - 2",
+      "Hull City vs Liverpool": "0 - 2",
+      "Coventry City vs Chelsea": "0 - 4",
+      "Manchester United vs Nottingham Forest": "2 - 2",
+      "Crystal Palace vs Arsenal": "1 - 2"
+    },
+    "fixture_id": 169,
+    "home_team": "Newcastle United",
+    "away_team": "Manchester City",
+    "pred_home": 2,
+    "pred_away": 1,
+    "confidence": 91,
+    "detected_teams": "Newcastle United vs Manchester City",
+    "reason": "typo",
+    "status": "pending"
+  },
+  {
     "id": "cand_gw17_LurDurr_166",
     "gameweek": 17,
     "author": "@LurDurr",
