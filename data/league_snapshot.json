@@ -109,31 +109,58 @@
       "position": 4
     },
     {
-      "team": "Leeds United",
-      "logo": "https://resources.premierleague.com/premierleague/badges/70/t2.png",
-      "played": 16,
+      "team": "Aston Villa",
+      "logo": "https://resources.premierleague.com/premierleague/badges/70/t7.png",
+      "played": 17,
       "won": 7,
-      "drawn": 6,
+      "drawn": 7,
       "lost": 3,
-      "gf": 22,
-      "ga": 12,
+      "gf": 31,
+      "ga": 23,
       "form": [
         "W",
-        "L",
-        "W",
         "D",
+        "W",
+        "W",
         "W"
       ],
       "next": {
-        "opponent": "Aston Villa",
-        "logo": "https://resources.premierleague.com/premierleague/badges/70/t7.png",
-        "venue": "A",
-        "kickoff": "2026-12-26T12:30:00Z",
-        "gw": 17
+        "opponent": "Liverpool",
+        "logo": "https://resources.premierleague.com/premierleague/badges/70/t14.png",
+        "venue": "H",
+        "kickoff": "2026-12-30T20:15:00Z",
+        "gw": 18
       },
-      "gd": 10,
-      "points": 27,
+      "gd": 8,
+      "points": 28,
       "position": 5
+    },
+    {
+      "team": "Leeds United",
+      "logo": "https://resources.premierleague.com/premierleague/badges/70/t2.png",
+      "played": 17,
+      "won": 7,
+      "drawn": 6,
+      "lost": 4,
+      "gf": 22,
+      "ga": 14,
+      "form": [
+        "L",
+        "W",
+        "D",
+        "W",
+        "L"
+      ],
+      "next": {
+        "opponent": "Hull City",
+        "logo": "https://resources.premierleague.com/premierleague/badges/70/t88.png",
+        "venue": "A",
+        "kickoff": "2026-12-29T19:30:00Z",
+        "gw": 18
+      },
+      "gd": 8,
+      "points": 27,
+      "position": 6
     },
     {
       "team": "Brentford",
@@ -159,33 +186,6 @@
         "gw": 17
       },
       "gd": 12,
-      "points": 25,
-      "position": 6
-    },
-    {
-      "team": "Aston Villa",
-      "logo": "https://resources.premierleague.com/premierleague/badges/70/t7.png",
-      "played": 16,
-      "won": 6,
-      "drawn": 7,
-      "lost": 3,
-      "gf": 29,
-      "ga": 23,
-      "form": [
-        "D",
-        "W",
-        "D",
-        "W",
-        "W"
-      ],
-      "next": {
-        "opponent": "Leeds United",
-        "logo": "https://resources.premierleague.com/premierleague/badges/70/t2.png",
-        "venue": "H",
-        "kickoff": "2026-12-26T12:30:00Z",
-        "gw": 17
-      },
-      "gd": 6,
       "points": 25,
       "position": 7
     },
@@ -545,21 +545,6 @@
     "gw": 17,
     "matches": [
       {
-        "id": 161,
-        "home": "Aston Villa",
-        "away": "Leeds United",
-        "home_logo": "https://resources.premierleague.com/premierleague/badges/70/t7.png",
-        "away_logo": "https://resources.premierleague.com/premierleague/badges/70/t2.png",
-        "kickoff": "2026-12-26T12:30:00Z",
-        "pred_home": 0,
-        "pred_away": 1,
-        "xg_home": 1.23,
-        "xg_away": 1.24,
-        "p_home": 36,
-        "p_draw": 27,
-        "p_away": 37
-      },
-      {
         "id": 164,
         "home": "Everton",
         "away": "Sunderland",
@@ -568,8 +553,8 @@
         "kickoff": "2026-12-26T15:00:00Z",
         "pred_home": 1,
         "pred_away": 0,
-        "xg_home": 1.44,
-        "xg_away": 0.9,
+        "xg_home": 1.45,
+        "xg_away": 0.89,
         "p_home": 50,
         "p_draw": 27,
         "p_away": 23
@@ -583,7 +568,7 @@
         "kickoff": "2026-12-26T15:00:00Z",
         "pred_home": 0,
         "pred_away": 1,
-        "xg_home": 0.71,
+        "xg_home": 0.72,
         "xg_away": 1.66,
         "p_home": 16,
         "p_draw": 24,
@@ -599,10 +584,10 @@
         "pred_home": 1,
         "pred_away": 2,
         "xg_home": 1.08,
-        "xg_away": 2.15,
+        "xg_away": 2.14,
         "p_home": 18,
         "p_draw": 20,
-        "p_away": 62
+        "p_away": 61
       },
       {
         "id": 170,
@@ -613,9 +598,9 @@
         "kickoff": "2026-12-26T15:00:00Z",
         "pred_home": 1,
         "pred_away": 0,
-        "xg_home": 1.25,
+        "xg_home": 1.26,
         "xg_away": 0.99,
-        "p_home": 42,
+        "p_home": 43,
         "p_draw": 28,
         "p_away": 29
       },
@@ -628,7 +613,7 @@
         "kickoff": "2026-12-26T17:30:00Z",
         "pred_home": 1,
         "pred_away": 0,
-        "xg_home": 1.2,
+        "xg_home": 1.21,
         "xg_away": 0.98,
         "p_home": 41,
         "p_draw": 29,
@@ -643,9 +628,9 @@
         "kickoff": "2026-12-26T20:00:00Z",
         "pred_home": 2,
         "pred_away": 1,
-        "xg_home": 1.61,
+        "xg_home": 1.62,
         "xg_away": 1.55,
-        "p_home": 39,
+        "p_home": 40,
         "p_draw": 24,
         "p_away": 37
       },
@@ -658,7 +643,7 @@
         "kickoff": "2026-12-27T14:00:00Z",
         "pred_home": 1,
         "pred_away": 2,
-        "xg_home": 1.55,
+        "xg_home": 1.56,
         "xg_away": 2.15,
         "p_home": 28,
         "p_draw": 21,
@@ -673,7 +658,7 @@
         "kickoff": "2026-12-27T16:30:00Z",
         "pred_home": 1,
         "pred_away": 2,
-        "xg_home": 1.41,
+        "xg_home": 1.42,
         "xg_away": 1.43,
         "p_home": 37,
         "p_draw": 25,
@@ -689,9 +674,9 @@
         "pred_home": 1,
         "pred_away": 2,
         "xg_home": 1.1,
-        "xg_away": 2.24,
+        "xg_away": 2.23,
         "p_home": 18,
-        "p_draw": 19,
+        "p_draw": 20,
         "p_away": 63
       }
     ]
@@ -740,7 +725,7 @@
     "points": 93,
     "exacts": 10,
     "outcomes": 63,
-    "matches": 160,
+    "matches": 161,
     "gws": [
       {
         "gw": 1,
@@ -868,6 +853,14 @@
         "exacts": 0,
         "outcomes": 6,
         "matches": 10,
+        "backtest": false
+      },
+      {
+        "gw": 17,
+        "points": 0,
+        "exacts": 0,
+        "outcomes": 0,
+        "matches": 1,
         "backtest": false
       }
     ]
