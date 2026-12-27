@@ -615469,7 +615469,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-4",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -615518,9 +615518,9 @@
       "matches_found": 5,
       "valid_matches_count": 5,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 1,
-      "total_points": 1,
+      "exact_scores": 1,
+      "outcome_scores": 0,
+      "total_points": 3,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "N/A",
@@ -615566,9 +615566,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -615663,7 +615663,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -615712,9 +615712,9 @@
       "matches_found": 9,
       "valid_matches_count": 9,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "exact_scores": 1,
+      "outcome_scores": 1,
+      "total_points": 4,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "N/A",
@@ -615760,9 +615760,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -615809,9 +615809,9 @@
       "matches_found": 9,
       "valid_matches_count": 9,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "exact_scores": 1,
+      "outcome_scores": 1,
+      "total_points": 4,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "N/A",
@@ -615857,9 +615857,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -615906,9 +615906,9 @@
       "matches_found": 9,
       "valid_matches_count": 8,
       "late_matches_count": 1,
-      "exact_scores": 1,
-      "outcome_scores": 1,
-      "total_points": 4,
+      "exact_scores": 0,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "0-0",
@@ -615954,9 +615954,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "0-1",
-          "actual": "0-1",
-          "points": 3,
-          "result": "Exact",
+          "actual": "1-2",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -616051,7 +616051,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -616148,7 +616148,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -616245,7 +616245,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -616342,7 +616342,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -616391,9 +616391,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "exact_scores": 1,
+      "outcome_scores": 1,
+      "total_points": 4,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "1-1",
@@ -616439,9 +616439,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -616536,7 +616536,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "3-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -616585,9 +616585,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "exact_scores": 1,
+      "outcome_scores": 2,
+      "total_points": 5,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "1-2",
@@ -616633,9 +616633,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -616730,7 +616730,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "3-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -616827,7 +616827,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -616924,7 +616924,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "0-4",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -617021,7 +617021,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -617118,7 +617118,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -617215,7 +617215,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -617312,7 +617312,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "4-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -617409,7 +617409,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-0",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -617506,7 +617506,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "3-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -617555,9 +617555,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 4,
-      "total_points": 4,
+      "exact_scores": 1,
+      "outcome_scores": 3,
+      "total_points": 6,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "1-2",
@@ -617603,9 +617603,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -617652,9 +617652,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 4,
-      "total_points": 4,
+      "exact_scores": 1,
+      "outcome_scores": 3,
+      "total_points": 6,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "2-1",
@@ -617700,9 +617700,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -617797,7 +617797,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -617894,7 +617894,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -617943,9 +617943,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "exact_scores": 1,
+      "outcome_scores": 1,
+      "total_points": 4,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "1-1",
@@ -617991,9 +617991,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -618040,9 +618040,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "exact_scores": 1,
+      "outcome_scores": 1,
+      "total_points": 4,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "1-1",
@@ -618088,9 +618088,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -618185,7 +618185,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -618282,7 +618282,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-0",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -618331,9 +618331,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "exact_scores": 1,
+      "outcome_scores": 2,
+      "total_points": 5,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "2-2",
@@ -618379,9 +618379,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -618476,7 +618476,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -618573,7 +618573,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-0",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -618670,7 +618670,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -618767,7 +618767,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -618864,7 +618864,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-0",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -618913,9 +618913,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "exact_scores": 1,
+      "outcome_scores": 2,
+      "total_points": 5,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "2-1",
@@ -618961,9 +618961,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -619058,7 +619058,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "0-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -619155,7 +619155,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-5",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -619204,9 +619204,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 1,
-      "outcome_scores": 4,
-      "total_points": 7,
+      "exact_scores": 2,
+      "outcome_scores": 3,
+      "total_points": 9,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "1-1",
@@ -619252,9 +619252,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -619349,7 +619349,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -619446,7 +619446,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -619495,9 +619495,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "exact_scores": 1,
+      "outcome_scores": 2,
+      "total_points": 5,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "2-1",
@@ -619543,9 +619543,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -619640,7 +619640,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-0",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -619737,7 +619737,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -619834,7 +619834,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -619931,7 +619931,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "3-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -620028,7 +620028,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -620125,7 +620125,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -620174,9 +620174,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 1,
-      "outcome_scores": 3,
-      "total_points": 6,
+      "exact_scores": 2,
+      "outcome_scores": 2,
+      "total_points": 8,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "1-2",
@@ -620222,9 +620222,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -620319,7 +620319,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -620416,7 +620416,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -620513,7 +620513,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -620610,7 +620610,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "3-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -620707,7 +620707,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -620804,7 +620804,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -620901,7 +620901,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -620998,7 +620998,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "0-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -621095,7 +621095,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -621144,9 +621144,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 1,
-      "outcome_scores": 1,
-      "total_points": 4,
+      "exact_scores": 0,
+      "outcome_scores": 2,
+      "total_points": 2,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "1-1",
@@ -621192,9 +621192,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "0-1",
-          "actual": "0-1",
-          "points": 3,
-          "result": "Exact",
+          "actual": "1-2",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -621289,7 +621289,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -621386,7 +621386,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -621483,7 +621483,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -621580,7 +621580,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -621677,7 +621677,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "3-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -621774,7 +621774,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -621823,9 +621823,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "exact_scores": 1,
+      "outcome_scores": 1,
+      "total_points": 4,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "2-2",
@@ -621871,9 +621871,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -621968,7 +621968,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -622065,7 +622065,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-0",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -622162,7 +622162,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -622259,7 +622259,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -622308,9 +622308,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 4,
-      "total_points": 4,
+      "exact_scores": 1,
+      "outcome_scores": 3,
+      "total_points": 6,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "2-1",
@@ -622356,9 +622356,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -622405,9 +622405,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 1,
-      "outcome_scores": 2,
-      "total_points": 5,
+      "exact_scores": 2,
+      "outcome_scores": 1,
+      "total_points": 7,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "1-1",
@@ -622453,9 +622453,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -622502,9 +622502,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 1,
-      "outcome_scores": 3,
-      "total_points": 6,
+      "exact_scores": 2,
+      "outcome_scores": 2,
+      "total_points": 8,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "1-1",
@@ -622550,9 +622550,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -622647,7 +622647,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -622744,7 +622744,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-0",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -622841,7 +622841,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -622890,9 +622890,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 5,
-      "total_points": 5,
+      "exact_scores": 1,
+      "outcome_scores": 4,
+      "total_points": 7,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "3-2",
@@ -622938,9 +622938,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -622987,9 +622987,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "exact_scores": 1,
+      "outcome_scores": 2,
+      "total_points": 5,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "2-1",
@@ -623035,9 +623035,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -623132,7 +623132,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -623229,7 +623229,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -623326,7 +623326,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -623423,7 +623423,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "3-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -623520,7 +623520,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -623617,7 +623617,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -623666,9 +623666,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 1,
-      "outcome_scores": 3,
-      "total_points": 6,
+      "exact_scores": 2,
+      "outcome_scores": 2,
+      "total_points": 8,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "0-1",
@@ -623714,9 +623714,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -623763,9 +623763,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "exact_scores": 1,
+      "outcome_scores": 2,
+      "total_points": 5,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "2-1",
@@ -623811,9 +623811,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -623908,7 +623908,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -623957,9 +623957,9 @@
       "matches_found": 9,
       "valid_matches_count": 9,
       "late_matches_count": 0,
-      "exact_scores": 3,
-      "outcome_scores": 2,
-      "total_points": 11,
+      "exact_scores": 2,
+      "outcome_scores": 3,
+      "total_points": 9,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "N/A",
@@ -624005,9 +624005,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "0-1",
-          "actual": "0-1",
-          "points": 3,
-          "result": "Exact",
+          "actual": "1-2",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -624102,7 +624102,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -624199,7 +624199,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -624296,7 +624296,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-0",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -624393,7 +624393,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -624490,7 +624490,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -624587,7 +624587,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -624636,9 +624636,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 1,
-      "outcome_scores": 2,
-      "total_points": 5,
+      "exact_scores": 2,
+      "outcome_scores": 1,
+      "total_points": 7,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "2-2",
@@ -624684,9 +624684,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -624733,9 +624733,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "exact_scores": 1,
+      "outcome_scores": 1,
+      "total_points": 4,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "0-1",
@@ -624781,9 +624781,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -624878,7 +624878,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -624975,7 +624975,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -625072,7 +625072,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -625169,7 +625169,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -625266,7 +625266,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -625363,7 +625363,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-4",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -625460,7 +625460,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -625557,7 +625557,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -625654,7 +625654,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -625751,7 +625751,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -625848,7 +625848,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -625897,9 +625897,9 @@
       "matches_found": 9,
       "valid_matches_count": 9,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 4,
-      "total_points": 4,
+      "exact_scores": 1,
+      "outcome_scores": 3,
+      "total_points": 6,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "2-1",
@@ -625945,9 +625945,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -625994,9 +625994,9 @@
       "matches_found": 8,
       "valid_matches_count": 8,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "exact_scores": 1,
+      "outcome_scores": 1,
+      "total_points": 4,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "1-1",
@@ -626042,9 +626042,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -626139,7 +626139,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -626236,7 +626236,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -626333,7 +626333,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "N/A",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "No Prediction",
           "is_late": false
@@ -626430,7 +626430,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -626527,7 +626527,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -626624,7 +626624,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -626721,7 +626721,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -626770,9 +626770,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "exact_scores": 1,
+      "outcome_scores": 2,
+      "total_points": 5,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "2-1",
@@ -626818,9 +626818,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -626915,7 +626915,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -627012,7 +627012,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-0",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -627109,7 +627109,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -627206,7 +627206,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -627303,7 +627303,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -627400,7 +627400,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "N/A",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "No Prediction",
           "is_late": false
@@ -627497,7 +627497,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -627594,7 +627594,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -627691,7 +627691,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -627740,9 +627740,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 1,
-      "outcome_scores": 2,
-      "total_points": 5,
+      "exact_scores": 2,
+      "outcome_scores": 1,
+      "total_points": 7,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "1-1",
@@ -627788,9 +627788,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -627885,7 +627885,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -627982,7 +627982,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -628079,7 +628079,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "0-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -628176,7 +628176,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "0-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -628273,7 +628273,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -628322,9 +628322,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 4,
-      "total_points": 4,
+      "exact_scores": 1,
+      "outcome_scores": 3,
+      "total_points": 6,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "3-1",
@@ -628370,9 +628370,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -628467,7 +628467,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -628564,7 +628564,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -628661,7 +628661,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -628758,7 +628758,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -628855,7 +628855,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-0",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -628952,7 +628952,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -629049,7 +629049,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -629098,9 +629098,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 1,
-      "outcome_scores": 4,
-      "total_points": 7,
+      "exact_scores": 2,
+      "outcome_scores": 3,
+      "total_points": 9,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "1-0",
@@ -629146,9 +629146,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -629243,7 +629243,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -629340,7 +629340,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -629437,7 +629437,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -629534,7 +629534,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "0-0",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -629631,7 +629631,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -629680,9 +629680,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "exact_scores": 1,
+      "outcome_scores": 2,
+      "total_points": 5,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "0-1",
@@ -629728,9 +629728,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -629825,7 +629825,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -629922,7 +629922,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "0-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -630019,7 +630019,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "0-0",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -630068,9 +630068,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "exact_scores": 1,
+      "outcome_scores": 2,
+      "total_points": 5,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "2-1",
@@ -630116,9 +630116,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -630165,9 +630165,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "exact_scores": 1,
+      "outcome_scores": 2,
+      "total_points": 5,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "2-1",
@@ -630213,9 +630213,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -630310,7 +630310,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "0-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -630407,7 +630407,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -630504,7 +630504,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -630553,9 +630553,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 1,
-      "outcome_scores": 3,
-      "total_points": 6,
+      "exact_scores": 2,
+      "outcome_scores": 2,
+      "total_points": 8,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "2-1",
@@ -630601,9 +630601,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -630698,7 +630698,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -630795,7 +630795,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -630892,7 +630892,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "0-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -630989,7 +630989,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -631086,7 +631086,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -631183,7 +631183,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -631232,9 +631232,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "exact_scores": 1,
+      "outcome_scores": 2,
+      "total_points": 5,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "1-2",
@@ -631280,9 +631280,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -631377,7 +631377,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -631474,7 +631474,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "0-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -631571,7 +631571,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "3-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -631668,7 +631668,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -631765,7 +631765,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -631862,7 +631862,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -631959,7 +631959,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -632056,7 +632056,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -632153,7 +632153,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -632202,9 +632202,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "exact_scores": 1,
+      "outcome_scores": 2,
+      "total_points": 5,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "2-1",
@@ -632250,9 +632250,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -632347,7 +632347,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "N/A",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "No Prediction",
           "is_late": false
@@ -632444,7 +632444,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -632493,9 +632493,9 @@
       "matches_found": 8,
       "valid_matches_count": 8,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "exact_scores": 1,
+      "outcome_scores": 2,
+      "total_points": 5,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "2-1",
@@ -632541,9 +632541,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -632638,7 +632638,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -632735,7 +632735,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -632832,7 +632832,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -632929,7 +632929,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -632978,9 +632978,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 1,
-      "outcome_scores": 2,
-      "total_points": 5,
+      "exact_scores": 0,
+      "outcome_scores": 3,
+      "total_points": 3,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "2-2",
@@ -633026,9 +633026,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "0-1",
-          "actual": "0-1",
-          "points": 3,
-          "result": "Exact",
+          "actual": "1-2",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -633123,7 +633123,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -633220,7 +633220,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -633317,7 +633317,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -633366,9 +633366,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 4,
-      "total_points": 4,
+      "exact_scores": 1,
+      "outcome_scores": 3,
+      "total_points": 6,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "3-2",
@@ -633414,9 +633414,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -633463,9 +633463,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "exact_scores": 1,
+      "outcome_scores": 2,
+      "total_points": 5,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "1-2",
@@ -633511,9 +633511,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -633608,7 +633608,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -633705,7 +633705,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "0-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -633802,7 +633802,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -633851,9 +633851,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 1,
-      "outcome_scores": 3,
-      "total_points": 6,
+      "exact_scores": 0,
+      "outcome_scores": 4,
+      "total_points": 4,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "2-1",
@@ -633899,9 +633899,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "0-1",
-          "actual": "0-1",
-          "points": 3,
-          "result": "Exact",
+          "actual": "1-2",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -633996,7 +633996,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-0",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -634045,9 +634045,9 @@
       "matches_found": 8,
       "valid_matches_count": 8,
       "late_matches_count": 0,
-      "exact_scores": 1,
-      "outcome_scores": 2,
-      "total_points": 5,
+      "exact_scores": 2,
+      "outcome_scores": 1,
+      "total_points": 7,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "2-2",
@@ -634093,9 +634093,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -634190,7 +634190,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -634287,7 +634287,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -634384,7 +634384,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -634481,7 +634481,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -634578,7 +634578,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -634675,7 +634675,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -634772,7 +634772,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -634869,7 +634869,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "0-0",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -634966,7 +634966,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -635063,7 +635063,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "N/A",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "No Prediction",
           "is_late": false
@@ -635112,9 +635112,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "exact_scores": 1,
+      "outcome_scores": 2,
+      "total_points": 5,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "2-1",
@@ -635160,9 +635160,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -635257,7 +635257,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -635306,9 +635306,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "exact_scores": 1,
+      "outcome_scores": 2,
+      "total_points": 5,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "2-1",
@@ -635354,9 +635354,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -635451,7 +635451,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-0",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -635548,7 +635548,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -635645,7 +635645,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -635742,7 +635742,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-4",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -635839,7 +635839,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -635936,7 +635936,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "3-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -636033,7 +636033,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -636130,7 +636130,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "3-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -636227,7 +636227,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -636324,7 +636324,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -636373,9 +636373,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "exact_scores": 1,
+      "outcome_scores": 1,
+      "total_points": 4,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "2-2",
@@ -636421,9 +636421,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -636518,7 +636518,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "0-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -636567,9 +636567,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 1,
-      "outcome_scores": 1,
-      "total_points": 4,
+      "exact_scores": 2,
+      "outcome_scores": 0,
+      "total_points": 6,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "1-2",
@@ -636615,9 +636615,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -636664,9 +636664,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 1,
-      "outcome_scores": 4,
-      "total_points": 7,
+      "exact_scores": 2,
+      "outcome_scores": 3,
+      "total_points": 9,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "1-0",
@@ -636712,9 +636712,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -636809,7 +636809,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -636906,7 +636906,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -637003,7 +637003,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -637100,7 +637100,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -637197,7 +637197,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -637294,7 +637294,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -637391,7 +637391,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -637488,7 +637488,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -637585,7 +637585,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -637634,9 +637634,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 1,
-      "outcome_scores": 3,
-      "total_points": 6,
+      "exact_scores": 2,
+      "outcome_scores": 2,
+      "total_points": 8,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "2-1",
@@ -637682,9 +637682,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -637779,7 +637779,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -637828,9 +637828,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 4,
-      "total_points": 4,
+      "exact_scores": 1,
+      "outcome_scores": 3,
+      "total_points": 6,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "2-1",
@@ -637876,9 +637876,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -637973,7 +637973,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -638070,7 +638070,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -638167,7 +638167,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -638216,9 +638216,9 @@
       "matches_found": 6,
       "valid_matches_count": 6,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 1,
-      "total_points": 1,
+      "exact_scores": 1,
+      "outcome_scores": 0,
+      "total_points": 3,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "2-2",
@@ -638264,9 +638264,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -638361,7 +638361,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -638410,9 +638410,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "exact_scores": 1,
+      "outcome_scores": 2,
+      "total_points": 5,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "1-1",
@@ -638458,9 +638458,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -638555,7 +638555,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "3-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -638652,7 +638652,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -638749,7 +638749,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -638846,7 +638846,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "0-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -638943,7 +638943,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -639040,7 +639040,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -639137,7 +639137,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -639234,7 +639234,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "0-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -639331,7 +639331,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -639380,9 +639380,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "exact_scores": 1,
+      "outcome_scores": 1,
+      "total_points": 4,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "1-1",
@@ -639428,9 +639428,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -639477,9 +639477,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "exact_scores": 1,
+      "outcome_scores": 1,
+      "total_points": 4,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "2-2",
@@ -639525,9 +639525,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -639574,9 +639574,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 4,
-      "total_points": 4,
+      "exact_scores": 1,
+      "outcome_scores": 3,
+      "total_points": 6,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "2-1",
@@ -639622,9 +639622,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -639719,7 +639719,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -639768,9 +639768,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "exact_scores": 1,
+      "outcome_scores": 2,
+      "total_points": 5,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "2-1",
@@ -639816,9 +639816,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -639913,7 +639913,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -640010,7 +640010,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "0-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -640059,9 +640059,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "exact_scores": 1,
+      "outcome_scores": 2,
+      "total_points": 5,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "2-2",
@@ -640107,9 +640107,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -640204,7 +640204,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -640301,7 +640301,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -640398,7 +640398,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -640495,7 +640495,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -640592,7 +640592,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "0-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -640641,9 +640641,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "exact_scores": 1,
+      "outcome_scores": 2,
+      "total_points": 5,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "1-2",
@@ -640689,9 +640689,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -640738,9 +640738,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "exact_scores": 1,
+      "outcome_scores": 2,
+      "total_points": 5,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "1-1",
@@ -640786,9 +640786,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -640883,7 +640883,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -640980,7 +640980,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "3-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -641077,7 +641077,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "0-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -641126,9 +641126,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 4,
-      "total_points": 4,
+      "exact_scores": 1,
+      "outcome_scores": 3,
+      "total_points": 6,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "3-1",
@@ -641174,9 +641174,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -641271,7 +641271,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -641368,7 +641368,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "0-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -641465,7 +641465,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "3-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -641562,7 +641562,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -641611,9 +641611,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "exact_scores": 1,
+      "outcome_scores": 2,
+      "total_points": 5,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "2-1",
@@ -641659,9 +641659,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -641708,9 +641708,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 4,
-      "total_points": 4,
+      "exact_scores": 1,
+      "outcome_scores": 3,
+      "total_points": 6,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "1-1",
@@ -641756,9 +641756,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -641853,7 +641853,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -641950,7 +641950,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -642047,7 +642047,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -642144,7 +642144,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -642241,7 +642241,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "0-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -642338,7 +642338,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -642435,7 +642435,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "N/A",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "No Prediction",
           "is_late": false
@@ -642532,7 +642532,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -642629,7 +642629,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "0-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -642726,7 +642726,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -642823,7 +642823,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -642920,7 +642920,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -642969,9 +642969,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 1,
-      "outcome_scores": 3,
-      "total_points": 6,
+      "exact_scores": 0,
+      "outcome_scores": 4,
+      "total_points": 4,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "2-1",
@@ -643017,9 +643017,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "0-1",
-          "actual": "0-1",
-          "points": 3,
-          "result": "Exact",
+          "actual": "1-2",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -643114,7 +643114,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-0",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -643211,7 +643211,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -643308,7 +643308,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -643405,7 +643405,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "6-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -643454,9 +643454,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 1,
-      "outcome_scores": 2,
-      "total_points": 5,
+      "exact_scores": 2,
+      "outcome_scores": 1,
+      "total_points": 7,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "1-2",
@@ -643502,9 +643502,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -643599,7 +643599,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-4",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -643696,7 +643696,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -643793,7 +643793,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -643890,7 +643890,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-4",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -643987,7 +643987,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "0-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -644036,9 +644036,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "exact_scores": 1,
+      "outcome_scores": 2,
+      "total_points": 5,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "2-2",
@@ -644084,9 +644084,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -644181,7 +644181,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -644278,7 +644278,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -644375,7 +644375,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -644472,7 +644472,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "0-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -644569,7 +644569,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-0",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -644618,9 +644618,9 @@
       "matches_found": 9,
       "valid_matches_count": 9,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 1,
-      "total_points": 1,
+      "exact_scores": 1,
+      "outcome_scores": 0,
+      "total_points": 3,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "1-1",
@@ -644666,9 +644666,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -644763,7 +644763,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -644860,7 +644860,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -644909,9 +644909,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 1,
-      "outcome_scores": 1,
-      "total_points": 4,
+      "exact_scores": 2,
+      "outcome_scores": 0,
+      "total_points": 6,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "1-1",
@@ -644957,9 +644957,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -645006,9 +645006,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 1,
-      "outcome_scores": 1,
-      "total_points": 4,
+      "exact_scores": 2,
+      "outcome_scores": 0,
+      "total_points": 6,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "1-1",
@@ -645054,9 +645054,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -645103,9 +645103,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 5,
-      "total_points": 5,
+      "exact_scores": 1,
+      "outcome_scores": 4,
+      "total_points": 7,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "2-1",
@@ -645151,9 +645151,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -645248,7 +645248,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -645345,7 +645345,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -645394,9 +645394,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 1,
-      "outcome_scores": 1,
-      "total_points": 4,
+      "exact_scores": 2,
+      "outcome_scores": 0,
+      "total_points": 6,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "1-2",
@@ -645442,9 +645442,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -645539,7 +645539,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -645588,9 +645588,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "exact_scores": 1,
+      "outcome_scores": 2,
+      "total_points": 5,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "2-2",
@@ -645636,9 +645636,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -645733,7 +645733,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -645830,7 +645830,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -645879,9 +645879,9 @@
       "matches_found": 9,
       "valid_matches_count": 9,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 4,
-      "total_points": 4,
+      "exact_scores": 1,
+      "outcome_scores": 3,
+      "total_points": 6,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "3-2",
@@ -645927,9 +645927,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -646024,7 +646024,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -646121,7 +646121,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-4",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -646218,7 +646218,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "0-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -646315,7 +646315,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -646412,7 +646412,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "3-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -646509,7 +646509,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -646606,7 +646606,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-0",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -646655,9 +646655,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "exact_scores": 1,
+      "outcome_scores": 1,
+      "total_points": 4,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "2-2",
@@ -646703,9 +646703,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -646800,7 +646800,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "3-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -646849,9 +646849,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 1,
-      "outcome_scores": 3,
-      "total_points": 6,
+      "exact_scores": 2,
+      "outcome_scores": 2,
+      "total_points": 8,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "2-2",
@@ -646897,9 +646897,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -646994,7 +646994,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "3-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -647043,9 +647043,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 4,
-      "total_points": 4,
+      "exact_scores": 1,
+      "outcome_scores": 3,
+      "total_points": 6,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "2-1",
@@ -647091,9 +647091,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -647188,7 +647188,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -647237,9 +647237,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "exact_scores": 1,
+      "outcome_scores": 2,
+      "total_points": 5,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "2-2",
@@ -647285,9 +647285,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -647382,7 +647382,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -647431,9 +647431,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "exact_scores": 1,
+      "outcome_scores": 1,
+      "total_points": 4,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "2-2",
@@ -647479,9 +647479,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -647576,7 +647576,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "3-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -647673,7 +647673,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -647770,7 +647770,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-0",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -647819,9 +647819,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 1,
-      "outcome_scores": 2,
-      "total_points": 5,
+      "exact_scores": 2,
+      "outcome_scores": 1,
+      "total_points": 7,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "2-0",
@@ -647867,9 +647867,9 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "1-2",
-          "actual": "0-1",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-2",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         },
         "Coventry City vs Chelsea": {
@@ -647964,7 +647964,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -647988,103 +647988,6 @@
           "actual": "TBD",
           "points": 0,
           "result": "Pending",
-          "is_late": false
-        }
-      }
-    },
-    "@rpe10538": {
-      "comment_id": "UgzElC31-4vjVNbpurR4AaABAg",
-      "author": "@rpe10538",
-      "channel_url": "http://www.youtube.com/@rpe10538",
-      "published_at": "2026-12-24T16:01:35Z",
-      "updated_at": "2026-12-24T16:01:35Z",
-      "submission_gmt": "2026-12-24 16:01:35 GMT",
-      "updated_gmt": "2026-12-24 16:01:35 GMT",
-      "edit_delta_str": "",
-      "lateness_str": "",
-      "timing_analysis": "Submitted 44h 28m before earliest kickoff (2026-12-24 16:01:35 GMT)",
-      "is_edited": false,
-      "has_recorded_diff": false,
-      "status": "Valid",
-      "raw_text": "Aston Villa 1 Leeds 1\r\nEverton 2 Sunderland 1\r\nFulham 0 Brighton 3\r\nIpswich 0 Brentford 2\r\nTottenham 0 Bournemouth 1\r\nHull 1 Liverpool 2\r\nNewcastle 3 Man City 2\r\nCoventry 0 Chelsea 3\r\nMan United 0 Forest 2\r\nPalace 1 Arsenal",
-      "original_comment_text": "Aston Villa 1 Leeds 1\r\nEverton 2 Sunderland 1\r\nFulham 0 Brighton 3\r\nIpswich 0 Brentford 2\r\nTottenham 0 Bournemouth 1\r\nHull 1 Liverpool 2\r\nNewcastle 3 Man City 2\r\nCoventry 0 Chelsea 3\r\nMan United 0 Forest 2\r\nPalace 1 Arsenal",
-      "revisions": [],
-      "diff_html": "",
-      "matches_found": 9,
-      "valid_matches_count": 9,
-      "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 1,
-      "total_points": 1,
-      "fixtures": {
-        "Aston Villa vs Leeds United": {
-          "pred": "1-1",
-          "actual": "2-0",
-          "points": 0,
-          "result": "Miss",
-          "is_late": false
-        },
-        "Everton vs Sunderland": {
-          "pred": "2-1",
-          "actual": "0-2",
-          "points": 0,
-          "result": "Miss",
-          "is_late": false
-        },
-        "Fulham vs Brighton & Hove Albion": {
-          "pred": "0-3",
-          "actual": "0-4",
-          "points": 1,
-          "result": "Outcome",
-          "is_late": false
-        },
-        "Ipswich Town vs Brentford": {
-          "pred": "0-2",
-          "actual": "0-0",
-          "points": 0,
-          "result": "Miss",
-          "is_late": false
-        },
-        "Tottenham Hotspur vs AFC Bournemouth": {
-          "pred": "0-1",
-          "actual": "1-0",
-          "points": 0,
-          "result": "Miss",
-          "is_late": false
-        },
-        "Hull City vs Liverpool": {
-          "pred": "1-2",
-          "actual": "1-1",
-          "points": 0,
-          "result": "Miss",
-          "is_late": false
-        },
-        "Newcastle United vs Manchester City": {
-          "pred": "3-2",
-          "actual": "0-1",
-          "points": 0,
-          "result": "Miss",
-          "is_late": false
-        },
-        "Coventry City vs Chelsea": {
-          "pred": "0-3",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
-          "is_late": false
-        },
-        "Manchester United vs Nottingham Forest": {
-          "pred": "0-2",
-          "actual": "TBD",
-          "points": 0,
-          "result": "Pending",
-          "is_late": false
-        },
-        "Crystal Palace vs Arsenal": {
-          "pred": "N/A",
-          "actual": "TBD",
-          "points": 0,
-          "result": "No Prediction",
           "is_late": false
         }
       }
@@ -648158,7 +648061,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -648255,7 +648158,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -648352,7 +648255,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-1",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -648449,7 +648352,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-2",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -648546,7 +648449,7 @@
         },
         "Newcastle United vs Manchester City": {
           "pred": "2-3",
-          "actual": "0-1",
+          "actual": "1-2",
           "points": 1,
           "result": "Outcome",
           "is_late": false
