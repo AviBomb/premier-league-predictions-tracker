@@ -638112,8 +638112,8 @@
         "away": "Chelsea",
         "home_logo": "https://resources.premierleague.com/premierleague/badges/70/t9.png",
         "away_logo": "https://resources.premierleague.com/premierleague/badges/70/t8.png",
-        "home_act": null,
-        "away_act": null,
+        "home_act": 0,
+        "away_act": 0,
         "home_goals": [],
         "away_goals": [],
         "home_goals_summary": "",
@@ -638238,9 +638238,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-4",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -638335,9 +638335,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -638432,9 +638432,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -638475,8 +638475,8 @@
         "valid_matches_count": 9,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 1,
-        "total_points": 4,
+        "outcome_scores": 2,
+        "total_points": 5,
         "fixtures": {
           "Aston Villa vs Leeds United": {
             "pred": "N/A",
@@ -638529,9 +638529,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-1",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-0",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -638626,9 +638626,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -638723,7 +638723,7 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "N/A",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
             "result": "No Prediction",
             "is_late": false
@@ -638820,9 +638820,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -638917,9 +638917,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -639014,9 +639014,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-1",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -639111,9 +639111,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -639208,9 +639208,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-1",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -639305,9 +639305,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -639402,9 +639402,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -639445,8 +639445,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 3,
-        "total_points": 3,
+        "outcome_scores": 4,
+        "total_points": 4,
         "fixtures": {
           "Aston Villa vs Leeds United": {
             "pred": "3-2",
@@ -639499,9 +639499,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-0",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -639596,9 +639596,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -639639,8 +639639,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 3,
-        "total_points": 3,
+        "outcome_scores": 4,
+        "total_points": 4,
         "fixtures": {
           "Aston Villa vs Leeds United": {
             "pred": "2-1",
@@ -639693,9 +639693,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-1",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-0",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -639790,9 +639790,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -639887,9 +639887,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-4",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -639984,9 +639984,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -640081,9 +640081,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-4",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -640178,7 +640178,7 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "N/A",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
             "result": "No Prediction",
             "is_late": false
@@ -640275,9 +640275,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -640372,9 +640372,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -640469,9 +640469,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -640566,9 +640566,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -640663,9 +640663,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-4",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -640760,9 +640760,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -640803,8 +640803,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 1,
-        "total_points": 4,
+        "outcome_scores": 2,
+        "total_points": 5,
         "fixtures": {
           "Aston Villa vs Leeds United": {
             "pred": "1-1",
@@ -640857,9 +640857,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-1",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-0",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -640954,9 +640954,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -640997,8 +640997,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 2,
-        "total_points": 2,
+        "outcome_scores": 3,
+        "total_points": 3,
         "fixtures": {
           "Aston Villa vs Leeds United": {
             "pred": "2-1",
@@ -641051,9 +641051,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-0",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -641148,9 +641148,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -641245,9 +641245,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -641342,9 +641342,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -641439,9 +641439,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -641536,7 +641536,7 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "N/A",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
             "result": "No Prediction",
             "is_late": false
@@ -641633,9 +641633,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-4",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -641730,9 +641730,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -641827,9 +641827,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -641924,9 +641924,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-1",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -642021,9 +642021,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -642118,9 +642118,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-4",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -642215,9 +642215,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -642312,9 +642312,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -642409,9 +642409,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -642506,9 +642506,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -642603,9 +642603,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -642700,9 +642700,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-0",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -642797,9 +642797,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -642894,9 +642894,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -642991,9 +642991,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -643088,9 +643088,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -643185,9 +643185,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-1",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -643282,7 +643282,7 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "N/A",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
             "result": "No Prediction",
             "is_late": false
@@ -643379,9 +643379,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-4",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -643476,9 +643476,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -643573,9 +643573,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -643670,9 +643670,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -643767,7 +643767,7 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "N/A",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
             "result": "No Prediction",
             "is_late": false
@@ -643864,9 +643864,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-4",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -643961,9 +643961,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -644058,7 +644058,7 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "N/A",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
             "result": "No Prediction",
             "is_late": false
@@ -644155,9 +644155,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -644252,9 +644252,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-4",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -644349,9 +644349,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -644446,7 +644446,7 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "N/A",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
             "result": "No Prediction",
             "is_late": false
@@ -644543,9 +644543,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -644640,9 +644640,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -644737,9 +644737,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -644834,9 +644834,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-4",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -644931,9 +644931,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-4",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -645028,9 +645028,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -645125,9 +645125,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -645222,9 +645222,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -645319,9 +645319,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -645416,9 +645416,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -645459,8 +645459,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 3,
-        "total_points": 6,
+        "outcome_scores": 4,
+        "total_points": 7,
         "fixtures": {
           "Aston Villa vs Leeds United": {
             "pred": "2-1",
@@ -645513,9 +645513,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-0",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -645610,9 +645610,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -645653,8 +645653,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 4,
-        "total_points": 7,
+        "outcome_scores": 5,
+        "total_points": 8,
         "fixtures": {
           "Aston Villa vs Leeds United": {
             "pred": "3-2",
@@ -645707,9 +645707,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-0",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -645804,9 +645804,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -645901,7 +645901,7 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "N/A",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
             "result": "No Prediction",
             "is_late": false
@@ -645998,9 +645998,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-4",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -646095,7 +646095,7 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "N/A",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
             "result": "No Prediction",
             "is_late": false
@@ -646192,9 +646192,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -646289,9 +646289,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-4",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -646386,9 +646386,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-4",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -646483,9 +646483,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -646580,9 +646580,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -646623,8 +646623,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 2,
-        "total_points": 5,
+        "outcome_scores": 3,
+        "total_points": 6,
         "fixtures": {
           "Aston Villa vs Leeds United": {
             "pred": "3-3",
@@ -646677,9 +646677,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-1",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-0",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -646774,9 +646774,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -646871,9 +646871,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -646968,9 +646968,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-4",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -647065,9 +647065,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-4",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -647162,9 +647162,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -647259,9 +647259,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-4",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -647302,8 +647302,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 2,
-        "total_points": 2,
+        "outcome_scores": 3,
+        "total_points": 3,
         "fixtures": {
           "Aston Villa vs Leeds United": {
             "pred": "1-1",
@@ -647356,9 +647356,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-1",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-0",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -647453,9 +647453,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -647496,8 +647496,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 1,
-        "total_points": 4,
+        "outcome_scores": 2,
+        "total_points": 5,
         "fixtures": {
           "Aston Villa vs Leeds United": {
             "pred": "0-1",
@@ -647550,9 +647550,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-1",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-0",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -647593,8 +647593,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 1,
-        "total_points": 1,
+        "outcome_scores": 2,
+        "total_points": 2,
         "fixtures": {
           "Aston Villa vs Leeds United": {
             "pred": "2-1",
@@ -647647,9 +647647,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-1",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-0",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -647744,9 +647744,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -647841,7 +647841,7 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "N/A",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
             "result": "No Prediction",
             "is_late": false
@@ -647938,9 +647938,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -648035,7 +648035,7 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "N/A",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
             "result": "No Prediction",
             "is_late": false
@@ -648132,9 +648132,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -648229,9 +648229,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -648326,9 +648326,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -648369,8 +648369,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 1,
-        "total_points": 1,
+        "outcome_scores": 2,
+        "total_points": 2,
         "fixtures": {
           "Aston Villa vs Leeds United": {
             "pred": "1-2",
@@ -648423,9 +648423,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-1",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-0",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -648520,9 +648520,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -648617,9 +648617,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -648714,9 +648714,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -648811,7 +648811,7 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "N/A",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
             "result": "No Prediction",
             "is_late": false
@@ -648908,7 +648908,7 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "N/A",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
             "result": "No Prediction",
             "is_late": false
@@ -649005,9 +649005,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-4",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -649102,9 +649102,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-4",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -649199,9 +649199,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-4",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -649242,8 +649242,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 1,
-        "total_points": 1,
+        "outcome_scores": 2,
+        "total_points": 2,
         "fixtures": {
           "Aston Villa vs Leeds United": {
             "pred": "1-1",
@@ -649296,9 +649296,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-0",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -649393,9 +649393,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -649490,9 +649490,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-1",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -649587,9 +649587,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -649684,9 +649684,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-4",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -649727,8 +649727,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 2,
-        "total_points": 2,
+        "outcome_scores": 3,
+        "total_points": 3,
         "fixtures": {
           "Aston Villa vs Leeds United": {
             "pred": "3-1",
@@ -649781,9 +649781,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "3-3",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-0",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -649824,8 +649824,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 2,
-        "total_points": 2,
+        "outcome_scores": 3,
+        "total_points": 3,
         "fixtures": {
           "Aston Villa vs Leeds United": {
             "pred": "2-2",
@@ -649878,9 +649878,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-1",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-0",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -649975,7 +649975,7 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "N/A",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
             "result": "No Prediction",
             "is_late": false
@@ -650072,9 +650072,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-4",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -650169,7 +650169,7 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "N/A",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
             "result": "No Prediction",
             "is_late": false
@@ -650266,9 +650266,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -650363,9 +650363,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -650460,9 +650460,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -650557,9 +650557,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -650654,9 +650654,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -650751,9 +650751,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -650794,8 +650794,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 2,
-        "total_points": 2,
+        "outcome_scores": 3,
+        "total_points": 3,
         "fixtures": {
           "Aston Villa vs Leeds United": {
             "pred": "0-1",
@@ -650848,9 +650848,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-0",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -650945,9 +650945,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -651042,7 +651042,7 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "N/A",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
             "result": "No Prediction",
             "is_late": false
@@ -651085,8 +651085,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 3,
-        "total_points": 6,
+        "outcome_scores": 4,
+        "total_points": 7,
         "fixtures": {
           "Aston Villa vs Leeds United": {
             "pred": "3-1",
@@ -651139,9 +651139,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-0",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -651236,9 +651236,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-4",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -651333,9 +651333,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -651430,7 +651430,7 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "N/A",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
             "result": "No Prediction",
             "is_late": false
@@ -651473,8 +651473,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 3,
-        "total_points": 3,
+        "outcome_scores": 4,
+        "total_points": 4,
         "fixtures": {
           "Aston Villa vs Leeds United": {
             "pred": "2-2",
@@ -651527,9 +651527,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-0",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -651624,9 +651624,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-5",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -651721,7 +651721,7 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "N/A",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
             "result": "No Prediction",
             "is_late": false
@@ -651818,9 +651818,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -651915,9 +651915,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -652012,9 +652012,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-4",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -652109,9 +652109,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-0",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -652152,8 +652152,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 2,
-        "total_points": 2,
+        "outcome_scores": 3,
+        "total_points": 3,
         "fixtures": {
           "Aston Villa vs Leeds United": {
             "pred": "2-1",
@@ -652206,9 +652206,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-0",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -652303,9 +652303,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-4",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -652400,9 +652400,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -652497,9 +652497,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -652594,9 +652594,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -652691,9 +652691,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-4",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -652788,9 +652788,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -652831,8 +652831,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 1,
-        "total_points": 1,
+        "outcome_scores": 2,
+        "total_points": 2,
         "fixtures": {
           "Aston Villa vs Leeds United": {
             "pred": "1-1",
@@ -652885,9 +652885,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "3-3",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-0",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -652982,9 +652982,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -653025,8 +653025,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 2,
-        "total_points": 5,
+        "outcome_scores": 3,
+        "total_points": 6,
         "fixtures": {
           "Aston Villa vs Leeds United": {
             "pred": "2-1",
@@ -653079,9 +653079,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-0",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -653176,9 +653176,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-0",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending (Disqualified - Edited Comment)",
+            "result": "Miss (Disqualified - Edited Comment)",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -653273,9 +653273,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-1",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -653370,9 +653370,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-1",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -653413,8 +653413,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 3,
-        "total_points": 6,
+        "outcome_scores": 4,
+        "total_points": 7,
         "fixtures": {
           "Aston Villa vs Leeds United": {
             "pred": "2-0",
@@ -653467,9 +653467,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-0",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -653564,9 +653564,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-4",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -653661,7 +653661,7 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "N/A",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
             "result": "No Prediction",
             "is_late": false
@@ -653704,8 +653704,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 2,
-        "total_points": 2,
+        "outcome_scores": 3,
+        "total_points": 3,
         "fixtures": {
           "Aston Villa vs Leeds United": {
             "pred": "1-1",
@@ -653758,9 +653758,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-0",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -653855,9 +653855,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -653952,9 +653952,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -654049,9 +654049,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -654146,9 +654146,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-5",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -654243,9 +654243,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-1",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -654340,9 +654340,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -654437,9 +654437,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-4",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -654480,8 +654480,8 @@
         "valid_matches_count": 8,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 1,
-        "total_points": 1,
+        "outcome_scores": 2,
+        "total_points": 2,
         "fixtures": {
           "Aston Villa vs Leeds United": {
             "pred": "2-2",
@@ -654534,9 +654534,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-1",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-0",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -654631,7 +654631,7 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "N/A",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
             "result": "No Prediction",
             "is_late": false
@@ -654728,9 +654728,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -654825,7 +654825,7 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "N/A",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
             "result": "No Prediction",
             "is_late": false
@@ -654922,7 +654922,7 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "N/A",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
             "result": "No Prediction",
             "is_late": false
@@ -655019,9 +655019,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -655116,9 +655116,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "3-1",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -655213,9 +655213,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-1",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -655310,7 +655310,7 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "N/A",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
             "result": "No Prediction",
             "is_late": false
@@ -655407,9 +655407,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -655504,7 +655504,7 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "N/A",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
             "result": "No Prediction",
             "is_late": false
@@ -655601,9 +655601,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-4",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -655698,7 +655698,7 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "N/A",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
             "result": "No Prediction",
             "is_late": false
@@ -655741,8 +655741,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 3,
-        "total_points": 3,
+        "outcome_scores": 4,
+        "total_points": 4,
         "fixtures": {
           "Aston Villa vs Leeds United": {
             "pred": "2-1",
@@ -655795,9 +655795,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-1",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-0",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -655838,8 +655838,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 3,
-        "total_points": 3,
+        "outcome_scores": 4,
+        "total_points": 4,
         "fixtures": {
           "Aston Villa vs Leeds United": {
             "pred": "2-1",
@@ -655892,9 +655892,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-1",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-0",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -655989,9 +655989,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -656086,9 +656086,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-1",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -656129,8 +656129,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 3,
-        "total_points": 3,
+        "outcome_scores": 4,
+        "total_points": 4,
         "fixtures": {
           "Aston Villa vs Leeds United": {
             "pred": "2-2",
@@ -656183,9 +656183,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-0",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -656280,9 +656280,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -656377,9 +656377,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-1",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -656474,9 +656474,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -656571,9 +656571,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -656668,9 +656668,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-4",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -656711,8 +656711,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 1,
-        "total_points": 4,
+        "outcome_scores": 2,
+        "total_points": 5,
         "fixtures": {
           "Aston Villa vs Leeds United": {
             "pred": "1-1",
@@ -656765,9 +656765,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-1",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-0",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -656862,9 +656862,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -656959,9 +656959,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-1",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -657056,7 +657056,7 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "N/A",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
             "result": "No Prediction",
             "is_late": false
@@ -657153,9 +657153,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-4",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -657250,9 +657250,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-1",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -657347,9 +657347,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -657444,7 +657444,7 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "N/A",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
             "result": "No Prediction",
             "is_late": false
@@ -657541,9 +657541,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -657638,9 +657638,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-0",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -657735,9 +657735,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-4",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -657832,9 +657832,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-4",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -657929,9 +657929,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -658026,7 +658026,7 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "N/A",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
             "result": "No Prediction",
             "is_late": false
@@ -658123,9 +658123,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -658220,9 +658220,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -658317,9 +658317,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -658414,9 +658414,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -658511,9 +658511,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -658608,9 +658608,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -658651,8 +658651,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 3,
-        "total_points": 3,
+        "outcome_scores": 4,
+        "total_points": 4,
         "fixtures": {
           "Aston Villa vs Leeds United": {
             "pred": "2-2",
@@ -658705,9 +658705,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-0",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -658802,9 +658802,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -658899,9 +658899,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-4",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -658996,7 +658996,7 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "N/A",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
             "result": "No Prediction",
             "is_late": false
@@ -659093,9 +659093,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "4-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -659136,8 +659136,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 3,
-        "total_points": 3,
+        "outcome_scores": 4,
+        "total_points": 4,
         "fixtures": {
           "Aston Villa vs Leeds United": {
             "pred": "2-2",
@@ -659190,9 +659190,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-1",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-0",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -659287,9 +659287,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -659384,9 +659384,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -659481,9 +659481,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -659578,9 +659578,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-0",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -659675,9 +659675,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-1",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -659772,9 +659772,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -659869,9 +659869,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -659966,9 +659966,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -660063,9 +660063,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -660160,9 +660160,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "3-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -660257,9 +660257,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -660354,9 +660354,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -660451,9 +660451,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -660548,9 +660548,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -660645,9 +660645,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -660742,9 +660742,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-4",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -660785,8 +660785,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 3,
-        "total_points": 6,
+        "outcome_scores": 4,
+        "total_points": 7,
         "fixtures": {
           "Aston Villa vs Leeds United": {
             "pred": "2-1",
@@ -660839,9 +660839,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-0",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -660936,9 +660936,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -661033,9 +661033,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -661130,9 +661130,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -661227,7 +661227,7 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "N/A",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
             "result": "No Prediction",
             "is_late": false
@@ -661324,9 +661324,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -661421,9 +661421,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -661518,9 +661518,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -661615,9 +661615,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -661712,9 +661712,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -661809,9 +661809,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -661906,9 +661906,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -662003,7 +662003,7 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "N/A",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
             "result": "No Prediction",
             "is_late": false
@@ -662100,9 +662100,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-5",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -662197,9 +662197,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -662294,9 +662294,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -662391,9 +662391,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -662488,9 +662488,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -662585,9 +662585,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -662627,9 +662627,9 @@
         "matches_found": 9,
         "valid_matches_count": 9,
         "late_matches_count": 0,
-        "exact_scores": 0,
+        "exact_scores": 1,
         "outcome_scores": 1,
-        "total_points": 1,
+        "total_points": 4,
         "fixtures": {
           "Aston Villa vs Leeds United": {
             "pred": "3-2",
@@ -662682,9 +662682,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-0",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-0",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -662779,9 +662779,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-4",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -662876,9 +662876,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -662973,9 +662973,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -663070,9 +663070,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -663167,9 +663167,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -663264,9 +663264,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -663361,9 +663361,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -663458,9 +663458,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -663555,9 +663555,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -663652,9 +663652,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -663749,9 +663749,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -663846,9 +663846,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -663943,9 +663943,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -664040,9 +664040,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-6",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -664137,9 +664137,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -664234,7 +664234,7 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "N/A",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
             "result": "No Prediction",
             "is_late": false
@@ -664331,9 +664331,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -664428,9 +664428,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-4",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -664525,9 +664525,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -664622,9 +664622,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -664719,9 +664719,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -664816,9 +664816,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-4",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -664913,9 +664913,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "3-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -665010,9 +665010,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-4",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -665107,9 +665107,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -665150,8 +665150,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 4,
-        "total_points": 4,
+        "outcome_scores": 5,
+        "total_points": 5,
         "fixtures": {
           "Aston Villa vs Leeds United": {
             "pred": "2-1",
@@ -665204,9 +665204,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-0",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -665301,9 +665301,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-5",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -665398,9 +665398,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-4",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -665441,8 +665441,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 1,
-        "total_points": 1,
+        "outcome_scores": 2,
+        "total_points": 2,
         "fixtures": {
           "Aston Villa vs Leeds United": {
             "pred": "0-0",
@@ -665495,9 +665495,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-1",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-0",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -665538,8 +665538,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 3,
-        "total_points": 3,
+        "outcome_scores": 4,
+        "total_points": 4,
         "fixtures": {
           "Aston Villa vs Leeds United": {
             "pred": "3-0",
@@ -665592,9 +665592,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-0",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -665689,9 +665689,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -665786,9 +665786,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-0",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -665883,9 +665883,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -665980,9 +665980,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -666077,9 +666077,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-4",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -666174,7 +666174,7 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "N/A",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
             "result": "No Prediction",
             "is_late": false
@@ -666271,9 +666271,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -666368,9 +666368,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "5-0",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -666465,9 +666465,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-4",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -666562,9 +666562,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-4",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -666659,9 +666659,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -666756,9 +666756,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-4",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -666853,9 +666853,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -666950,9 +666950,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-5",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -667047,9 +667047,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -667090,8 +667090,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 3,
-        "total_points": 3,
+        "outcome_scores": 4,
+        "total_points": 4,
         "fixtures": {
           "Aston Villa vs Leeds United": {
             "pred": "2-1",
@@ -667144,9 +667144,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-0",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -667241,9 +667241,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-1",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -667338,9 +667338,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -667435,9 +667435,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-4",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -667532,9 +667532,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-1",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -667575,8 +667575,8 @@
         "valid_matches_count": 9,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "outcome_scores": 1,
+        "total_points": 4,
         "fixtures": {
           "Aston Villa vs Leeds United": {
             "pred": "1-1",
@@ -667629,9 +667629,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-0",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -667726,9 +667726,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -667823,9 +667823,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -667866,8 +667866,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 2,
-        "outcome_scores": 0,
-        "total_points": 6,
+        "outcome_scores": 1,
+        "total_points": 7,
         "fixtures": {
           "Aston Villa vs Leeds United": {
             "pred": "1-1",
@@ -667920,9 +667920,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-1",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-0",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -668017,9 +668017,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -668114,9 +668114,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -668211,7 +668211,7 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "N/A",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
             "result": "No Prediction",
             "is_late": false
@@ -668308,9 +668308,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-4",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -668405,9 +668405,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-1",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -668502,9 +668502,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-4",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -668599,9 +668599,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -668696,9 +668696,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -668739,8 +668739,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 2,
-        "total_points": 2,
+        "outcome_scores": 3,
+        "total_points": 3,
         "fixtures": {
           "Aston Villa vs Leeds United": {
             "pred": "2-2",
@@ -668793,9 +668793,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-1",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-0",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -668890,9 +668890,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-4",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -668987,9 +668987,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -669030,8 +669030,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 2,
-        "total_points": 2,
+        "outcome_scores": 3,
+        "total_points": 3,
         "fixtures": {
           "Aston Villa vs Leeds United": {
             "pred": "0-0",
@@ -669084,9 +669084,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-2",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-0",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -669181,9 +669181,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-1",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -669278,9 +669278,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -669375,9 +669375,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -669472,9 +669472,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-4",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -669569,9 +669569,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-0",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -669666,9 +669666,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -669763,9 +669763,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-0",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -669860,9 +669860,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -669957,9 +669957,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -670054,9 +670054,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -670151,9 +670151,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-4",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -670248,9 +670248,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -670345,9 +670345,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-4",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -670442,9 +670442,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -670539,9 +670539,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "2-5",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -670636,9 +670636,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -670733,9 +670733,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "3-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -670830,9 +670830,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -670927,9 +670927,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -671029,9 +671029,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-3",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending (Disqualified - Edited Comment)",
+            "result": "Miss (Disqualified - Edited Comment)",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -671126,9 +671126,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "3-1",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -671223,9 +671223,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-2",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -671320,9 +671320,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "0-1",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -671417,9 +671417,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-0",
-            "actual": "TBD",
+            "actual": "0-0",
             "points": 0,
-            "result": "Pending",
+            "result": "Miss",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
@@ -671460,8 +671460,8 @@
         "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 2,
-        "total_points": 5,
+        "outcome_scores": 3,
+        "total_points": 6,
         "fixtures": {
           "Aston Villa vs Leeds United": {
             "pred": "2-2",
@@ -671514,9 +671514,9 @@
           },
           "Coventry City vs Chelsea": {
             "pred": "1-1",
-            "actual": "TBD",
-            "points": 0,
-            "result": "Pending",
+            "actual": "0-0",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Manchester United vs Nottingham Forest": {
