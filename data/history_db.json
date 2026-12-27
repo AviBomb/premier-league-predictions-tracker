@@ -615490,7 +615490,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -615587,7 +615587,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -615684,7 +615684,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-4",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -615781,7 +615781,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "2-1",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -615878,7 +615878,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -615975,7 +615975,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -616072,7 +616072,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -616169,7 +616169,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -616266,7 +616266,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "3-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -616363,7 +616363,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -616460,7 +616460,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -616557,7 +616557,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-4",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -616654,7 +616654,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -616751,7 +616751,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "2-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -616848,7 +616848,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-4",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -616945,7 +616945,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-0",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -617042,7 +617042,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -617139,7 +617139,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -617236,7 +617236,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -617333,7 +617333,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-5",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -617361,9 +617361,9 @@
       "matches_found": 8,
       "valid_matches_count": 8,
       "late_matches_count": 0,
-      "exact_scores": 1,
-      "outcome_scores": 2,
-      "total_points": 5,
+      "exact_scores": 2,
+      "outcome_scores": 1,
+      "total_points": 7,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "2-2",
@@ -617430,9 +617430,9 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-1",
-          "actual": "0-0",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         }
       }
@@ -617458,9 +617458,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 2,
-      "outcome_scores": 2,
-      "total_points": 8,
+      "exact_scores": 3,
+      "outcome_scores": 1,
+      "total_points": 10,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "0-0",
@@ -617527,9 +617527,9 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-1",
-          "actual": "0-0",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         }
       }
@@ -617624,7 +617624,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "2-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -617721,7 +617721,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -617818,7 +617818,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -617915,7 +617915,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -618012,7 +618012,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -618109,7 +618109,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-1",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -618206,7 +618206,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -618303,7 +618303,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "2-1",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -618400,7 +618400,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "2-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -618497,7 +618497,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -618594,7 +618594,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -618691,7 +618691,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-1",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -618788,7 +618788,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -618885,7 +618885,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -618982,7 +618982,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -619079,7 +619079,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-1",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -619176,7 +619176,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -619273,7 +619273,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -619370,7 +619370,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -619467,7 +619467,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -619564,7 +619564,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -619661,7 +619661,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "2-1",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -619689,9 +619689,9 @@
       "matches_found": 9,
       "valid_matches_count": 9,
       "late_matches_count": 0,
-      "exact_scores": 1,
-      "outcome_scores": 2,
-      "total_points": 5,
+      "exact_scores": 2,
+      "outcome_scores": 1,
+      "total_points": 7,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "2-2",
@@ -619758,9 +619758,9 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-1",
-          "actual": "0-0",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         }
       }
@@ -619855,7 +619855,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -619952,7 +619952,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "2-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -620049,7 +620049,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -620146,7 +620146,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -620243,7 +620243,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-1",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -620340,7 +620340,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -620437,7 +620437,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "2-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -620534,7 +620534,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -620631,7 +620631,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -620728,7 +620728,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -620825,7 +620825,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -620922,7 +620922,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-1",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -621019,7 +621019,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -621116,7 +621116,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-1",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -621213,7 +621213,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -621310,7 +621310,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -621407,7 +621407,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -621504,7 +621504,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -621532,9 +621532,9 @@
       "matches_found": 9,
       "valid_matches_count": 9,
       "late_matches_count": 0,
-      "exact_scores": 2,
-      "outcome_scores": 4,
-      "total_points": 10,
+      "exact_scores": 3,
+      "outcome_scores": 3,
+      "total_points": 12,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "2-0",
@@ -621601,9 +621601,9 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-1",
-          "actual": "0-0",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         }
       }
@@ -621698,7 +621698,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-4",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -621795,7 +621795,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -621892,7 +621892,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "2-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -621989,7 +621989,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "2-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -622086,7 +622086,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -622183,7 +622183,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -622280,7 +622280,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -622377,7 +622377,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-1",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -622474,7 +622474,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -622571,7 +622571,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -622668,7 +622668,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-1",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -622765,7 +622765,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-1",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -622862,7 +622862,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -622959,7 +622959,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -623056,7 +623056,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -623153,7 +623153,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -623250,7 +623250,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -623347,7 +623347,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-4",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -623444,7 +623444,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-4",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -623541,7 +623541,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -623638,7 +623638,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "N/A",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "No Prediction",
           "is_late": false
@@ -623735,7 +623735,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -623832,7 +623832,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "2-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -623929,7 +623929,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -624026,7 +624026,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-1",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -624123,7 +624123,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -624220,7 +624220,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-1",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -624317,7 +624317,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-1",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -624414,7 +624414,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -624511,7 +624511,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "2-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -624608,7 +624608,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-1",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -624705,7 +624705,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -624802,7 +624802,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -624899,7 +624899,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-1",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -624996,7 +624996,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -625024,9 +625024,9 @@
       "matches_found": 8,
       "valid_matches_count": 8,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 4,
-      "total_points": 4,
+      "exact_scores": 1,
+      "outcome_scores": 3,
+      "total_points": 6,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "1-2",
@@ -625093,9 +625093,9 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-1",
-          "actual": "0-0",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         }
       }
@@ -625190,7 +625190,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -625287,7 +625287,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -625384,7 +625384,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -625481,7 +625481,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-1",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -625578,7 +625578,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -625675,7 +625675,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "2-1",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -625772,7 +625772,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "2-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -625869,7 +625869,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -625966,7 +625966,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "N/A",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "No Prediction",
           "is_late": false
@@ -626063,7 +626063,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -626160,7 +626160,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -626257,7 +626257,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -626354,7 +626354,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -626451,7 +626451,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-1",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -626548,7 +626548,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -626645,7 +626645,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-1",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -626742,7 +626742,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -626839,7 +626839,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -626936,7 +626936,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-1",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -627033,7 +627033,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -627130,7 +627130,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -627227,7 +627227,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -627324,7 +627324,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "2-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -627421,7 +627421,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "N/A",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "No Prediction",
           "is_late": false
@@ -627518,7 +627518,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -627615,7 +627615,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "3-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -627712,7 +627712,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -627809,7 +627809,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -627906,7 +627906,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -628003,7 +628003,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -628031,9 +628031,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "exact_scores": 1,
+      "outcome_scores": 2,
+      "total_points": 5,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "0-1",
@@ -628100,9 +628100,9 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-1",
-          "actual": "0-0",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         }
       }
@@ -628197,7 +628197,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "2-1",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -628294,7 +628294,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -628391,7 +628391,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -628488,7 +628488,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -628585,7 +628585,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -628682,7 +628682,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-1",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -628779,7 +628779,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -628876,7 +628876,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-4",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -628973,7 +628973,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -629070,7 +629070,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "2-4",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -629167,7 +629167,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -629264,7 +629264,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -629361,7 +629361,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -629458,7 +629458,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "2-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -629555,7 +629555,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-5",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -629652,7 +629652,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -629749,7 +629749,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -629777,9 +629777,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 1,
-      "outcome_scores": 4,
-      "total_points": 7,
+      "exact_scores": 2,
+      "outcome_scores": 3,
+      "total_points": 9,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "1-1",
@@ -629846,9 +629846,9 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-1",
-          "actual": "0-0",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         }
       }
@@ -629943,7 +629943,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "2-1",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -630040,7 +630040,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -630137,7 +630137,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -630234,7 +630234,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-1",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -630331,7 +630331,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -630428,7 +630428,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-1",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -630525,7 +630525,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-1",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -630553,9 +630553,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 2,
-      "outcome_scores": 4,
-      "total_points": 10,
+      "exact_scores": 3,
+      "outcome_scores": 3,
+      "total_points": 12,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "2-1",
@@ -630622,9 +630622,9 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-1",
-          "actual": "0-0",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         }
       }
@@ -630719,7 +630719,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "2-1",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -630816,7 +630816,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -630913,7 +630913,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -631010,7 +631010,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "3-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -631107,7 +631107,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-1",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -631204,7 +631204,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -631301,7 +631301,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -631398,7 +631398,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -631495,7 +631495,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-1",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -631592,7 +631592,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "N/A",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "No Prediction",
           "is_late": false
@@ -631620,9 +631620,9 @@
       "matches_found": 8,
       "valid_matches_count": 8,
       "late_matches_count": 0,
-      "exact_scores": 1,
-      "outcome_scores": 2,
-      "total_points": 5,
+      "exact_scores": 0,
+      "outcome_scores": 3,
+      "total_points": 3,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "2-1",
@@ -631689,9 +631689,9 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-0",
-          "actual": "0-0",
-          "points": 3,
-          "result": "Exact",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -631786,7 +631786,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -631883,7 +631883,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-1",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -631980,7 +631980,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -632077,7 +632077,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -632174,7 +632174,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-1",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -632271,7 +632271,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -632368,7 +632368,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "N/A",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "No Prediction",
           "is_late": false
@@ -632465,7 +632465,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -632562,7 +632562,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -632659,7 +632659,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-1",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -632756,7 +632756,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -632853,7 +632853,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -632950,7 +632950,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-0",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -633047,7 +633047,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-1",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -633144,7 +633144,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -633241,7 +633241,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "2-1",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -633338,7 +633338,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -633435,7 +633435,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-4",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -633532,7 +633532,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -633560,9 +633560,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 5,
-      "total_points": 5,
+      "exact_scores": 1,
+      "outcome_scores": 4,
+      "total_points": 7,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "2-1",
@@ -633629,9 +633629,9 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-1",
-          "actual": "0-0",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         }
       }
@@ -633657,9 +633657,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 6,
-      "total_points": 6,
+      "exact_scores": 1,
+      "outcome_scores": 5,
+      "total_points": 8,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "2-2",
@@ -633726,9 +633726,9 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-1",
-          "actual": "0-0",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         }
       }
@@ -633823,7 +633823,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -633920,7 +633920,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -633948,9 +633948,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 1,
-      "outcome_scores": 1,
-      "total_points": 4,
+      "exact_scores": 2,
+      "outcome_scores": 0,
+      "total_points": 6,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "1-2",
@@ -634017,9 +634017,9 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-1",
-          "actual": "0-0",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         }
       }
@@ -634114,7 +634114,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -634211,7 +634211,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -634308,7 +634308,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -634405,7 +634405,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -634502,7 +634502,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -634599,7 +634599,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-4",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -634696,7 +634696,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -634793,7 +634793,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-5",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -634890,7 +634890,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-1",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -634987,7 +634987,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -635084,7 +635084,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "N/A",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "No Prediction",
           "is_late": false
@@ -635181,7 +635181,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -635278,7 +635278,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -635375,7 +635375,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -635472,7 +635472,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -635500,9 +635500,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "exact_scores": 1,
+      "outcome_scores": 2,
+      "total_points": 5,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "1-1",
@@ -635569,9 +635569,9 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-1",
-          "actual": "0-0",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         }
       }
@@ -635666,7 +635666,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -635763,7 +635763,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-0",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -635860,7 +635860,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-4",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -635888,9 +635888,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 4,
-      "total_points": 4,
+      "exact_scores": 1,
+      "outcome_scores": 3,
+      "total_points": 6,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "1-2",
@@ -635957,9 +635957,9 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-1",
-          "actual": "0-0",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         }
       }
@@ -636054,7 +636054,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -636151,7 +636151,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -636248,7 +636248,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -636345,7 +636345,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -636442,7 +636442,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -636539,7 +636539,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -636636,7 +636636,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-4",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -636733,7 +636733,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -636830,7 +636830,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -636927,7 +636927,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -637024,7 +637024,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -637121,7 +637121,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "2-1",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -637218,7 +637218,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "2-1",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -637315,7 +637315,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -637412,7 +637412,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -637509,7 +637509,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -637606,7 +637606,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -637703,7 +637703,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -637800,7 +637800,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -637897,7 +637897,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-1",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -637925,9 +637925,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 1,
-      "outcome_scores": 3,
-      "total_points": 6,
+      "exact_scores": 2,
+      "outcome_scores": 2,
+      "total_points": 8,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "2-1",
@@ -637994,9 +637994,9 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-1",
-          "actual": "0-0",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         }
       }
@@ -638091,7 +638091,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -638188,7 +638188,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -638216,9 +638216,9 @@
       "matches_found": 6,
       "valid_matches_count": 6,
       "late_matches_count": 0,
-      "exact_scores": 1,
-      "outcome_scores": 1,
-      "total_points": 4,
+      "exact_scores": 2,
+      "outcome_scores": 0,
+      "total_points": 6,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "2-2",
@@ -638285,9 +638285,9 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-1",
-          "actual": "0-0",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         }
       }
@@ -638382,7 +638382,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -638479,7 +638479,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-4",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -638576,7 +638576,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-1",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -638673,7 +638673,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-1",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -638770,7 +638770,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-1",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -638867,7 +638867,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "2-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -638964,7 +638964,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -639061,7 +639061,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "N/A",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "No Prediction",
           "is_late": false
@@ -639158,7 +639158,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-4",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -639255,7 +639255,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -639352,7 +639352,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -639449,7 +639449,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -639546,7 +639546,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -639643,7 +639643,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -639740,7 +639740,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "2-4",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -639837,7 +639837,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-4",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -639934,7 +639934,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "2-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -640031,7 +640031,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -640128,7 +640128,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -640225,7 +640225,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -640322,7 +640322,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -640419,7 +640419,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -640516,7 +640516,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -640613,7 +640613,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -640710,7 +640710,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -640807,7 +640807,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -640904,7 +640904,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -641001,7 +641001,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -641098,7 +641098,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "2-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -641195,7 +641195,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -641292,7 +641292,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "2-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -641320,9 +641320,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 1,
-      "outcome_scores": 5,
-      "total_points": 8,
+      "exact_scores": 2,
+      "outcome_scores": 4,
+      "total_points": 10,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "1-1",
@@ -641389,9 +641389,9 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-1",
-          "actual": "0-0",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         }
       }
@@ -641486,7 +641486,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -641583,7 +641583,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -641680,7 +641680,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -641777,7 +641777,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -641805,9 +641805,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 3,
-      "total_points": 3,
+      "exact_scores": 1,
+      "outcome_scores": 2,
+      "total_points": 5,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "1-1",
@@ -641874,9 +641874,9 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-1",
-          "actual": "0-0",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         }
       }
@@ -641971,7 +641971,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -642068,7 +642068,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -642165,7 +642165,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -642262,7 +642262,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -642359,7 +642359,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -642456,7 +642456,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -642553,7 +642553,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -642581,9 +642581,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 4,
-      "total_points": 4,
+      "exact_scores": 1,
+      "outcome_scores": 3,
+      "total_points": 6,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "3-0",
@@ -642650,9 +642650,9 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-1",
-          "actual": "0-0",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         }
       }
@@ -642747,7 +642747,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -642844,7 +642844,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -642941,7 +642941,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -643038,7 +643038,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -643135,7 +643135,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-1",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -643232,7 +643232,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -643260,9 +643260,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 5,
-      "total_points": 5,
+      "exact_scores": 1,
+      "outcome_scores": 4,
+      "total_points": 7,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "2-1",
@@ -643329,9 +643329,9 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-1",
-          "actual": "0-0",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         }
       }
@@ -643426,7 +643426,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -643523,17 +643523,17 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
         }
       }
     },
-    "@KCPhonkyt": {
+    "@KuzeClipsyt": {
       "comment_id": "UgwlBVnO0MO2Gc6c0Rp4AaABAg",
-      "author": "@KCPhonkyt",
-      "channel_url": "http://www.youtube.com/@KCPhonkyt",
+      "author": "@KuzeClipsyt",
+      "channel_url": "http://www.youtube.com/@KuzeClipsyt",
       "published_at": "2026-12-24T16:58:27Z",
       "updated_at": "2026-12-24T16:58:27Z",
       "submission_gmt": "2026-12-24 16:58:27 GMT",
@@ -643620,7 +643620,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -643648,9 +643648,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 1,
-      "outcome_scores": 4,
-      "total_points": 7,
+      "exact_scores": 2,
+      "outcome_scores": 3,
+      "total_points": 9,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "2-2",
@@ -643717,9 +643717,9 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-1",
-          "actual": "0-0",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         }
       }
@@ -643814,7 +643814,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -643911,7 +643911,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-4",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -644008,7 +644008,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "2-0",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -644105,7 +644105,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-1",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -644202,7 +644202,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -644299,7 +644299,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -644396,7 +644396,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "2-4",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -644493,7 +644493,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "2-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -644590,7 +644590,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -644687,7 +644687,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -644784,7 +644784,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -644812,9 +644812,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 5,
-      "total_points": 5,
+      "exact_scores": 1,
+      "outcome_scores": 4,
+      "total_points": 7,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "4-3",
@@ -644881,9 +644881,9 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-1",
-          "actual": "0-0",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         }
       }
@@ -644978,7 +644978,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-4",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -645075,7 +645075,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-1",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -645172,7 +645172,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -645269,7 +645269,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -645366,7 +645366,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -645463,7 +645463,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-0",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -645491,9 +645491,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 1,
-      "outcome_scores": 5,
-      "total_points": 8,
+      "exact_scores": 2,
+      "outcome_scores": 4,
+      "total_points": 10,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "2-1",
@@ -645560,9 +645560,9 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-1",
-          "actual": "0-0",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         }
       }
@@ -645657,7 +645657,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -645754,7 +645754,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -645851,7 +645851,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -645879,9 +645879,9 @@
       "matches_found": 9,
       "valid_matches_count": 9,
       "late_matches_count": 0,
-      "exact_scores": 2,
-      "outcome_scores": 4,
-      "total_points": 10,
+      "exact_scores": 1,
+      "outcome_scores": 5,
+      "total_points": 8,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "3-2",
@@ -645948,9 +645948,9 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-0",
-          "actual": "0-0",
-          "points": 3,
-          "result": "Exact",
+          "actual": "1-1",
+          "points": 1,
+          "result": "Outcome",
           "is_late": false
         }
       }
@@ -646045,7 +646045,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "2-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 1,
           "result": "Outcome",
           "is_late": false
@@ -646142,7 +646142,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-1",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -646239,7 +646239,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-1",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -646336,7 +646336,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -646433,7 +646433,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -646530,7 +646530,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -646627,7 +646627,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -646655,9 +646655,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 1,
-      "outcome_scores": 4,
-      "total_points": 7,
+      "exact_scores": 2,
+      "outcome_scores": 3,
+      "total_points": 9,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "2-2",
@@ -646724,9 +646724,9 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-1",
-          "actual": "0-0",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         }
       }
@@ -646821,7 +646821,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "2-1",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -646918,7 +646918,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -647015,7 +647015,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-1",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -647112,7 +647112,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -647209,7 +647209,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -647306,7 +647306,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -647403,7 +647403,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -647500,7 +647500,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -647597,7 +647597,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-4",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -647694,7 +647694,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -647791,7 +647791,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -647888,7 +647888,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -647985,7 +647985,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -648013,9 +648013,9 @@
       "matches_found": 10,
       "valid_matches_count": 10,
       "late_matches_count": 0,
-      "exact_scores": 0,
-      "outcome_scores": 2,
-      "total_points": 2,
+      "exact_scores": 1,
+      "outcome_scores": 1,
+      "total_points": 4,
       "fixtures": {
         "Aston Villa vs Leeds United": {
           "pred": "1-2",
@@ -648082,9 +648082,9 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-1",
-          "actual": "0-0",
-          "points": 1,
-          "result": "Outcome",
+          "actual": "1-1",
+          "points": 3,
+          "result": "Exact",
           "is_late": false
         }
       }
@@ -648179,7 +648179,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -648276,7 +648276,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-3",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -648373,7 +648373,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "0-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
@@ -648470,7 +648470,7 @@
         },
         "Crystal Palace vs Arsenal": {
           "pred": "1-2",
-          "actual": "0-0",
+          "actual": "1-1",
           "points": 0,
           "result": "Miss",
           "is_late": false
