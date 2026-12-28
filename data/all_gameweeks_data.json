@@ -637898,20 +637898,20 @@
         "away_act": 0,
         "home_goals": [
           {
-            "minute": "",
-            "scorer": "N.Jackson",
-            "assist": "Manzambi",
+            "minute": "16'",
+            "scorer": "Nicolas Jackson",
+            "assist": "Johan Manzambi",
             "type": "G"
           },
           {
-            "minute": "",
-            "scorer": "Gruev",
+            "minute": "28'",
+            "scorer": "Ilia Gruev",
             "assist": null,
             "type": "OG"
           }
         ],
         "away_goals": [],
-        "home_goals_summary": "N.Jackson (Manzambi), Gruev (OG)",
+        "home_goals_summary": "Nicolas Jackson 16' (assist: Johan Manzambi), Ilia Gruev 28' (OG)",
         "away_goals_summary": "",
         "kickoff": "2026-12-26T12:30:00Z",
         "finished": true,
@@ -637930,20 +637930,20 @@
         "home_goals": [],
         "away_goals": [
           {
-            "minute": "",
-            "scorer": "Sadiki",
-            "assist": "O'Nien",
+            "minute": "41'",
+            "scorer": "Nilson Angulo",
+            "assist": "Luke O'Nien",
             "type": "G"
           },
           {
-            "minute": "",
-            "scorer": "N.Angulo",
-            "assist": "Tutierov",
+            "minute": "70'",
+            "scorer": "Noah Sadiki",
+            "assist": "Tymur Tutierov",
             "type": "G"
           }
         ],
         "home_goals_summary": "",
-        "away_goals_summary": "Sadiki (O'Nien), N.Angulo (Tutierov)",
+        "away_goals_summary": "Nilson Angulo 41' (assist: Luke O'Nien), Noah Sadiki 70' (assist: Tymur Tutierov)",
         "kickoff": "2026-12-26T15:00:00Z",
         "finished": true,
         "started": true,
@@ -637961,32 +637961,32 @@
         "home_goals": [],
         "away_goals": [
           {
-            "minute": "",
-            "scorer": "Hinshelwood",
-            "assist": "Boscagli",
+            "minute": "06'",
+            "scorer": "Jack Hinshelwood",
+            "assist": null,
             "type": "G"
           },
           {
-            "minute": "",
-            "scorer": "Hinshelwood",
-            "assist": "De Cuyper",
+            "minute": "50'",
+            "scorer": "Jack Hinshelwood",
+            "assist": "Maxim De Cuyper",
             "type": "G"
           },
           {
-            "minute": "",
-            "scorer": "Ayari",
-            "assist": "Kostoulas",
+            "minute": "57'",
+            "scorer": "Charalampos Kostoulas",
+            "assist": "Olivier Boscagli",
             "type": "G"
           },
           {
-            "minute": "",
-            "scorer": "Kostoulas",
+            "minute": "90'",
+            "scorer": "Yasin Ayari",
             "assist": null,
             "type": "G"
           }
         ],
         "home_goals_summary": "",
-        "away_goals_summary": "Hinshelwood (Boscagli), Hinshelwood (De Cuyper), Ayari (Kostoulas), Kostoulas",
+        "away_goals_summary": "Jack Hinshelwood 06', Jack Hinshelwood 50' (assist: Maxim De Cuyper), Charalampos Kostoulas 57' (assist: Olivier Boscagli), Yasin Ayari 90'",
         "kickoff": "2026-12-26T15:00:00Z",
         "finished": true,
         "started": true,
@@ -638046,22 +638046,22 @@
         "away_act": 1,
         "home_goals": [
           {
-            "minute": "",
-            "scorer": "Egan",
-            "assist": "Thomas",
+            "minute": "60'",
+            "scorer": "John Egan",
+            "assist": "Sorba Thomas",
             "type": "G"
           }
         ],
         "away_goals": [
           {
-            "minute": "",
-            "scorer": "Mac Allister",
-            "assist": "Szoboszlai",
+            "minute": "45+1'",
+            "scorer": "Alexis Mac Allister",
+            "assist": "Dominik Szoboszlai",
             "type": "G"
           }
         ],
-        "home_goals_summary": "Egan (Thomas)",
-        "away_goals_summary": "Mac Allister (Szoboszlai)",
+        "home_goals_summary": "John Egan 60' (assist: Sorba Thomas)",
+        "away_goals_summary": "Alexis Mac Allister 45+1' (assist: Dominik Szoboszlai)",
         "kickoff": "2026-12-26T17:30:00Z",
         "finished": true,
         "started": true,
@@ -638078,28 +638078,28 @@
         "away_act": 2,
         "home_goals": [
           {
-            "minute": "",
-            "scorer": "J.Murphy",
+            "minute": "41'",
+            "scorer": "Jacob Murphy",
             "assist": null,
             "type": "G"
           }
         ],
         "away_goals": [
           {
-            "minute": "",
-            "scorer": "Doku",
-            "assist": "Gvardiol",
+            "minute": "17'",
+            "scorer": "Erling Haaland",
+            "assist": "Josko Gvardiol",
             "type": "G"
           },
           {
-            "minute": "",
-            "scorer": "Haaland",
-            "assist": "Haaland",
+            "minute": "44'",
+            "scorer": "Jérémy Doku",
+            "assist": "Erling Haaland",
             "type": "G"
           }
         ],
-        "home_goals_summary": "J.Murphy",
-        "away_goals_summary": "Doku (Gvardiol), Haaland (Haaland)",
+        "home_goals_summary": "Jacob Murphy 41'",
+        "away_goals_summary": "Erling Haaland 17' (assist: Josko Gvardiol), Jérémy Doku 44' (assist: Erling Haaland)",
         "kickoff": "2026-12-26T20:00:00Z",
         "finished": true,
         "started": true,
@@ -638116,34 +638116,34 @@
         "away_act": 3,
         "home_goals": [
           {
-            "minute": "",
-            "scorer": "Mason-Clark",
-            "assist": "Thomas-Asante",
+            "minute": "76'",
+            "scorer": "Ephron Mason-Clark",
+            "assist": "Brandon Thomas-Asante",
             "type": "G"
           }
         ],
         "away_goals": [
           {
-            "minute": "",
+            "minute": "07'",
             "scorer": "João Pedro",
-            "assist": "Rogers",
+            "assist": "Malo Gusto",
             "type": "G"
           },
           {
-            "minute": "",
+            "minute": "56'",
             "scorer": "João Pedro",
-            "assist": "Gusto",
+            "assist": "Cole Palmer",
             "type": "G"
           },
           {
-            "minute": "",
+            "minute": "62'",
             "scorer": "João Pedro",
-            "assist": "Palmer",
+            "assist": "Morgan Rogers",
             "type": "G"
           }
         ],
-        "home_goals_summary": "Mason-Clark (Thomas-Asante)",
-        "away_goals_summary": "João Pedro (Rogers), João Pedro (Gusto), João Pedro (Palmer)",
+        "home_goals_summary": "Ephron Mason-Clark 76' (assist: Brandon Thomas-Asante)",
+        "away_goals_summary": "João Pedro 07' (assist: Malo Gusto), João Pedro 56' (assist: Cole Palmer), João Pedro 62' (assist: Morgan Rogers)",
         "kickoff": "2026-12-27T14:00:00Z",
         "finished": true,
         "started": true,
@@ -638160,20 +638160,20 @@
         "away_act": 0,
         "home_goals": [
           {
-            "minute": "",
-            "scorer": "Tielemans",
-            "assist": "B.Fernandes",
+            "minute": "47'",
+            "scorer": "Youri Tielemans",
+            "assist": null,
             "type": "G"
           },
           {
-            "minute": "",
-            "scorer": "Rashford",
-            "assist": "Mount",
+            "minute": "51'",
+            "scorer": "Marcus Rashford",
+            "assist": "Bruno Fernandes",
             "type": "G"
           }
         ],
         "away_goals": [],
-        "home_goals_summary": "Tielemans (B.Fernandes), Rashford (Mount)",
+        "home_goals_summary": "Youri Tielemans 47', Marcus Rashford 51' (assist: Bruno Fernandes)",
         "away_goals_summary": "",
         "kickoff": "2026-12-27T16:30:00Z",
         "finished": true,
@@ -638191,22 +638191,22 @@
         "away_act": 1,
         "home_goals": [
           {
-            "minute": "",
-            "scorer": "Disasi",
-            "assist": "Kamada",
+            "minute": "80'",
+            "scorer": "Axel Disasi",
+            "assist": "Daichi Kamada",
             "type": "G"
           }
         ],
         "away_goals": [
           {
-            "minute": "",
-            "scorer": "Havertz",
-            "assist": "Ødegaard",
+            "minute": "71'",
+            "scorer": "Kai Havertz",
+            "assist": "Martin Ødegaard",
             "type": "G"
           }
         ],
-        "home_goals_summary": "Disasi (Kamada)",
-        "away_goals_summary": "Havertz (Ødegaard)",
+        "home_goals_summary": "Axel Disasi 80' (assist: Daichi Kamada)",
+        "away_goals_summary": "Kai Havertz 71' (assist: Martin Ødegaard)",
         "kickoff": "2026-12-27T19:00:00Z",
         "finished": true,
         "started": true,
