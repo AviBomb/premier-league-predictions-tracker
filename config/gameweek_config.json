@@ -6579,6 +6579,12 @@
   "cloud_sync_worker_url": "https://pl-tracker-sync.theirishguy-pl.workers.dev",
   "audit_log": [
     {
+      "at": "2026-12-29T16:29:13.901Z",
+      "by": "av***b@gmail.com",
+      "action": "Set the live gameweek",
+      "detail": "Gameweek 18"
+    },
+    {
       "at": "2026-12-29T16:28:27.672Z",
       "by": "av***b@gmail.com",
       "action": "Set the live gameweek",
