@@ -8363,6 +8363,56 @@
         "pred_home": 5,
         "pred_away": 11
       }
+    },
+    "@eg23-1": {
+      "173": {
+        "status": "rejected",
+        "timestamp": "2027-01-01T20:25:27.791Z",
+        "by": "av***b@gmail.com",
+        "batch": "user-2027-01-01T20:25:27.791Z",
+        "pred_home": 19,
+        "pred_away": 23
+      },
+      "176": {
+        "status": "rejected",
+        "timestamp": "2027-01-01T20:25:27.791Z",
+        "by": "av***b@gmail.com",
+        "batch": "user-2027-01-01T20:25:27.791Z",
+        "pred_home": 9,
+        "pred_away": 10
+      },
+      "177": {
+        "status": "rejected",
+        "timestamp": "2027-01-01T20:25:27.791Z",
+        "by": "av***b@gmail.com",
+        "batch": "user-2027-01-01T20:25:27.791Z",
+        "pred_home": 47,
+        "pred_away": 89
+      },
+      "178": {
+        "status": "rejected",
+        "timestamp": "2027-01-01T20:25:27.791Z",
+        "by": "av***b@gmail.com",
+        "batch": "user-2027-01-01T20:25:27.791Z",
+        "pred_home": 0,
+        "pred_away": 16
+      },
+      "179": {
+        "status": "rejected",
+        "timestamp": "2027-01-01T20:25:27.791Z",
+        "by": "av***b@gmail.com",
+        "batch": "user-2027-01-01T20:25:27.791Z",
+        "pred_home": 1,
+        "pred_away": 15
+      },
+      "180": {
+        "status": "rejected",
+        "timestamp": "2027-01-01T20:25:27.791Z",
+        "by": "av***b@gmail.com",
+        "batch": "user-2027-01-01T20:25:27.791Z",
+        "pred_home": 14,
+        "pred_away": 27
+      }
     }
   }
 }
