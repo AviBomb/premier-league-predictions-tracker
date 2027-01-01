@@ -12,7 +12,7 @@
       "06e641200a1d5a3e787acbb79740245ca8b9e04e586dd015606bb89714a062ce": "ir***s@gmail.com"
     }
   },
-  "active_gameweek": 18,
+  "active_gameweek": 19,
   "registered_videos": {
     "1": "https://www.youtube.com/watch?v=qtId_ahtv1E",
     "2": "https://www.youtube.com/watch?v=ZyUd-47fRT8",
@@ -31,7 +31,8 @@
     "15": "https://www.youtube.com/watch?v=Tqh88VJQhKQ",
     "16": "https://www.youtube.com/watch?v=1Pv-rjOc58E",
     "17": "https://www.youtube.com/watch?v=EVgmqF3UbBM",
-    "18": "https://www.youtube.com/watch?v=-98HCfht_Yk"
+    "18": "https://www.youtube.com/watch?v=-98HCfht_Yk",
+    "19": "https://www.youtube.com/watch?v=VOQ1YMwEM44"
   },
   "team_aliases": {
     "Arsenal": [
@@ -6968,10 +6969,20 @@
       ],
       "video_url": "https://www.youtube.com/watch?v=-98HCfht_Yk",
       "use_live_fpl_api": true
+    },
+    "19": {
+      "fixtures": [],
+      "video_url": "https://www.youtube.com/watch?v=VOQ1YMwEM44"
     }
   },
   "cloud_sync_worker_url": "https://pl-tracker-sync.theirishguy-pl.workers.dev",
   "audit_log": [
+    {
+      "at": "2027-01-01T20:29:20.082Z",
+      "by": "av***b@gmail.com",
+      "action": "Set the live gameweek",
+      "detail": "Gameweek 19"
+    },
     {
       "at": "2026-12-29T16:29:13.901Z",
       "by": "av***b@gmail.com",
