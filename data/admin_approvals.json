@@ -8413,6 +8413,16 @@
         "pred_home": 14,
         "pred_away": 27
       }
+    },
+    "@optterapp": {
+      "178": {
+        "status": "rejected",
+        "timestamp": "2027-01-01T20:25:59.031Z",
+        "by": "av***b@gmail.com",
+        "batch": "user-2027-01-01T20:25:59.031Z",
+        "pred_home": 2,
+        "pred_away": 1
+      }
     }
   }
 }
