@@ -24021,6 +24021,25 @@
     "admin_corrected": true
   },
   {
+    "id": "cand_gw19_liamcassidy1834_182",
+    "gameweek": 19,
+    "author": "@liamcassidy1834",
+    "comment_id": "Ugy-z12pfFiOIhP5SnB4AaABAg",
+    "published_at": "2027-01-01T20:30:20Z",
+    "raw_line": "Villa is fine mate, before the red Villa was killing Liverpool. Villa 3-1 win vs Bournemouth.",
+    "full_comment": "Villa is fine mate, before the red Villa was killing Liverpool. Villa 3-1 win vs Bournemouth.",
+    "other_predictions": {},
+    "fixture_id": 182,
+    "home_team": "AFC Bournemouth",
+    "away_team": "Aston Villa",
+    "pred_home": 1,
+    "pred_away": 3,
+    "confidence": 60,
+    "detected_teams": "Aston Villa vs AFC Bournemouth",
+    "reason": "prose",
+    "status": "pending"
+  },
+  {
     "id": "cand_gw19_DaleongL_189",
     "gameweek": 19,
     "author": "@DaleongL",
@@ -24047,7 +24066,8 @@
     "confidence": 60,
     "detected_teams": "Fulham vs Nottingham Forest",
     "reason": "prose",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw19_DaleongL_189",
@@ -24076,7 +24096,8 @@
     "confidence": 60,
     "detected_teams": "Fulham vs Nottingham Forest",
     "reason": "prose",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw19_6_183",
@@ -24105,7 +24126,8 @@
     "confidence": 97,
     "detected_teams": "Brentford vs Crystal Palace",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw19_Akarii_182",
@@ -24134,7 +24156,8 @@
     "confidence": 98,
     "detected_teams": "AFC Bournemouth vs Aston Villa",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw19_Stonix737_181",
@@ -24162,7 +24185,8 @@
     "confidence": 93,
     "detected_teams": "Arsenal vs Ipswich Town",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw19_Ppky2_189",
@@ -24189,7 +24213,8 @@
     "confidence": 76,
     "detected_teams": "Nottingham Forest vs Fulham",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw19_Ppky2_185",
@@ -24216,7 +24241,8 @@
     "confidence": 72,
     "detected_teams": "Chelsea vs Newcastle United",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw19_ShaunHopkinsAVFC_188",
@@ -24245,7 +24271,8 @@
     "confidence": 78,
     "detected_teams": "Manchester City vs Tottenham Hotspur",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw19_nguyencole6334_181",
@@ -24273,7 +24300,8 @@
     "confidence": 93,
     "detected_teams": "Arsenal vs Ipswich Town",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw19_nguyencole6334_187",
@@ -24301,7 +24329,8 @@
     "confidence": 97,
     "detected_teams": "Liverpool vs Coventry City",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw19_HridaySen_182",
@@ -24330,7 +24359,8 @@
     "confidence": 98,
     "detected_teams": "AFC Bournemouth vs Aston Villa",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw19_JSongy3s_181",
@@ -24357,7 +24387,8 @@
     "confidence": 97,
     "detected_teams": "Arsenal vs Ipswich Town",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw19_JSongy3s_183",
@@ -24384,7 +24415,8 @@
     "confidence": 94,
     "detected_teams": "Brentford vs Crystal Palace",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw19_JSongy3s_188",
@@ -24411,7 +24443,8 @@
     "confidence": 78,
     "detected_teams": "Tottenham Hotspur vs Manchester City",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw19_DogeKing584_181",
@@ -24440,7 +24473,8 @@
     "confidence": 50,
     "detected_teams": "Ipswich Town vs Arsenal",
     "reason": "unusual score",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw19_NZCOYSSPURS_190",
@@ -24469,7 +24503,8 @@
     "confidence": 75,
     "detected_teams": "Sunderland vs Hull City",
     "reason": "extra word",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw19_Prinshu1996_181",
@@ -24498,7 +24533,8 @@
     "confidence": 96,
     "detected_teams": "Arsenal vs Ipswich Town",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw19_natgames2207_189",
@@ -24527,7 +24563,8 @@
     "confidence": 96,
     "detected_teams": "Nottingham Forest vs Fulham",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw19_stativelion427_188",
@@ -24556,7 +24593,8 @@
     "confidence": 91,
     "detected_teams": "Manchester City vs Tottenham Hotspur",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw19_aayankapoor1425_185",
@@ -24585,7 +24623,8 @@
     "confidence": 97,
     "detected_teams": "Chelsea vs Newcastle United",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw19_missleafeatheleafeon2593_181",
@@ -24609,7 +24648,8 @@
     "confidence": 50,
     "detected_teams": "Arsenal vs Ipswich Town",
     "reason": "unusual score",
-    "status": "pending"
+    "status": "rejected",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw19_missleafeatheleafeon2593_183",
@@ -24633,7 +24673,8 @@
     "confidence": 60,
     "detected_teams": "Brentford vs Crystal Palace",
     "reason": "prose",
-    "status": "pending"
+    "status": "rejected",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw19_missleafeatheleafeon2593_190",
@@ -24657,7 +24698,8 @@
     "confidence": 50,
     "detected_teams": "Hull City vs Sunderland",
     "reason": "unusual score",
-    "status": "pending"
+    "status": "rejected",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw19_missleafeatheleafeon2593_185",
@@ -24681,7 +24723,8 @@
     "confidence": 50,
     "detected_teams": "Newcastle United vs Chelsea",
     "reason": "unusual score",
-    "status": "pending"
+    "status": "rejected",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw19_Haybalez_181",
@@ -24710,7 +24753,8 @@
     "confidence": 93,
     "detected_teams": "Arsenal vs Ipswich Town",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw19_razza119_183",
@@ -24739,7 +24783,8 @@
     "confidence": 75,
     "detected_teams": "Brentford vs Crystal Palace",
     "reason": "extra word",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw19_BenjaminLass_182",
@@ -24768,7 +24813,8 @@
     "confidence": 98,
     "detected_teams": "AFC Bournemouth vs Aston Villa",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw19_InstigatorDJ_187",
@@ -24787,7 +24833,8 @@
     "confidence": 60,
     "detected_teams": "Liverpool vs Coventry City",
     "reason": "prose",
-    "status": "pending"
+    "status": "rejected",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw19_MakuBagef3g_182",
@@ -24816,7 +24863,8 @@
     "confidence": 98,
     "detected_teams": "AFC Bournemouth vs Aston Villa",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw19_Kaltyre_182",
@@ -24845,7 +24893,8 @@
     "confidence": 98,
     "detected_teams": "AFC Bournemouth vs Aston Villa",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw19_andyw8025_188",
@@ -24874,6 +24923,7 @@
     "confidence": 91,
     "detected_teams": "Manchester City vs Tottenham Hotspur",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   }
 ]
