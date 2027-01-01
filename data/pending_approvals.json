@@ -23241,7 +23241,8 @@
     "confidence": 93,
     "detected_teams": "Ipswich Town vs Chelsea",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw18_Ppky2_179",
@@ -23268,7 +23269,8 @@
     "confidence": 61,
     "detected_teams": "Newcastle United vs Nottingham Forest",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw18_Ppky2_177",
@@ -23295,7 +23297,8 @@
     "confidence": 87,
     "detected_teams": "Ipswich Town vs Chelsea",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw18_Stonix737_177",
@@ -23324,7 +23327,8 @@
     "confidence": 93,
     "detected_teams": "Ipswich Town vs Chelsea",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw18_conordart7658_178",
@@ -23343,7 +23347,8 @@
     "confidence": 97,
     "detected_teams": "Manchester United vs Sunderland",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw18_raymondwameyo5548_180",
@@ -23372,7 +23377,8 @@
     "confidence": 60,
     "detected_teams": "Brighton & Hove Albion vs Tottenham Hotspur",
     "reason": "prose",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw18_andyw8025_174",
@@ -23401,7 +23407,8 @@
     "confidence": 94,
     "detected_teams": "Everton vs Manchester City",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw18_optterapp_178",
@@ -23420,7 +23427,8 @@
     "confidence": 60,
     "detected_teams": "Manchester United vs Sunderland",
     "reason": "prose",
-    "status": "pending"
+    "status": "rejected",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw18_DaleongL_180",
@@ -23449,7 +23457,8 @@
     "confidence": 60,
     "detected_teams": "Brighton & Hove Albion vs Tottenham Hotspur",
     "reason": "prose",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw18_ryanrupakheti6866_171",
@@ -23478,7 +23487,8 @@
     "confidence": 98,
     "detected_teams": "Aston Villa vs Liverpool",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw18_nguyencole6334_177",
@@ -23507,7 +23517,8 @@
     "confidence": 93,
     "detected_teams": "Ipswich Town vs Chelsea",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw18_NZCOYSSPURS_178",
@@ -23536,7 +23547,8 @@
     "confidence": 75,
     "detected_teams": "Manchester United vs Sunderland",
     "reason": "extra word",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw18_limkc8178_177",
@@ -23565,7 +23577,8 @@
     "confidence": 96,
     "detected_teams": "Ipswich Town vs Chelsea",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw18_SquirrelSeb84_173",
@@ -23594,7 +23607,8 @@
     "confidence": 98,
     "detected_teams": "Crystal Palace vs AFC Bournemouth",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw18_TheBeanSupreme_179",
@@ -23623,7 +23637,8 @@
     "confidence": 60,
     "detected_teams": "Newcastle United vs Nottingham Forest",
     "reason": "prose",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw18_JuniorG107_177",
@@ -23652,7 +23667,8 @@
     "confidence": 96,
     "detected_teams": "Ipswich Town vs Chelsea",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw18_Akarii_173",
@@ -23681,7 +23697,8 @@
     "confidence": 98,
     "detected_teams": "Crystal Palace vs AFC Bournemouth",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw18_traverseroberts_178",
@@ -23710,7 +23727,8 @@
     "confidence": 95,
     "detected_teams": "Manchester United vs Sunderland",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw18_eg231_176",
@@ -23733,7 +23751,8 @@
     "confidence": 50,
     "detected_teams": "Leeds United vs Hull City",
     "reason": "unusual score",
-    "status": "pending"
+    "status": "rejected",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw18_eg231_180",
@@ -23756,7 +23775,8 @@
     "confidence": 50,
     "detected_teams": "Brighton & Hove Albion vs Tottenham Hotspur",
     "reason": "unusual score",
-    "status": "pending"
+    "status": "rejected",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw18_eg231_173",
@@ -23779,7 +23799,8 @@
     "confidence": 50,
     "detected_teams": "AFC Bournemouth vs Crystal Palace",
     "reason": "unusual score",
-    "status": "pending"
+    "status": "rejected",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw18_eg231_178",
@@ -23802,7 +23823,8 @@
     "confidence": 50,
     "detected_teams": "Sunderland vs Manchester United",
     "reason": "unusual score",
-    "status": "pending"
+    "status": "rejected",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw18_eg231_179",
@@ -23825,7 +23847,8 @@
     "confidence": 50,
     "detected_teams": "Nottingham Forest vs Newcastle United",
     "reason": "unusual score",
-    "status": "pending"
+    "status": "rejected",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw18_eg231_177",
@@ -23848,7 +23871,8 @@
     "confidence": 50,
     "detected_teams": "Chelsea vs Ipswich Town",
     "reason": "unusual score",
-    "status": "pending"
+    "status": "rejected",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw18_kamaujohn6303_177",
@@ -23877,7 +23901,8 @@
     "confidence": 93,
     "detected_teams": "Ipswich Town vs Chelsea",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw18_governodiarstotzka_172",
@@ -23905,7 +23930,8 @@
     "confidence": 97,
     "detected_teams": "Coventry City vs Brentford",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw18_governodiarstotzka_177",
@@ -23933,7 +23959,8 @@
     "confidence": 93,
     "detected_teams": "Ipswich Town vs Chelsea",
     "reason": "typo",
-    "status": "pending"
+    "status": "approved",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw18_missleafeatheleafeon2593_172",
@@ -23961,7 +23988,8 @@
     "confidence": 50,
     "detected_teams": "Brentford vs Coventry City",
     "reason": "unusual score",
-    "status": "pending"
+    "status": "rejected",
+    "admin_corrected": true
   },
   {
     "id": "cand_gw18_missleafeatheleafeon2593_178",
@@ -23989,6 +24017,7 @@
     "confidence": 50,
     "detected_teams": "Manchester United vs Sunderland",
     "reason": "unusual score",
-    "status": "pending"
+    "status": "rejected",
+    "admin_corrected": true
   }
 ]

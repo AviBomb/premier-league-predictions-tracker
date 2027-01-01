@@ -672977,12 +672977,12 @@
         "original_comment_text": "Hull 1-1 Leeds\nSpurs 2-4 Brighton\nEverton 0-3 City\nCoventry 0-3 Brentford\nPalace 1-3 Bournemouth\nFulham 0-2 Arsenal\nUnited 1-2 Sunderland\nNewcastle 3-1 Forest\nVilla 2-0 Liverpool\nIpswich 1-4 Cheslea",
         "revisions": [],
         "diff_html": "",
-        "matches_found": 9,
-        "valid_matches_count": 9,
+        "matches_found": 10,
+        "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 3,
-        "total_points": 3,
+        "outcome_scores": 4,
+        "total_points": 4,
         "fixtures": {
           "Hull City vs Leeds United": {
             "pred": "1-1",
@@ -673048,10 +673048,10 @@
             "is_late": false
           },
           "Ipswich Town vs Chelsea": {
-            "pred": "N/A",
+            "pred": "1-4",
             "actual": "0-4",
-            "points": 0,
-            "result": "No Prediction",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -673559,12 +673559,12 @@
         "original_comment_text": "Week 18 \n\nHull 1 - 1 Leeds\nSpurs 1 - 2 BHA\nEve 0 - 2 City\nCP 0 - 1 Bourn \nCov 1 - 2 Brent \nFul 1 - 2 Ars\nUnited 1 - 0 Sun\nNew 2 - 1 For\nVilla 2 - 2 Liv\nIps 1 - 4 Chel",
         "revisions": [],
         "diff_html": "",
-        "matches_found": 7,
-        "valid_matches_count": 7,
+        "matches_found": 9,
+        "valid_matches_count": 9,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 2,
-        "total_points": 5,
+        "outcome_scores": 3,
+        "total_points": 6,
         "fixtures": {
           "Hull City vs Leeds United": {
             "pred": "1-1",
@@ -673616,10 +673616,10 @@
             "is_late": false
           },
           "Newcastle United vs Nottingham Forest": {
-            "pred": "N/A",
+            "pred": "2-1",
             "actual": "2-2",
             "points": 0,
-            "result": "No Prediction",
+            "result": "Miss",
             "is_late": false
           },
           "Aston Villa vs Liverpool": {
@@ -673630,10 +673630,10 @@
             "is_late": false
           },
           "Ipswich Town vs Chelsea": {
-            "pred": "N/A",
+            "pred": "1-4",
             "actual": "0-4",
-            "points": 0,
-            "result": "No Prediction",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -675984,8 +675984,8 @@
         "original_comment_text": "Hull 1-1 Leeds\nTottenham 2-2 Brighton \nEverton 2-3 Manchester city \nCoventry 1-3 brentford \nCrystal palace 2-1 Bournemouth \nFulham 1-1 Arsenal\nManchester united 1-0 Sunderland \nNewcastle 2-1 nottingham forest \nAston villa 3-1 Liverpool \nIspwich 1-1 Chelsea",
         "revisions": [],
         "diff_html": "",
-        "matches_found": 9,
-        "valid_matches_count": 9,
+        "matches_found": 10,
+        "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
         "outcome_scores": 2,
@@ -676055,10 +676055,10 @@
             "is_late": false
           },
           "Ipswich Town vs Chelsea": {
-            "pred": "N/A",
+            "pred": "1-1",
             "actual": "0-4",
             "points": 0,
-            "result": "No Prediction",
+            "result": "Miss",
             "is_late": false
           }
         }
@@ -677810,6 +677810,103 @@
         }
       },
       {
+        "comment_id": "UgzC0iT_H5PXJmXJLkx4AaABAg",
+        "author": "@conordart7658",
+        "channel_url": "http://www.youtube.com/@conordart7658",
+        "published_at": "2026-12-29T16:00:10Z",
+        "updated_at": "2026-12-29T16:00:10Z",
+        "submission_gmt": "2026-12-29 16:00:10 GMT",
+        "updated_gmt": "2026-12-29 16:00:10 GMT",
+        "edit_delta_str": "",
+        "lateness_str": "",
+        "timing_analysis": "Submitted 3h 29m before earliest kickoff (2026-12-29 16:00:10 GMT)",
+        "is_edited": false,
+        "has_recorded_diff": false,
+        "status": "Valid",
+        "raw_text": "Manchester Untied 5 Sunderland 0",
+        "original_comment_text": "Manchester Untied 5 Sunderland 0",
+        "revisions": [],
+        "diff_html": "",
+        "matches_found": 1,
+        "valid_matches_count": 1,
+        "late_matches_count": 0,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
+        "fixtures": {
+          "Hull City vs Leeds United": {
+            "pred": "N/A",
+            "actual": "0-5",
+            "points": 0,
+            "result": "No Prediction",
+            "is_late": false
+          },
+          "Tottenham Hotspur vs Brighton & Hove Albion": {
+            "pred": "N/A",
+            "actual": "1-1",
+            "points": 0,
+            "result": "No Prediction",
+            "is_late": false
+          },
+          "Everton vs Manchester City": {
+            "pred": "N/A",
+            "actual": "0-0",
+            "points": 0,
+            "result": "No Prediction",
+            "is_late": false
+          },
+          "Coventry City vs Brentford": {
+            "pred": "N/A",
+            "actual": "1-3",
+            "points": 0,
+            "result": "No Prediction",
+            "is_late": false
+          },
+          "Crystal Palace vs AFC Bournemouth": {
+            "pred": "N/A",
+            "actual": "0-2",
+            "points": 0,
+            "result": "No Prediction",
+            "is_late": false
+          },
+          "Fulham vs Arsenal": {
+            "pred": "N/A",
+            "actual": "1-2",
+            "points": 0,
+            "result": "No Prediction",
+            "is_late": false
+          },
+          "Manchester United vs Sunderland": {
+            "pred": "5-0",
+            "actual": "2-0",
+            "points": 1,
+            "result": "Outcome",
+            "is_late": false
+          },
+          "Newcastle United vs Nottingham Forest": {
+            "pred": "N/A",
+            "actual": "2-2",
+            "points": 0,
+            "result": "No Prediction",
+            "is_late": false
+          },
+          "Aston Villa vs Liverpool": {
+            "pred": "N/A",
+            "actual": "2-5",
+            "points": 0,
+            "result": "No Prediction",
+            "is_late": false
+          },
+          "Ipswich Town vs Chelsea": {
+            "pred": "N/A",
+            "actual": "0-4",
+            "points": 0,
+            "result": "No Prediction",
+            "is_late": false
+          }
+        }
+      },
+      {
         "comment_id": "UgwcKRqWQPmkwBKrDht4AaABAg",
         "author": "@kytew3ro234",
         "channel_url": "http://www.youtube.com/@kytew3ro234",
@@ -679282,8 +679379,8 @@
         "original_comment_text": "Hull 0 - 1 Leeds\nTottenham hotspurs 1 - 2 Brighton\nEverton 1 - 2 Man City \nCoventry 1 - 2 Brentford \nCrystal Palace 2 - 1 Bournemouth \nFulham 0 - 2 Arsenal\nMan United 2 - 1 Sunderland \nNewcastle 2 - 2 Nottingham Forest \nAston Villa 3 - 2 Liverpool \nIpswich 1 - 2 Chelsea",
         "revisions": [],
         "diff_html": "",
-        "matches_found": 9,
-        "valid_matches_count": 9,
+        "matches_found": 10,
+        "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
         "outcome_scores": 5,
@@ -679297,10 +679394,10 @@
             "is_late": false
           },
           "Tottenham Hotspur vs Brighton & Hove Albion": {
-            "pred": "N/A",
+            "pred": "1-2",
             "actual": "1-1",
             "points": 0,
-            "result": "No Prediction",
+            "result": "Miss",
             "is_late": false
           },
           "Everton vs Manchester City": {
@@ -680640,8 +680737,8 @@
         "original_comment_text": "Week 18 Score Predictions:\nHull City 1-1 Leeds United \nTottenham Hotspur 1-2 Brighton \nEverton 1-3 Manchester Cheaty\nCoventry City 0-3 Brentford \nCrystal Palace 2-0 Bournemouth \nFulham 0-2 Arsenal\nManchester United 2-0 Sunderland \nNewcastle 1-0 Nottingham Forest \nAston Villa 2-1 Liverpool \nIpswich Town 0-3 Chelsea",
         "revisions": [],
         "diff_html": "",
-        "matches_found": 9,
-        "valid_matches_count": 9,
+        "matches_found": 10,
+        "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
         "outcome_scores": 3,
@@ -680662,10 +680759,10 @@
             "is_late": false
           },
           "Everton vs Manchester City": {
-            "pred": "N/A",
+            "pred": "1-3",
             "actual": "0-0",
             "points": 0,
-            "result": "No Prediction",
+            "result": "Miss",
             "is_late": false
           },
           "Coventry City vs Brentford": {
@@ -684035,8 +684132,8 @@
         "original_comment_text": "Hull City 2 - 2 Leeds United\nTottenham Hotspurs 1 - 2 Brighton and Hove Albion\nEverton 1 - 1 Manchester City \nCoventry City 1 - 3 Brentford\nFulham 0 - 2 Arsenal\nManchester United 3 - 0 Sunderland\nNewcastle United 2 - 1 Nottingham Forest\nAston Villa 2 - 0 Liverpool\nIpswich Town 1 - 3 Chelsea\nCrystal Palace 3 - 2 Bournemouth",
         "revisions": [],
         "diff_html": "",
-        "matches_found": 9,
-        "valid_matches_count": 9,
+        "matches_found": 10,
+        "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
         "outcome_scores": 4,
@@ -684050,10 +684147,10 @@
             "is_late": false
           },
           "Tottenham Hotspur vs Brighton & Hove Albion": {
-            "pred": "N/A",
+            "pred": "1-2",
             "actual": "1-1",
             "points": 0,
-            "result": "No Prediction",
+            "result": "Miss",
             "is_late": false
           },
           "Everton vs Manchester City": {
@@ -687430,8 +687527,8 @@
         "original_comment_text": "Hull 2-1 Leeds\nBrighton 3-1 Spurs\nEverton 0-2 Man City\nPalace 0- 0 Bournemouth \nCoventry 0-1 Brentford\nFulham 0-1 Arsenal \nMan Utd 2-2 Sunderland \nNewcastle 1-0 Nottingham Forest\nAstonvilla 2-2 Liverpool\nIpswich Town 0-3 Chelsea",
         "revisions": [],
         "diff_html": "",
-        "matches_found": 9,
-        "valid_matches_count": 9,
+        "matches_found": 10,
+        "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
         "outcome_scores": 3,
@@ -687494,10 +687591,10 @@
             "is_late": false
           },
           "Aston Villa vs Liverpool": {
-            "pred": "N/A",
+            "pred": "2-2",
             "actual": "2-5",
             "points": 0,
-            "result": "No Prediction",
+            "result": "Miss",
             "is_late": false
           },
           "Ipswich Town vs Chelsea": {
@@ -687721,12 +687818,12 @@
         "original_comment_text": "Hull 1-1 Leeds\nSpurs 1-2 Brighton \nEverton 1-2 Man City\nCoventry 1-3 Brentford \nPalace 2-2 Bournemouth\nFullham 0-2 Arsenal\nMan United 1-1 Sunderland\nNewcastle 2-1 Forest\nAston Villa 1-1 Liverpool\nIspwich 1-3 Chelsea",
         "revisions": [],
         "diff_html": "",
-        "matches_found": 9,
-        "valid_matches_count": 9,
+        "matches_found": 10,
+        "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 1,
-        "total_points": 4,
+        "outcome_scores": 2,
+        "total_points": 5,
         "fixtures": {
           "Hull City vs Leeds United": {
             "pred": "1-1",
@@ -687792,10 +687889,10 @@
             "is_late": false
           },
           "Ipswich Town vs Chelsea": {
-            "pred": "N/A",
+            "pred": "1-3",
             "actual": "0-4",
-            "points": 0,
-            "result": "No Prediction",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -687818,8 +687915,8 @@
         "original_comment_text": "Hull city 1 Leeds united 1\n\nSpurs 2 Brighton 2\n\nEverton 1 Manchester city 3\n\nCoventry city 1 Brentford 2\n\nCrystal palace 2 AFC Bournemouth 1\n\nFullham 0 Arsenal 2\n\nManchester united 1 Sunderland united 1\n\nNewcastle United 2 Nottingham Forest 1\n\nAston villa 1 Liverpool 3\n\nIpswich town 1 Chelsea 3",
         "revisions": [],
         "diff_html": "",
-        "matches_found": 9,
-        "valid_matches_count": 9,
+        "matches_found": 10,
+        "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
         "outcome_scores": 5,
@@ -687868,10 +687965,10 @@
             "is_late": false
           },
           "Manchester United vs Sunderland": {
-            "pred": "N/A",
+            "pred": "1-1",
             "actual": "2-0",
             "points": 0,
-            "result": "No Prediction",
+            "result": "Miss",
             "is_late": false
           },
           "Newcastle United vs Nottingham Forest": {
@@ -688982,12 +689079,12 @@
         "original_comment_text": "Hull City 2-1 Leeds\r\nTottenham 2-2 Brighton\r\nEverton 1-1 Man City\r\nCrystal Palace 2-1 Bournemouth\r\nCoventry 1-2 Brentford\r\nFulham 1-1 Arsenal\r\nMan United 1-1 Sunderland\r\nNewcastle 2-0 Nottingham Forest\r\nAston Villa 2-3 Liverpool\r\nIpswich 1-2 Chelse",
         "revisions": [],
         "diff_html": "",
-        "matches_found": 9,
-        "valid_matches_count": 9,
+        "matches_found": 10,
+        "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 4,
-        "total_points": 4,
+        "outcome_scores": 5,
+        "total_points": 5,
         "fixtures": {
           "Hull City vs Leeds United": {
             "pred": "2-1",
@@ -689053,10 +689150,10 @@
             "is_late": false
           },
           "Ipswich Town vs Chelsea": {
-            "pred": "N/A",
+            "pred": "1-2",
             "actual": "0-4",
-            "points": 0,
-            "result": "No Prediction",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -689855,8 +689952,8 @@
         "original_comment_text": "Hull - 1 Leeds 1 \nTottenham 0 - Brighton 3\nEverton 1 - Manchester City 4\nCoventry 1 - Brentford 2\nCrystal Palace 2 - Bornemouth 1\nFulham 0 - Arsenal 3\nMAn United 0 - Sunderland 0\nNewcastle 1 - Forest 1\nASton villa 1 - Liverpool 3\nIpswich 0 - Chelsea 2",
         "revisions": [],
         "diff_html": "",
-        "matches_found": 9,
-        "valid_matches_count": 9,
+        "matches_found": 10,
+        "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
         "outcome_scores": 5,
@@ -689891,10 +689988,10 @@
             "is_late": false
           },
           "Crystal Palace vs AFC Bournemouth": {
-            "pred": "N/A",
+            "pred": "2-1",
             "actual": "0-2",
             "points": 0,
-            "result": "No Prediction",
+            "result": "Miss",
             "is_late": false
           },
           "Fulham vs Arsenal": {
@@ -697033,12 +697130,12 @@
         "original_comment_text": "Hull 1-2 Leeds\nBrighton 3-1 Spurs \nEverton 2-1 Man City\nCoventry 0-1 Brentford\nPalace 3-3 Bournemouth \nFulham 1-3 Arsenal\nMan United 1-3 Sunderland \nNewcastle 2-2 Nott Forrest \nVilla 1-2 Liverpool\nIpswich 0-2 Chelsea",
         "revisions": [],
         "diff_html": "",
-        "matches_found": 9,
-        "valid_matches_count": 9,
+        "matches_found": 10,
+        "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 0,
+        "exact_scores": 1,
         "outcome_scores": 5,
-        "total_points": 5,
+        "total_points": 8,
         "fixtures": {
           "Hull City vs Leeds United": {
             "pred": "1-2",
@@ -697090,10 +697187,10 @@
             "is_late": false
           },
           "Newcastle United vs Nottingham Forest": {
-            "pred": "N/A",
+            "pred": "2-2",
             "actual": "2-2",
-            "points": 0,
-            "result": "No Prediction",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Aston Villa vs Liverpool": {
@@ -697421,12 +697518,12 @@
         "original_comment_text": "Hull 1-1 Leeds\nSpurs 1-3 Brighton\nEverton 0-3 Man city\nCoventry 1-2 Brentford \nPalace 2-2 Bournemouth\nFulham 0-1 Arsenal\nMan utd 1-1 Sunderland\nNewcastle 2-1 Forrest\nVilla 2-2 Liverpool\nIpsiwch 0-3 Chelsea",
         "revisions": [],
         "diff_html": "",
-        "matches_found": 9,
-        "valid_matches_count": 9,
+        "matches_found": 10,
+        "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 2,
-        "total_points": 2,
+        "outcome_scores": 3,
+        "total_points": 3,
         "fixtures": {
           "Hull City vs Leeds United": {
             "pred": "1-1",
@@ -697492,10 +697589,10 @@
             "is_late": false
           },
           "Ipswich Town vs Chelsea": {
-            "pred": "N/A",
+            "pred": "0-3",
             "actual": "0-4",
-            "points": 0,
-            "result": "No Prediction",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -697615,12 +697712,12 @@
         "original_comment_text": "Hull 1-1 Leeds\nSpurs 2-2 Brighton\nEverton 0-4 Man City\nCoventry 0-1 Brentford\nCrystal Palace 2-3 Bornemouth\nFulham 0-2 Arsenal\nMan United 2-1 Sunderland\nNewcastle 2-2 Forest\nAston Villa 3-5 Liverpool\nIpswich 0-3 Chelsea",
         "revisions": [],
         "diff_html": "",
-        "matches_found": 9,
-        "valid_matches_count": 9,
+        "matches_found": 10,
+        "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 6,
-        "total_points": 9,
+        "outcome_scores": 7,
+        "total_points": 10,
         "fixtures": {
           "Hull City vs Leeds United": {
             "pred": "1-1",
@@ -697651,10 +697748,10 @@
             "is_late": false
           },
           "Crystal Palace vs AFC Bournemouth": {
-            "pred": "N/A",
+            "pred": "2-3",
             "actual": "0-2",
-            "points": 0,
-            "result": "No Prediction",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Fulham vs Arsenal": {
@@ -698294,12 +698391,12 @@
         "original_comment_text": "Hull 0-1 Leeds\nSpurs 1-2 Brighton\nEverton 2-4 Man City\nCoventry 2-1 Brentford\nCrystal Palace 2-2 Bournemouth\nFulham 2-3 Arsenal\nMan United 5-2 Sundeland\nNewcastle 2-0 Forest\nAston Villa 2-2 Liverpool\nIpswich 0-4 Chelsea",
         "revisions": [],
         "diff_html": "",
-        "matches_found": 9,
-        "valid_matches_count": 9,
+        "matches_found": 10,
+        "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 1,
-        "outcome_scores": 2,
-        "total_points": 5,
+        "outcome_scores": 3,
+        "total_points": 6,
         "fixtures": {
           "Hull City vs Leeds United": {
             "pred": "0-1",
@@ -698344,10 +698441,10 @@
             "is_late": false
           },
           "Manchester United vs Sunderland": {
-            "pred": "N/A",
+            "pred": "5-2",
             "actual": "2-0",
-            "points": 0,
-            "result": "No Prediction",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Newcastle United vs Nottingham Forest": {
@@ -700816,12 +700913,12 @@
         "original_comment_text": "hull 2-2 leeds\ntottenham 1-3  brighton\neverton 0-1 man city\ncrystal palace 3-2 bournemouth\ncoventry 2-4 brentford\nfulham 0-2 arsenal\nman utd 2-1 sunderland\nnewcastle 1-0 forest\naston villa 2-1 liverpool\nispwich 0-2 chelsea",
         "revisions": [],
         "diff_html": "",
-        "matches_found": 9,
-        "valid_matches_count": 9,
+        "matches_found": 10,
+        "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 3,
-        "total_points": 3,
+        "outcome_scores": 4,
+        "total_points": 4,
         "fixtures": {
           "Hull City vs Leeds United": {
             "pred": "2-2",
@@ -700887,10 +700984,10 @@
             "is_late": false
           },
           "Ipswich Town vs Chelsea": {
-            "pred": "N/A",
+            "pred": "0-2",
             "actual": "0-4",
-            "points": 0,
-            "result": "No Prediction",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
@@ -703726,12 +703823,12 @@
         "original_comment_text": "my predictions are:\nhull 2-1 leeds\ntottenham 3-2 brighton\neverton 0-3 man city\ncrystal palace 1-2 bournemouth\ncoventry 2-3 brentfrod\nfulham 0-2 arsenal\nman utd 2-1 sunderland\nnewcastle 3-1 forest\naston villa 3-1 liverpool\nispwich 1-2 chelsea",
         "revisions": [],
         "diff_html": "",
-        "matches_found": 8,
-        "valid_matches_count": 8,
+        "matches_found": 10,
+        "valid_matches_count": 10,
         "late_matches_count": 0,
         "exact_scores": 0,
-        "outcome_scores": 3,
-        "total_points": 3,
+        "outcome_scores": 5,
+        "total_points": 5,
         "fixtures": {
           "Hull City vs Leeds United": {
             "pred": "2-1",
@@ -703755,10 +703852,10 @@
             "is_late": false
           },
           "Coventry City vs Brentford": {
-            "pred": "N/A",
+            "pred": "2-3",
             "actual": "1-3",
-            "points": 0,
-            "result": "No Prediction",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Crystal Palace vs AFC Bournemouth": {
@@ -703797,10 +703894,10 @@
             "is_late": false
           },
           "Ipswich Town vs Chelsea": {
-            "pred": "N/A",
+            "pred": "1-2",
             "actual": "0-4",
-            "points": 0,
-            "result": "No Prediction",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           }
         }
