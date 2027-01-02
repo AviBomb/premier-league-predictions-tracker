@@ -706543,6 +706543,685 @@
     ],
     "audited_records": [
       {
+        "comment_id": "Ugw9ItOVV_Uzku5zfdF4AaABAg",
+        "author": "@a.arnold1413",
+        "channel_url": "http://www.youtube.com/@a.arnold1413",
+        "published_at": "2027-01-02T06:48:10Z",
+        "updated_at": "2027-01-02T06:48:10Z",
+        "submission_gmt": "2027-01-02 06:48:10 GMT",
+        "updated_gmt": "2027-01-02 06:48:10 GMT",
+        "edit_delta_str": "",
+        "lateness_str": "",
+        "timing_analysis": "Submitted 10h 48m before earliest kickoff (2027-01-02 06:48:10 GMT)",
+        "is_edited": false,
+        "has_recorded_diff": false,
+        "status": "Valid",
+        "raw_text": "Brighton 2 Manchester United 1\nSunderland 1 Hull City 1\nArsenal 1 Ipswich 0\nLiverpool 2 Coventry 0\nBrentford 2 Crystal Palace 0\nNottingham Forest 2 Fulham 1\nBournemouth 1 Aston Villa 1 \nChelsea 1 Newcastle United 1\nManchester City 1 Spurs 1",
+        "original_comment_text": "Brighton 2 Manchester United 1\nSunderland 1 Hull City 1\nArsenal 1 Ipswich 0\nLiverpool 2 Coventry 0\nBrentford 2 Crystal Palace 0\nNottingham Forest 2 Fulham 1\nBournemouth 1 Aston Villa 1 \nChelsea 1 Newcastle United 1\nManchester City 1 Spurs 1",
+        "revisions": [],
+        "diff_html": "",
+        "matches_found": 9,
+        "valid_matches_count": 9,
+        "late_matches_count": 0,
+        "exact_scores": 0,
+        "outcome_scores": 0,
+        "total_points": 0,
+        "fixtures": {
+          "Leeds United vs Everton": {
+            "pred": "N/A",
+            "actual": "3-1",
+            "points": 0,
+            "result": "No Prediction",
+            "is_late": true
+          },
+          "Brighton & Hove Albion vs Manchester United": {
+            "pred": "2-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Arsenal vs Ipswich Town": {
+            "pred": "1-0",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Brentford vs Crystal Palace": {
+            "pred": "2-0",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Liverpool vs Coventry City": {
+            "pred": "2-0",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Nottingham Forest vs Fulham": {
+            "pred": "2-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Sunderland vs Hull City": {
+            "pred": "1-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "AFC Bournemouth vs Aston Villa": {
+            "pred": "1-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Chelsea vs Newcastle United": {
+            "pred": "1-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Manchester City vs Tottenham Hotspur": {
+            "pred": "1-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          }
+        }
+      },
+      {
+        "comment_id": "UgwAvXVE19AIR_gEeXt4AaABAg",
+        "author": "@andresarnold6555",
+        "channel_url": "http://www.youtube.com/@andresarnold6555",
+        "published_at": "2027-01-02T06:37:40Z",
+        "updated_at": "2027-01-02T06:37:40Z",
+        "submission_gmt": "2027-01-02 06:37:40 GMT",
+        "updated_gmt": "2027-01-02 06:37:40 GMT",
+        "edit_delta_str": "",
+        "lateness_str": "",
+        "timing_analysis": "Submitted 10h 37m before earliest kickoff (2027-01-02 06:37:40 GMT)",
+        "is_edited": false,
+        "has_recorded_diff": false,
+        "status": "Valid",
+        "raw_text": "Brighton 3 Manchester United 1\nSunderland 0 Hull City 1\nArsenal 2 Ipswich 0\nLiverpool 4 Coventry 0\nBrentford 3 Crystal Palace 0\nNottingham Forest 1 Fulham 1\nBournemouth 1 Aston Villa 2\nChelsea 2 Newcastle United 1\nManchester City 0 Spurs 1",
+        "original_comment_text": "Brighton 3 Manchester United 1\nSunderland 0 Hull City 1\nArsenal 2 Ipswich 0\nLiverpool 4 Coventry 0\nBrentford 3 Crystal Palace 0\nNottingham Forest 1 Fulham 1\nBournemouth 1 Aston Villa 2\nChelsea 2 Newcastle United 1\nManchester City 0 Spurs 1",
+        "revisions": [],
+        "diff_html": "",
+        "matches_found": 9,
+        "valid_matches_count": 9,
+        "late_matches_count": 0,
+        "exact_scores": 0,
+        "outcome_scores": 0,
+        "total_points": 0,
+        "fixtures": {
+          "Leeds United vs Everton": {
+            "pred": "N/A",
+            "actual": "3-1",
+            "points": 0,
+            "result": "No Prediction",
+            "is_late": true
+          },
+          "Brighton & Hove Albion vs Manchester United": {
+            "pred": "3-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Arsenal vs Ipswich Town": {
+            "pred": "2-0",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Brentford vs Crystal Palace": {
+            "pred": "3-0",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Liverpool vs Coventry City": {
+            "pred": "4-0",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Nottingham Forest vs Fulham": {
+            "pred": "1-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Sunderland vs Hull City": {
+            "pred": "0-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "AFC Bournemouth vs Aston Villa": {
+            "pred": "1-2",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Chelsea vs Newcastle United": {
+            "pred": "2-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Manchester City vs Tottenham Hotspur": {
+            "pred": "0-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          }
+        }
+      },
+      {
+        "comment_id": "UgxVWxaoABDsHB6T_Ip4AaABAg",
+        "author": "@brandonmarlo69",
+        "channel_url": "http://www.youtube.com/@brandonmarlo69",
+        "published_at": "2027-01-02T05:01:51Z",
+        "updated_at": "2027-01-02T05:01:51Z",
+        "submission_gmt": "2027-01-02 05:01:51 GMT",
+        "updated_gmt": "2027-01-02 05:01:51 GMT",
+        "edit_delta_str": "",
+        "lateness_str": "Late for 1 match(es)",
+        "timing_analysis": "Submitted 2027-01-02 05:01:51 GMT. 1 match(es) voided due to kickoff deadline, remaining matches active.",
+        "is_edited": false,
+        "has_recorded_diff": false,
+        "status": "Valid* (Late for 1 match)",
+        "raw_text": "Leeds 2-0 Everton\nBrighton 1-2 Man United\nArsenal 3-0 Ipswich\nBrentford 1-1 Crystal Palace\nLiverpool 4-0 Coventry\nNottingham 1-1 Fulham\nSunderland 2-1 Hull\nBournemouth 1-2 Aston Villa\nChelsea 4-2 Newcastle\nMan City 0-1 Spurs",
+        "original_comment_text": "Leeds 2-0 Everton\nBrighton 1-2 Man United\nArsenal 3-0 Ipswich\nBrentford 1-1 Crystal Palace\nLiverpool 4-0 Coventry\nNottingham 1-1 Fulham\nSunderland 2-1 Hull\nBournemouth 1-2 Aston Villa\nChelsea 4-2 Newcastle\nMan City 0-1 Spurs",
+        "revisions": [],
+        "diff_html": "",
+        "matches_found": 10,
+        "valid_matches_count": 9,
+        "late_matches_count": 1,
+        "exact_scores": 0,
+        "outcome_scores": 0,
+        "total_points": 0,
+        "fixtures": {
+          "Leeds United vs Everton": {
+            "pred": "2-0",
+            "actual": "3-1",
+            "points": 0,
+            "result": "Void* (Submitted after match kickoff - Not Counted)",
+            "is_late": true
+          },
+          "Brighton & Hove Albion vs Manchester United": {
+            "pred": "1-2",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Arsenal vs Ipswich Town": {
+            "pred": "3-0",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Brentford vs Crystal Palace": {
+            "pred": "1-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Liverpool vs Coventry City": {
+            "pred": "4-0",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Nottingham Forest vs Fulham": {
+            "pred": "1-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Sunderland vs Hull City": {
+            "pred": "2-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "AFC Bournemouth vs Aston Villa": {
+            "pred": "1-2",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Chelsea vs Newcastle United": {
+            "pred": "4-2",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Manchester City vs Tottenham Hotspur": {
+            "pred": "0-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          }
+        }
+      },
+      {
+        "comment_id": "UgyDZVYUmiR-T8Qw_Rh4AaABAg",
+        "author": "@SquirrelSeb84",
+        "channel_url": "http://www.youtube.com/@SquirrelSeb84",
+        "published_at": "2027-01-02T04:50:43Z",
+        "updated_at": "2027-01-02T04:50:43Z",
+        "submission_gmt": "2027-01-02 04:50:43 GMT",
+        "updated_gmt": "2027-01-02 04:50:43 GMT",
+        "edit_delta_str": "",
+        "lateness_str": "",
+        "timing_analysis": "Submitted 8h 50m before earliest kickoff (2027-01-02 04:50:43 GMT)",
+        "is_edited": false,
+        "has_recorded_diff": false,
+        "status": "Valid",
+        "raw_text": "Again late, so:\n\nBrighton 2 - Man United 1\nArsenal 2 - Ipswich 1\nBrentford 2 - Palace 1\nLiverpool 4 - Coventry 1\nForest 3 - Fulham 0\nSunderland 1 - Hull 1\nBournemouth 2 - Villa 2\nChelsea 4 - Newcastle 3\nCity 4 - Spurs 1",
+        "original_comment_text": "Again late, so:\n\nBrighton 2 - Man United 1\nArsenal 2 - Ipswich 1\nBrentford 2 - Palace 1\nLiverpool 4 - Coventry 1\nForest 3 - Fulham 0\nSunderland 1 - Hull 1\nBournemouth 2 - Villa 2\nChelsea 4 - Newcastle 3\nCity 4 - Spurs 1",
+        "revisions": [],
+        "diff_html": "",
+        "matches_found": 9,
+        "valid_matches_count": 9,
+        "late_matches_count": 0,
+        "exact_scores": 0,
+        "outcome_scores": 0,
+        "total_points": 0,
+        "fixtures": {
+          "Leeds United vs Everton": {
+            "pred": "N/A",
+            "actual": "3-1",
+            "points": 0,
+            "result": "No Prediction",
+            "is_late": true
+          },
+          "Brighton & Hove Albion vs Manchester United": {
+            "pred": "2-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Arsenal vs Ipswich Town": {
+            "pred": "2-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Brentford vs Crystal Palace": {
+            "pred": "2-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Liverpool vs Coventry City": {
+            "pred": "4-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Nottingham Forest vs Fulham": {
+            "pred": "3-0",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Sunderland vs Hull City": {
+            "pred": "1-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "AFC Bournemouth vs Aston Villa": {
+            "pred": "2-2",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Chelsea vs Newcastle United": {
+            "pred": "4-3",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Manchester City vs Tottenham Hotspur": {
+            "pred": "4-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          }
+        }
+      },
+      {
+        "comment_id": "Ugz5AzDpzcJ7EJcYvqR4AaABAg",
+        "author": "@sannymiguelculla30",
+        "channel_url": "http://www.youtube.com/@sannymiguelculla30",
+        "published_at": "2027-01-02T03:26:04Z",
+        "updated_at": "2027-01-02T03:26:04Z",
+        "submission_gmt": "2027-01-02 03:26:04 GMT",
+        "updated_gmt": "2027-01-02 03:26:04 GMT",
+        "edit_delta_str": "",
+        "lateness_str": "",
+        "timing_analysis": "Submitted 7h 26m before earliest kickoff (2027-01-02 03:26:04 GMT)",
+        "is_edited": false,
+        "has_recorded_diff": false,
+        "status": "Valid",
+        "raw_text": "Brighton 3-1 Man U\nArsenal 3-0 Ipswich\nBrentford 2-1 Palace\nLiverpool 4-1 Coventry\nForest 2-1 Fulham\nSunderland 1-1 Hull\nBournemouth 0-2 Villa\nChelsea 3-2 Newcastle\nMan City 0-1 Spurs",
+        "original_comment_text": "Brighton 3-1 Man U\nArsenal 3-0 Ipswich\nBrentford 2-1 Palace\nLiverpool 4-1 Coventry\nForest 2-1 Fulham\nSunderland 1-1 Hull\nBournemouth 0-2 Villa\nChelsea 3-2 Newcastle\nMan City 0-1 Spurs",
+        "revisions": [],
+        "diff_html": "",
+        "matches_found": 9,
+        "valid_matches_count": 9,
+        "late_matches_count": 0,
+        "exact_scores": 0,
+        "outcome_scores": 0,
+        "total_points": 0,
+        "fixtures": {
+          "Leeds United vs Everton": {
+            "pred": "N/A",
+            "actual": "3-1",
+            "points": 0,
+            "result": "No Prediction",
+            "is_late": true
+          },
+          "Brighton & Hove Albion vs Manchester United": {
+            "pred": "3-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Arsenal vs Ipswich Town": {
+            "pred": "3-0",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Brentford vs Crystal Palace": {
+            "pred": "2-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Liverpool vs Coventry City": {
+            "pred": "4-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Nottingham Forest vs Fulham": {
+            "pred": "2-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Sunderland vs Hull City": {
+            "pred": "1-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "AFC Bournemouth vs Aston Villa": {
+            "pred": "0-2",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Chelsea vs Newcastle United": {
+            "pred": "3-2",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Manchester City vs Tottenham Hotspur": {
+            "pred": "0-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          }
+        }
+      },
+      {
+        "comment_id": "UgxvlEmBYtdkM-IdskJ4AaABAg",
+        "author": "@LurDurr",
+        "channel_url": "http://www.youtube.com/@LurDurr",
+        "published_at": "2027-01-02T02:39:02Z",
+        "updated_at": "2027-01-02T02:39:02Z",
+        "submission_gmt": "2027-01-02 02:39:02 GMT",
+        "updated_gmt": "2027-01-02 02:39:02 GMT",
+        "edit_delta_str": "",
+        "lateness_str": "Late for 1 match(es)",
+        "timing_analysis": "Submitted 2027-01-02 02:39:02 GMT. 1 match(es) voided due to kickoff deadline, remaining matches active.",
+        "is_edited": false,
+        "has_recorded_diff": false,
+        "status": "Valid* (Late for 1 match)",
+        "raw_text": "happy New Years I hope it counts for being late 1 match\n\nbrighton 3 man utd 1\narsenal 4 ipswich 1\nbrentford 1 palace 1\nliverpool 2 coventry 0\nforest 2 fullham 2\nsunderland 0 hull 1\nbournemouth 1 villa 2\nchelsea 1 newcastle 1\nman city 1 tottenham 1\n\nleeds 3 everton 1,473.2  :)",
+        "original_comment_text": "happy New Years I hope it counts for being late 1 match\n\nbrighton 3 man utd 1\narsenal 4 ipswich 1\nbrentford 1 palace 1\nliverpool 2 coventry 0\nforest 2 fullham 2\nsunderland 0 hull 1\nbournemouth 1 villa 2\nchelsea 1 newcastle 1\nman city 1 tottenham 1\n\nleeds 3 everton 1,473.2  :)",
+        "revisions": [],
+        "diff_html": "",
+        "matches_found": 10,
+        "valid_matches_count": 9,
+        "late_matches_count": 1,
+        "exact_scores": 0,
+        "outcome_scores": 0,
+        "total_points": 0,
+        "fixtures": {
+          "Leeds United vs Everton": {
+            "pred": "3-1",
+            "actual": "3-1",
+            "points": 0,
+            "result": "Void* (Submitted after match kickoff - Not Counted)",
+            "is_late": true
+          },
+          "Brighton & Hove Albion vs Manchester United": {
+            "pred": "3-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Arsenal vs Ipswich Town": {
+            "pred": "4-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Brentford vs Crystal Palace": {
+            "pred": "1-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Liverpool vs Coventry City": {
+            "pred": "2-0",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Nottingham Forest vs Fulham": {
+            "pred": "2-2",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Sunderland vs Hull City": {
+            "pred": "0-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "AFC Bournemouth vs Aston Villa": {
+            "pred": "1-2",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Chelsea vs Newcastle United": {
+            "pred": "1-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Manchester City vs Tottenham Hotspur": {
+            "pred": "1-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          }
+        }
+      },
+      {
+        "comment_id": "UgzUI0w08pkub-edLQt4AaABAg",
+        "author": "@KABulletsFootballingChannel",
+        "channel_url": "http://www.youtube.com/@KABulletsFootballingChannel",
+        "published_at": "2027-01-02T01:42:06Z",
+        "updated_at": "2027-01-02T01:42:06Z",
+        "submission_gmt": "2027-01-02 01:42:06 GMT",
+        "updated_gmt": "2027-01-02 01:42:06 GMT",
+        "edit_delta_str": "",
+        "lateness_str": "",
+        "timing_analysis": "Submitted 5h 42m before earliest kickoff (2027-01-02 01:42:06 GMT)",
+        "is_edited": false,
+        "has_recorded_diff": false,
+        "status": "Valid",
+        "raw_text": "My predictions, for the games that I can still predict (I was late)\nLeeds vs Everton (I was late)\nMan United 2 Brighton 2\nArsenal 3 Ipswich 0\nCrystal Palace 1 Brentford 2\nLiverpool 2 Coventry 1\nForest 1 Fulham 1\nSunderland 2 Hull 0\nBournemouth 0 Aston Villa 1\nChelsea 2 Newcastle 3\nMan City 1 Spurs 1",
+        "original_comment_text": "My predictions, for the games that I can still predict (I was late)\nLeeds vs Everton (I was late)\nMan United 2 Brighton 2\nArsenal 3 Ipswich 0\nCrystal Palace 1 Brentford 2\nLiverpool 2 Coventry 1\nForest 1 Fulham 1\nSunderland 2 Hull 0\nBournemouth 0 Aston Villa 1\nChelsea 2 Newcastle 3\nMan City 1 Spurs 1",
+        "revisions": [],
+        "diff_html": "",
+        "matches_found": 9,
+        "valid_matches_count": 9,
+        "late_matches_count": 0,
+        "exact_scores": 0,
+        "outcome_scores": 0,
+        "total_points": 0,
+        "fixtures": {
+          "Leeds United vs Everton": {
+            "pred": "N/A",
+            "actual": "3-1",
+            "points": 0,
+            "result": "No Prediction",
+            "is_late": true
+          },
+          "Brighton & Hove Albion vs Manchester United": {
+            "pred": "2-2",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Arsenal vs Ipswich Town": {
+            "pred": "3-0",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Brentford vs Crystal Palace": {
+            "pred": "2-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Liverpool vs Coventry City": {
+            "pred": "2-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Nottingham Forest vs Fulham": {
+            "pred": "1-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Sunderland vs Hull City": {
+            "pred": "2-0",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "AFC Bournemouth vs Aston Villa": {
+            "pred": "0-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Chelsea vs Newcastle United": {
+            "pred": "2-3",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Manchester City vs Tottenham Hotspur": {
+            "pred": "1-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          }
+        }
+      },
+      {
         "comment_id": "Ugxt6pa0GlrdbaSE4Z14AaABAg",
         "author": "@xvector6974",
         "channel_url": "http://www.youtube.com/@xvector6974",
