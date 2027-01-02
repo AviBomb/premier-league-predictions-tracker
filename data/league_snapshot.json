@@ -3,28 +3,28 @@
     {
       "team": "Arsenal",
       "logo": "https://resources.premierleague.com/premierleague/badges/70/t3.png",
-      "played": 18,
-      "won": 12,
+      "played": 19,
+      "won": 13,
       "drawn": 5,
       "lost": 1,
-      "gf": 31,
+      "gf": 33,
       "ga": 16,
       "form": [
-        "D",
         "W",
         "W",
         "D",
+        "W",
         "W"
       ],
       "next": {
-        "opponent": "Ipswich Town",
-        "logo": "https://resources.premierleague.com/premierleague/badges/70/t40.png",
+        "opponent": "Brentford",
+        "logo": "https://resources.premierleague.com/premierleague/badges/70/t94.png",
         "venue": "H",
-        "kickoff": "2027-01-02T15:00:00Z",
-        "gw": 19
+        "kickoff": "2027-01-05T19:30:00Z",
+        "gw": 20
       },
-      "gd": 15,
-      "points": 41,
+      "gd": 17,
+      "points": 44,
       "position": 1
     },
     {
@@ -55,6 +55,33 @@
       "position": 2
     },
     {
+      "team": "Liverpool",
+      "logo": "https://resources.premierleague.com/premierleague/badges/70/t14.png",
+      "played": 19,
+      "won": 10,
+      "drawn": 6,
+      "lost": 3,
+      "gf": 31,
+      "ga": 20,
+      "form": [
+        "D",
+        "W",
+        "D",
+        "W",
+        "W"
+      ],
+      "next": {
+        "opponent": "Sunderland",
+        "logo": "https://resources.premierleague.com/premierleague/badges/70/t56.png",
+        "venue": "A",
+        "kickoff": "2027-01-05T20:15:00Z",
+        "gw": 20
+      },
+      "gd": 11,
+      "points": 36,
+      "position": 3
+    },
+    {
       "team": "Manchester City",
       "logo": "https://resources.premierleague.com/premierleague/badges/70/t43.png",
       "played": 18,
@@ -79,7 +106,7 @@
       },
       "gd": 12,
       "points": 35,
-      "position": 3
+      "position": 4
     },
     {
       "team": "Leeds United",
@@ -106,60 +133,33 @@
       },
       "gd": 15,
       "points": 33,
-      "position": 4
-    },
-    {
-      "team": "Liverpool",
-      "logo": "https://resources.premierleague.com/premierleague/badges/70/t14.png",
-      "played": 18,
-      "won": 9,
-      "drawn": 6,
-      "lost": 3,
-      "gf": 29,
-      "ga": 19,
-      "form": [
-        "L",
-        "D",
-        "W",
-        "D",
-        "W"
-      ],
-      "next": {
-        "opponent": "Coventry City",
-        "logo": "https://resources.premierleague.com/premierleague/badges/70/t9.png",
-        "venue": "H",
-        "kickoff": "2027-01-02T15:00:00Z",
-        "gw": 19
-      },
-      "gd": 10,
-      "points": 33,
       "position": 5
     },
     {
       "team": "Brentford",
       "logo": "https://resources.premierleague.com/premierleague/badges/70/t94.png",
-      "played": 18,
+      "played": 19,
       "won": 7,
-      "drawn": 8,
+      "drawn": 9,
       "lost": 3,
-      "gf": 32,
-      "ga": 18,
+      "gf": 36,
+      "ga": 22,
       "form": [
-        "D",
         "W",
         "L",
         "D",
-        "W"
+        "W",
+        "D"
       ],
       "next": {
-        "opponent": "Crystal Palace",
-        "logo": "https://resources.premierleague.com/premierleague/badges/70/t31.png",
-        "venue": "H",
-        "kickoff": "2027-01-02T15:00:00Z",
-        "gw": 19
+        "opponent": "Arsenal",
+        "logo": "https://resources.premierleague.com/premierleague/badges/70/t3.png",
+        "venue": "A",
+        "kickoff": "2027-01-05T19:30:00Z",
+        "gw": 20
       },
       "gd": 14,
-      "points": 29,
+      "points": 30,
       "position": 6
     },
     {
@@ -192,29 +192,83 @@
     {
       "team": "Aston Villa",
       "logo": "https://resources.premierleague.com/premierleague/badges/70/t7.png",
-      "played": 18,
+      "played": 19,
       "won": 7,
-      "drawn": 7,
+      "drawn": 8,
       "lost": 4,
-      "gf": 33,
-      "ga": 28,
+      "gf": 34,
+      "ga": 29,
       "form": [
-        "D",
         "W",
         "W",
         "W",
-        "L"
+        "L",
+        "D"
       ],
       "next": {
-        "opponent": "AFC Bournemouth",
-        "logo": "https://resources.premierleague.com/premierleague/badges/70/t91.png",
+        "opponent": "Everton",
+        "logo": "https://resources.premierleague.com/premierleague/badges/70/t11.png",
         "venue": "A",
-        "kickoff": "2027-01-02T17:30:00Z",
-        "gw": 19
+        "kickoff": "2027-01-05T19:30:00Z",
+        "gw": 20
       },
       "gd": 5,
-      "points": 28,
+      "points": 29,
       "position": 8
+    },
+    {
+      "team": "Hull City",
+      "logo": "https://resources.premierleague.com/premierleague/badges/70/t88.png",
+      "played": 19,
+      "won": 7,
+      "drawn": 7,
+      "lost": 5,
+      "gf": 24,
+      "ga": 22,
+      "form": [
+        "W",
+        "L",
+        "D",
+        "L",
+        "W"
+      ],
+      "next": {
+        "opponent": "Nottingham Forest",
+        "logo": "https://resources.premierleague.com/premierleague/badges/70/t17.png",
+        "venue": "A",
+        "kickoff": "2027-01-05T19:30:00Z",
+        "gw": 20
+      },
+      "gd": 2,
+      "points": 28,
+      "position": 9
+    },
+    {
+      "team": "AFC Bournemouth",
+      "logo": "https://resources.premierleague.com/premierleague/badges/70/t91.png",
+      "played": 19,
+      "won": 7,
+      "drawn": 6,
+      "lost": 6,
+      "gf": 25,
+      "ga": 24,
+      "form": [
+        "L",
+        "D",
+        "L",
+        "W",
+        "D"
+      ],
+      "next": {
+        "opponent": "Brighton & Hove Albion",
+        "logo": "https://resources.premierleague.com/premierleague/badges/70/t36.png",
+        "venue": "A",
+        "kickoff": "2027-01-05T19:30:00Z",
+        "gw": 20
+      },
+      "gd": 1,
+      "points": 27,
+      "position": 10
     },
     {
       "team": "Newcastle United",
@@ -241,60 +295,6 @@
       },
       "gd": 3,
       "points": 26,
-      "position": 9
-    },
-    {
-      "team": "AFC Bournemouth",
-      "logo": "https://resources.premierleague.com/premierleague/badges/70/t91.png",
-      "played": 18,
-      "won": 7,
-      "drawn": 5,
-      "lost": 6,
-      "gf": 24,
-      "ga": 23,
-      "form": [
-        "L",
-        "L",
-        "D",
-        "L",
-        "W"
-      ],
-      "next": {
-        "opponent": "Aston Villa",
-        "logo": "https://resources.premierleague.com/premierleague/badges/70/t7.png",
-        "venue": "H",
-        "kickoff": "2027-01-02T17:30:00Z",
-        "gw": 19
-      },
-      "gd": 1,
-      "points": 26,
-      "position": 10
-    },
-    {
-      "team": "Hull City",
-      "logo": "https://resources.premierleague.com/premierleague/badges/70/t88.png",
-      "played": 18,
-      "won": 6,
-      "drawn": 7,
-      "lost": 5,
-      "gf": 23,
-      "ga": 22,
-      "form": [
-        "W",
-        "W",
-        "L",
-        "D",
-        "L"
-      ],
-      "next": {
-        "opponent": "Sunderland",
-        "logo": "https://resources.premierleague.com/premierleague/badges/70/t56.png",
-        "venue": "A",
-        "kickoff": "2027-01-02T15:00:00Z",
-        "gw": 19
-      },
-      "gd": 1,
-      "points": 25,
       "position": 11
     },
     {
@@ -327,28 +327,28 @@
     {
       "team": "Nottingham Forest",
       "logo": "https://resources.premierleague.com/premierleague/badges/70/t17.png",
-      "played": 18,
-      "won": 4,
+      "played": 19,
+      "won": 5,
       "drawn": 7,
       "lost": 7,
-      "gf": 19,
+      "gf": 20,
       "ga": 25,
       "form": [
         "D",
-        "D",
         "W",
         "L",
-        "D"
+        "D",
+        "W"
       ],
       "next": {
-        "opponent": "Fulham",
-        "logo": "https://resources.premierleague.com/premierleague/badges/70/t54.png",
+        "opponent": "Hull City",
+        "logo": "https://resources.premierleague.com/premierleague/badges/70/t88.png",
         "venue": "H",
-        "kickoff": "2027-01-02T15:00:00Z",
-        "gw": 19
+        "kickoff": "2027-01-05T19:30:00Z",
+        "gw": 20
       },
-      "gd": -6,
-      "points": 19,
+      "gd": -5,
+      "points": 22,
       "position": 13
     },
     {
@@ -379,33 +379,6 @@
       "position": 14
     },
     {
-      "team": "Sunderland",
-      "logo": "https://resources.premierleague.com/premierleague/badges/70/t56.png",
-      "played": 18,
-      "won": 4,
-      "drawn": 5,
-      "lost": 9,
-      "gf": 16,
-      "ga": 27,
-      "form": [
-        "W",
-        "D",
-        "D",
-        "W",
-        "L"
-      ],
-      "next": {
-        "opponent": "Hull City",
-        "logo": "https://resources.premierleague.com/premierleague/badges/70/t88.png",
-        "venue": "H",
-        "kickoff": "2027-01-02T15:00:00Z",
-        "gw": 19
-      },
-      "gd": -11,
-      "points": 17,
-      "position": 15
-    },
-    {
       "team": "Manchester United",
       "logo": "https://resources.premierleague.com/premierleague/badges/70/t1.png",
       "played": 19,
@@ -430,113 +403,140 @@
       },
       "gd": -12,
       "points": 17,
-      "position": 16
+      "position": 15
     },
     {
-      "team": "Coventry City",
-      "logo": "https://resources.premierleague.com/premierleague/badges/70/t9.png",
-      "played": 18,
-      "won": 5,
-      "drawn": 1,
-      "lost": 12,
-      "gf": 19,
-      "ga": 40,
+      "team": "Sunderland",
+      "logo": "https://resources.premierleague.com/premierleague/badges/70/t56.png",
+      "played": 19,
+      "won": 4,
+      "drawn": 5,
+      "lost": 10,
+      "gf": 16,
+      "ga": 28,
       "form": [
-        "L",
-        "L",
         "D",
+        "D",
+        "W",
         "L",
         "L"
       ],
       "next": {
         "opponent": "Liverpool",
         "logo": "https://resources.premierleague.com/premierleague/badges/70/t14.png",
-        "venue": "A",
-        "kickoff": "2027-01-02T15:00:00Z",
-        "gw": 19
+        "venue": "H",
+        "kickoff": "2027-01-05T20:15:00Z",
+        "gw": 20
       },
-      "gd": -21,
+      "gd": -12,
+      "points": 17,
+      "position": 16
+    },
+    {
+      "team": "Coventry City",
+      "logo": "https://resources.premierleague.com/premierleague/badges/70/t9.png",
+      "played": 19,
+      "won": 5,
+      "drawn": 1,
+      "lost": 13,
+      "gf": 20,
+      "ga": 42,
+      "form": [
+        "L",
+        "D",
+        "L",
+        "L",
+        "L"
+      ],
+      "next": {
+        "opponent": "Ipswich Town",
+        "logo": "https://resources.premierleague.com/premierleague/badges/70/t40.png",
+        "venue": "A",
+        "kickoff": "2027-01-06T19:30:00Z",
+        "gw": 20
+      },
+      "gd": -22,
       "points": 16,
       "position": 17
     },
     {
-      "team": "Fulham",
-      "logo": "https://resources.premierleague.com/premierleague/badges/70/t54.png",
-      "played": 18,
-      "won": 2,
-      "drawn": 7,
-      "lost": 9,
-      "gf": 16,
-      "ga": 29,
-      "form": [
-        "D",
-        "L",
-        "L",
-        "L",
-        "L"
-      ],
-      "next": {
-        "opponent": "Nottingham Forest",
-        "logo": "https://resources.premierleague.com/premierleague/badges/70/t17.png",
-        "venue": "A",
-        "kickoff": "2027-01-02T15:00:00Z",
-        "gw": 19
-      },
-      "gd": -13,
-      "points": 13,
-      "position": 18
-    },
-    {
       "team": "Crystal Palace",
       "logo": "https://resources.premierleague.com/premierleague/badges/70/t31.png",
-      "played": 18,
+      "played": 19,
       "won": 3,
-      "drawn": 4,
+      "drawn": 5,
       "lost": 11,
-      "gf": 23,
-      "ga": 41,
+      "gf": 27,
+      "ga": 45,
       "form": [
-        "D",
         "W",
         "D",
         "D",
+        "L",
+        "D"
+      ],
+      "next": {
+        "opponent": "Chelsea",
+        "logo": "https://resources.premierleague.com/premierleague/badges/70/t8.png",
+        "venue": "H",
+        "kickoff": "2027-01-06T19:30:00Z",
+        "gw": 20
+      },
+      "gd": -18,
+      "points": 14,
+      "position": 18
+    },
+    {
+      "team": "Fulham",
+      "logo": "https://resources.premierleague.com/premierleague/badges/70/t54.png",
+      "played": 19,
+      "won": 2,
+      "drawn": 7,
+      "lost": 10,
+      "gf": 16,
+      "ga": 30,
+      "form": [
+        "L",
+        "L",
+        "L",
+        "L",
         "L"
       ],
       "next": {
-        "opponent": "Brentford",
-        "logo": "https://resources.premierleague.com/premierleague/badges/70/t94.png",
-        "venue": "A",
-        "kickoff": "2027-01-02T15:00:00Z",
-        "gw": 19
+        "opponent": "Tottenham Hotspur",
+        "logo": "https://resources.premierleague.com/premierleague/badges/70/t6.png",
+        "venue": "H",
+        "kickoff": "2027-01-06T19:30:00Z",
+        "gw": 20
       },
-      "gd": -18,
+      "gd": -14,
       "points": 13,
       "position": 19
     },
     {
       "team": "Ipswich Town",
       "logo": "https://resources.premierleague.com/premierleague/badges/70/t40.png",
-      "played": 18,
+      "played": 19,
       "won": 3,
       "drawn": 4,
-      "lost": 11,
+      "lost": 12,
       "gf": 18,
-      "ga": 39,
+      "ga": 41,
       "form": [
         "L",
         "L",
-        "L",
         "D",
+        "L",
         "L"
       ],
       "next": {
-        "opponent": "Arsenal",
-        "logo": "https://resources.premierleague.com/premierleague/badges/70/t3.png",
-        "venue": "A",
-        "kickoff": "2027-01-02T15:00:00Z",
-        "gw": 19
+        "opponent": "Coventry City",
+        "logo": "https://resources.premierleague.com/premierleague/badges/70/t9.png",
+        "venue": "H",
+        "kickoff": "2027-01-06T19:30:00Z",
+        "gw": 20
       },
-      "gd": -21,
+      "gd": -23,
       "points": 13,
       "position": 20
     }
@@ -544,96 +544,6 @@
   "predictions": {
     "gw": 19,
     "matches": [
-      {
-        "id": 181,
-        "home": "Arsenal",
-        "away": "Ipswich Town",
-        "home_logo": "https://resources.premierleague.com/premierleague/badges/70/t3.png",
-        "away_logo": "https://resources.premierleague.com/premierleague/badges/70/t40.png",
-        "kickoff": "2027-01-02T15:00:00Z",
-        "pred_home": 2,
-        "pred_away": 0,
-        "xg_home": 2.51,
-        "xg_away": 0.71,
-        "p_home": 76,
-        "p_draw": 15,
-        "p_away": 9
-      },
-      {
-        "id": 183,
-        "home": "Brentford",
-        "away": "Crystal Palace",
-        "home_logo": "https://resources.premierleague.com/premierleague/badges/70/t94.png",
-        "away_logo": "https://resources.premierleague.com/premierleague/badges/70/t31.png",
-        "kickoff": "2027-01-02T15:00:00Z",
-        "pred_home": 2,
-        "pred_away": 0,
-        "xg_home": 2.68,
-        "xg_away": 0.93,
-        "p_home": 74,
-        "p_draw": 15,
-        "p_away": 11
-      },
-      {
-        "id": 187,
-        "home": "Liverpool",
-        "away": "Coventry City",
-        "home_logo": "https://resources.premierleague.com/premierleague/badges/70/t14.png",
-        "away_logo": "https://resources.premierleague.com/premierleague/badges/70/t9.png",
-        "kickoff": "2027-01-02T15:00:00Z",
-        "pred_home": 2,
-        "pred_away": 0,
-        "xg_home": 2.43,
-        "xg_away": 0.84,
-        "p_home": 72,
-        "p_draw": 17,
-        "p_away": 11
-      },
-      {
-        "id": 189,
-        "home": "Nottingham Forest",
-        "away": "Fulham",
-        "home_logo": "https://resources.premierleague.com/premierleague/badges/70/t17.png",
-        "away_logo": "https://resources.premierleague.com/premierleague/badges/70/t54.png",
-        "kickoff": "2027-01-02T15:00:00Z",
-        "pred_home": 1,
-        "pred_away": 0,
-        "xg_home": 1.34,
-        "xg_away": 0.91,
-        "p_home": 47,
-        "p_draw": 28,
-        "p_away": 25
-      },
-      {
-        "id": 190,
-        "home": "Sunderland",
-        "away": "Hull City",
-        "home_logo": "https://resources.premierleague.com/premierleague/badges/70/t56.png",
-        "away_logo": "https://resources.premierleague.com/premierleague/badges/70/t88.png",
-        "kickoff": "2027-01-02T15:00:00Z",
-        "pred_home": 0,
-        "pred_away": 1,
-        "xg_home": 0.96,
-        "xg_away": 1.26,
-        "p_home": 28,
-        "p_draw": 29,
-        "p_away": 43
-      },
-      {
-        "id": 182,
-        "home": "AFC Bournemouth",
-        "away": "Aston Villa",
-        "home_logo": "https://resources.premierleague.com/premierleague/badges/70/t91.png",
-        "away_logo": "https://resources.premierleague.com/premierleague/badges/70/t7.png",
-        "kickoff": "2027-01-02T17:30:00Z",
-        "pred_home": 2,
-        "pred_away": 1,
-        "xg_home": 1.56,
-        "xg_away": 1.49,
-        "p_home": 40,
-        "p_draw": 24,
-        "p_away": 36
-      },
       {
         "id": 185,
         "home": "Chelsea",
@@ -643,7 +553,7 @@
         "kickoff": "2027-01-03T14:00:00Z",
         "pred_home": 2,
         "pred_away": 1,
-        "xg_home": 2.02,
+        "xg_home": 2.03,
         "xg_away": 1.6,
         "p_home": 48,
         "p_draw": 21,
@@ -658,8 +568,8 @@
         "kickoff": "2027-01-03T16:30:00Z",
         "pred_home": 1,
         "pred_away": 0,
-        "xg_home": 1.47,
-        "xg_away": 0.94,
+        "xg_home": 1.48,
+        "xg_away": 0.93,
         "p_home": 50,
         "p_draw": 26,
         "p_away": 24
@@ -707,10 +617,10 @@
     "38": "2027-05-30T15:00:00Z"
   },
   "ai_record": {
-    "points": 105,
-    "exacts": 11,
-    "outcomes": 72,
-    "matches": 182,
+    "points": 115,
+    "exacts": 14,
+    "outcomes": 73,
+    "matches": 188,
     "gws": [
       {
         "gw": 1,
@@ -858,10 +768,10 @@
       },
       {
         "gw": 19,
-        "points": 2,
-        "exacts": 0,
-        "outcomes": 2,
-        "matches": 2,
+        "points": 12,
+        "exacts": 3,
+        "outcomes": 3,
+        "matches": 8,
         "backtest": false
       }
     ]
