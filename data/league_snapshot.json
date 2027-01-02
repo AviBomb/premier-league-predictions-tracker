@@ -28,6 +28,33 @@
       "position": 1
     },
     {
+      "team": "Brighton & Hove Albion",
+      "logo": "https://resources.premierleague.com/premierleague/badges/70/t36.png",
+      "played": 19,
+      "won": 11,
+      "drawn": 4,
+      "lost": 4,
+      "gf": 41,
+      "ga": 14,
+      "form": [
+        "W",
+        "W",
+        "W",
+        "D",
+        "W"
+      ],
+      "next": {
+        "opponent": "AFC Bournemouth",
+        "logo": "https://resources.premierleague.com/premierleague/badges/70/t91.png",
+        "venue": "H",
+        "kickoff": "2027-01-05T19:30:00Z",
+        "gw": 20
+      },
+      "gd": 27,
+      "points": 37,
+      "position": 2
+    },
+    {
       "team": "Manchester City",
       "logo": "https://resources.premierleague.com/premierleague/badges/70/t43.png",
       "played": 18,
@@ -52,33 +79,6 @@
       },
       "gd": 12,
       "points": 35,
-      "position": 2
-    },
-    {
-      "team": "Brighton & Hove Albion",
-      "logo": "https://resources.premierleague.com/premierleague/badges/70/t36.png",
-      "played": 18,
-      "won": 10,
-      "drawn": 4,
-      "lost": 4,
-      "gf": 37,
-      "ga": 12,
-      "form": [
-        "D",
-        "W",
-        "W",
-        "W",
-        "D"
-      ],
-      "next": {
-        "opponent": "Manchester United",
-        "logo": "https://resources.premierleague.com/premierleague/badges/70/t1.png",
-        "venue": "H",
-        "kickoff": "2027-01-02T12:30:00Z",
-        "gw": 19
-      },
-      "gd": 25,
-      "points": 34,
       "position": 3
     },
     {
@@ -379,33 +379,6 @@
       "position": 14
     },
     {
-      "team": "Manchester United",
-      "logo": "https://resources.premierleague.com/premierleague/badges/70/t1.png",
-      "played": 18,
-      "won": 4,
-      "drawn": 5,
-      "lost": 9,
-      "gf": 25,
-      "ga": 35,
-      "form": [
-        "W",
-        "L",
-        "L",
-        "W",
-        "W"
-      ],
-      "next": {
-        "opponent": "Brighton & Hove Albion",
-        "logo": "https://resources.premierleague.com/premierleague/badges/70/t36.png",
-        "venue": "A",
-        "kickoff": "2027-01-02T12:30:00Z",
-        "gw": 19
-      },
-      "gd": -10,
-      "points": 17,
-      "position": 15
-    },
-    {
       "team": "Sunderland",
       "logo": "https://resources.premierleague.com/premierleague/badges/70/t56.png",
       "played": 18,
@@ -429,6 +402,33 @@
         "gw": 19
       },
       "gd": -11,
+      "points": 17,
+      "position": 15
+    },
+    {
+      "team": "Manchester United",
+      "logo": "https://resources.premierleague.com/premierleague/badges/70/t1.png",
+      "played": 19,
+      "won": 4,
+      "drawn": 5,
+      "lost": 10,
+      "gf": 27,
+      "ga": 39,
+      "form": [
+        "L",
+        "L",
+        "W",
+        "W",
+        "L"
+      ],
+      "next": {
+        "opponent": "Newcastle United",
+        "logo": "https://resources.premierleague.com/premierleague/badges/70/t4.png",
+        "venue": "H",
+        "kickoff": "2027-01-07T20:00:00Z",
+        "gw": 20
+      },
+      "gd": -12,
       "points": 17,
       "position": 16
     },
@@ -545,21 +545,6 @@
     "gw": 19,
     "matches": [
       {
-        "id": 184,
-        "home": "Brighton & Hove Albion",
-        "away": "Manchester United",
-        "home_logo": "https://resources.premierleague.com/premierleague/badges/70/t36.png",
-        "away_logo": "https://resources.premierleague.com/premierleague/badges/70/t1.png",
-        "kickoff": "2027-01-02T12:30:00Z",
-        "pred_home": 2,
-        "pred_away": 0,
-        "xg_home": 2.65,
-        "xg_away": 0.76,
-        "p_home": 77,
-        "p_draw": 14,
-        "p_away": 8
-      },
-      {
         "id": 181,
         "home": "Arsenal",
         "away": "Ipswich Town",
@@ -569,7 +554,7 @@
         "pred_home": 2,
         "pred_away": 0,
         "xg_home": 2.51,
-        "xg_away": 0.72,
+        "xg_away": 0.71,
         "p_home": 76,
         "p_draw": 15,
         "p_away": 9
@@ -583,8 +568,8 @@
         "kickoff": "2027-01-02T15:00:00Z",
         "pred_home": 2,
         "pred_away": 0,
-        "xg_home": 2.69,
-        "xg_away": 0.94,
+        "xg_home": 2.68,
+        "xg_away": 0.93,
         "p_home": 74,
         "p_draw": 15,
         "p_away": 11
@@ -613,11 +598,11 @@
         "kickoff": "2027-01-02T15:00:00Z",
         "pred_home": 1,
         "pred_away": 0,
-        "xg_home": 1.35,
-        "xg_away": 0.92,
+        "xg_home": 1.34,
+        "xg_away": 0.91,
         "p_home": 47,
         "p_draw": 28,
-        "p_away": 26
+        "p_away": 25
       },
       {
         "id": 190,
@@ -629,10 +614,10 @@
         "pred_home": 0,
         "pred_away": 1,
         "xg_home": 0.96,
-        "xg_away": 1.27,
+        "xg_away": 1.26,
         "p_home": 28,
-        "p_draw": 28,
-        "p_away": 44
+        "p_draw": 29,
+        "p_away": 43
       },
       {
         "id": 182,
@@ -644,10 +629,10 @@
         "pred_home": 2,
         "pred_away": 1,
         "xg_home": 1.56,
-        "xg_away": 1.5,
-        "p_home": 39,
+        "xg_away": 1.49,
+        "p_home": 40,
         "p_draw": 24,
-        "p_away": 37
+        "p_away": 36
       },
       {
         "id": 185,
@@ -659,8 +644,8 @@
         "pred_home": 2,
         "pred_away": 1,
         "xg_home": 2.02,
-        "xg_away": 1.62,
-        "p_home": 47,
+        "xg_away": 1.6,
+        "p_home": 48,
         "p_draw": 21,
         "p_away": 31
       },
@@ -722,10 +707,10 @@
     "38": "2027-05-30T15:00:00Z"
   },
   "ai_record": {
-    "points": 104,
+    "points": 105,
     "exacts": 11,
-    "outcomes": 71,
-    "matches": 181,
+    "outcomes": 72,
+    "matches": 182,
     "gws": [
       {
         "gw": 1,
@@ -873,10 +858,10 @@
       },
       {
         "gw": 19,
-        "points": 1,
+        "points": 2,
         "exacts": 0,
-        "outcomes": 1,
-        "matches": 1,
+        "outcomes": 2,
+        "matches": 2,
         "backtest": false
       }
     ]

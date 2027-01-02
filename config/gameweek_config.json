@@ -7022,17 +7022,55 @@
           "away": "Manchester United",
           "home_logo": "https://resources.premierleague.com/premierleague/badges/70/t36.png",
           "away_logo": "https://resources.premierleague.com/premierleague/badges/70/t1.png",
-          "home_act": null,
-          "away_act": null,
-          "home_goals": [],
-          "away_goals": [],
-          "home_goals_summary": "",
-          "away_goals_summary": "",
+          "home_act": 4,
+          "away_act": 2,
+          "home_goals": [
+            {
+              "minute": "09'",
+              "scorer": "Maxim De Cuyper",
+              "assist": "Chema Andrés",
+              "type": "G"
+            },
+            {
+              "minute": "49'",
+              "scorer": "Jack Hinshelwood",
+              "assist": "Ferdi Kadıoğlu",
+              "type": "G"
+            },
+            {
+              "minute": "69'",
+              "scorer": "Diego Gómez",
+              "assist": "Georginio Rutter",
+              "type": "G"
+            },
+            {
+              "minute": "82'",
+              "scorer": "Pascal Groß",
+              "assist": "Maxim De Cuyper",
+              "type": "G"
+            }
+          ],
+          "away_goals": [
+            {
+              "minute": "47'",
+              "scorer": "Pascal Struijk",
+              "assist": null,
+              "type": "OG"
+            },
+            {
+              "minute": "51'",
+              "scorer": "Bryan Mbeumo",
+              "assist": "Patrick Dorgu",
+              "type": "G"
+            }
+          ],
+          "home_goals_summary": "Maxim De Cuyper 09' (assist: Chema Andrés), Jack Hinshelwood 49' (assist: Ferdi Kadıoğlu), Diego Gómez 69' (assist: Georginio Rutter), Pascal Groß 82' (assist: Maxim De Cuyper)",
+          "away_goals_summary": "Pascal Struijk 47' (OG), Bryan Mbeumo 51' (assist: Patrick Dorgu)",
           "kickoff": "2027-01-02T12:30:00Z",
-          "finished": false,
-          "started": false,
-          "minutes": 0,
-          "status": "UPCOMING"
+          "finished": true,
+          "started": true,
+          "minutes": 90,
+          "status": "FT"
         },
         {
           "id": 181,
@@ -7040,17 +7078,18 @@
           "away": "Ipswich Town",
           "home_logo": "https://resources.premierleague.com/premierleague/badges/70/t3.png",
           "away_logo": "https://resources.premierleague.com/premierleague/badges/70/t40.png",
-          "home_act": null,
-          "away_act": null,
+          "home_act": 0,
+          "away_act": 0,
           "home_goals": [],
           "away_goals": [],
           "home_goals_summary": "",
           "away_goals_summary": "",
           "kickoff": "2027-01-02T15:00:00Z",
           "finished": false,
-          "started": false,
-          "minutes": 0,
-          "status": "UPCOMING"
+          "started": true,
+          "minutes": 35,
+          "status": "ONGOING",
+          "clock": "35'"
         },
         {
           "id": 183,
@@ -7058,17 +7097,32 @@
           "away": "Crystal Palace",
           "home_logo": "https://resources.premierleague.com/premierleague/badges/70/t94.png",
           "away_logo": "https://resources.premierleague.com/premierleague/badges/70/t31.png",
-          "home_act": null,
-          "away_act": null,
-          "home_goals": [],
-          "away_goals": [],
-          "home_goals_summary": "",
-          "away_goals_summary": "",
+          "home_act": 1,
+          "away_act": 1,
+          "home_goals": [
+            {
+              "minute": "31'",
+              "scorer": "Igor Thiago",
+              "assist": "Dango Ouattara",
+              "type": "G"
+            }
+          ],
+          "away_goals": [
+            {
+              "minute": "07'",
+              "scorer": "Darío Osorio",
+              "assist": "Adam Wharton",
+              "type": "G"
+            }
+          ],
+          "home_goals_summary": "Igor Thiago 31' (assist: Dango Ouattara)",
+          "away_goals_summary": "Darío Osorio 07' (assist: Adam Wharton)",
           "kickoff": "2027-01-02T15:00:00Z",
           "finished": false,
-          "started": false,
-          "minutes": 0,
-          "status": "UPCOMING"
+          "started": true,
+          "minutes": 34,
+          "status": "ONGOING",
+          "clock": "37'"
         },
         {
           "id": 187,
@@ -7076,17 +7130,18 @@
           "away": "Coventry City",
           "home_logo": "https://resources.premierleague.com/premierleague/badges/70/t14.png",
           "away_logo": "https://resources.premierleague.com/premierleague/badges/70/t9.png",
-          "home_act": null,
-          "away_act": null,
+          "home_act": 0,
+          "away_act": 0,
           "home_goals": [],
           "away_goals": [],
           "home_goals_summary": "",
           "away_goals_summary": "",
           "kickoff": "2027-01-02T15:00:00Z",
           "finished": false,
-          "started": false,
-          "minutes": 0,
-          "status": "UPCOMING"
+          "started": true,
+          "minutes": 34,
+          "status": "ONGOING",
+          "clock": "36'"
         },
         {
           "id": 189,
@@ -7094,17 +7149,18 @@
           "away": "Fulham",
           "home_logo": "https://resources.premierleague.com/premierleague/badges/70/t17.png",
           "away_logo": "https://resources.premierleague.com/premierleague/badges/70/t54.png",
-          "home_act": null,
-          "away_act": null,
+          "home_act": 0,
+          "away_act": 0,
           "home_goals": [],
           "away_goals": [],
           "home_goals_summary": "",
           "away_goals_summary": "",
           "kickoff": "2027-01-02T15:00:00Z",
           "finished": false,
-          "started": false,
-          "minutes": 0,
-          "status": "UPCOMING"
+          "started": true,
+          "minutes": 34,
+          "status": "ONGOING",
+          "clock": "37'"
         },
         {
           "id": 190,
@@ -7112,17 +7168,18 @@
           "away": "Hull City",
           "home_logo": "https://resources.premierleague.com/premierleague/badges/70/t56.png",
           "away_logo": "https://resources.premierleague.com/premierleague/badges/70/t88.png",
-          "home_act": null,
-          "away_act": null,
+          "home_act": 0,
+          "away_act": 0,
           "home_goals": [],
           "away_goals": [],
           "home_goals_summary": "",
           "away_goals_summary": "",
           "kickoff": "2027-01-02T15:00:00Z",
           "finished": false,
-          "started": false,
-          "minutes": 0,
-          "status": "UPCOMING"
+          "started": true,
+          "minutes": 30,
+          "status": "ONGOING",
+          "clock": "34'"
         },
         {
           "id": 182,
