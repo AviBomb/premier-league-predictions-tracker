@@ -6978,8 +6978,8 @@
           "away": "Everton",
           "home_logo": "https://resources.premierleague.com/premierleague/badges/70/t2.png",
           "away_logo": "https://resources.premierleague.com/premierleague/badges/70/t11.png",
-          "home_act": 2,
-          "away_act": 0,
+          "home_act": 3,
+          "away_act": 1,
           "home_goals": [
             {
               "minute": "09'",
@@ -6992,17 +6992,29 @@
               "scorer": "Sean Longstaff",
               "assist": "Ao Tanaka",
               "type": "G"
+            },
+            {
+              "minute": "45'",
+              "scorer": "Dominic Calvert-Lewin",
+              "assist": null,
+              "type": "G"
             }
           ],
-          "away_goals": [],
-          "home_goals_summary": "Noah Okafor 09' (assist: Dominic Calvert-Lewin), Sean Longstaff 24' (assist: Ao Tanaka)",
-          "away_goals_summary": "",
+          "away_goals": [
+            {
+              "minute": "80'",
+              "scorer": "Charly Alcaraz",
+              "assist": null,
+              "type": "G"
+            }
+          ],
+          "home_goals_summary": "Noah Okafor 09' (assist: Dominic Calvert-Lewin), Sean Longstaff 24' (assist: Ao Tanaka), Dominic Calvert-Lewin 45'",
+          "away_goals_summary": "Charly Alcaraz 80'",
           "kickoff": "2027-01-01T20:00:00Z",
-          "finished": false,
+          "finished": true,
           "started": true,
-          "minutes": 40,
-          "status": "ONGOING",
-          "clock": "41'"
+          "minutes": 90,
+          "status": "FT"
         },
         {
           "id": 184,

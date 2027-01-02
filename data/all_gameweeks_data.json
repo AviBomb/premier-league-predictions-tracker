@@ -706340,8 +706340,8 @@
         "away": "Everton",
         "home_logo": "https://resources.premierleague.com/premierleague/badges/70/t2.png",
         "away_logo": "https://resources.premierleague.com/premierleague/badges/70/t11.png",
-        "home_act": 2,
-        "away_act": 0,
+        "home_act": 3,
+        "away_act": 1,
         "home_goals": [
           {
             "minute": "09'",
@@ -706354,17 +706354,29 @@
             "scorer": "Sean Longstaff",
             "assist": "Ao Tanaka",
             "type": "G"
+          },
+          {
+            "minute": "45'",
+            "scorer": "Dominic Calvert-Lewin",
+            "assist": null,
+            "type": "G"
           }
         ],
-        "away_goals": [],
-        "home_goals_summary": "Noah Okafor 09' (assist: Dominic Calvert-Lewin), Sean Longstaff 24' (assist: Ao Tanaka)",
-        "away_goals_summary": "",
+        "away_goals": [
+          {
+            "minute": "80'",
+            "scorer": "Charly Alcaraz",
+            "assist": null,
+            "type": "G"
+          }
+        ],
+        "home_goals_summary": "Noah Okafor 09' (assist: Dominic Calvert-Lewin), Sean Longstaff 24' (assist: Ao Tanaka), Dominic Calvert-Lewin 45'",
+        "away_goals_summary": "Charly Alcaraz 80'",
         "kickoff": "2027-01-01T20:00:00Z",
-        "finished": false,
+        "finished": true,
         "started": true,
-        "minutes": 40,
-        "status": "ONGOING",
-        "clock": "41'"
+        "minutes": 90,
+        "status": "FT"
       },
       {
         "id": 184,
@@ -706531,6 +706543,1364 @@
     ],
     "audited_records": [
       {
+        "comment_id": "Ugxt6pa0GlrdbaSE4Z14AaABAg",
+        "author": "@xvector6974",
+        "channel_url": "http://www.youtube.com/@xvector6974",
+        "published_at": "2027-01-02T01:18:10Z",
+        "updated_at": "2027-01-02T01:18:10Z",
+        "submission_gmt": "2027-01-02 01:18:10 GMT",
+        "updated_gmt": "2027-01-02 01:18:10 GMT",
+        "edit_delta_str": "",
+        "lateness_str": "",
+        "timing_analysis": "Submitted 5h 18m before earliest kickoff (2027-01-02 01:18:10 GMT)",
+        "is_edited": false,
+        "has_recorded_diff": false,
+        "status": "Valid",
+        "raw_text": "Brighton 1 Man United 2\nArsenal 5 Ipswich 1\nBrentford 1 Crystal Palace 1\nLiverpool 1 Coventry 0\nNottingham Forest 1 Fulham 1\nSunderland 2 Hull City 1\nBournemouth 2 Aston Villa 3\nChelsea 4 Newcastle 2\nMan City 3 Tottenham 1",
+        "original_comment_text": "Brighton 1 Man United 2\nArsenal 5 Ipswich 1\nBrentford 1 Crystal Palace 1\nLiverpool 1 Coventry 0\nNottingham Forest 1 Fulham 1\nSunderland 2 Hull City 1\nBournemouth 2 Aston Villa 3\nChelsea 4 Newcastle 2\nMan City 3 Tottenham 1",
+        "revisions": [],
+        "diff_html": "",
+        "matches_found": 9,
+        "valid_matches_count": 9,
+        "late_matches_count": 0,
+        "exact_scores": 0,
+        "outcome_scores": 0,
+        "total_points": 0,
+        "fixtures": {
+          "Leeds United vs Everton": {
+            "pred": "N/A",
+            "actual": "3-1",
+            "points": 0,
+            "result": "No Prediction",
+            "is_late": true
+          },
+          "Brighton & Hove Albion vs Manchester United": {
+            "pred": "1-2",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Arsenal vs Ipswich Town": {
+            "pred": "5-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Brentford vs Crystal Palace": {
+            "pred": "1-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Liverpool vs Coventry City": {
+            "pred": "1-0",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Nottingham Forest vs Fulham": {
+            "pred": "1-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Sunderland vs Hull City": {
+            "pred": "2-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "AFC Bournemouth vs Aston Villa": {
+            "pred": "2-3",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Chelsea vs Newcastle United": {
+            "pred": "4-2",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Manchester City vs Tottenham Hotspur": {
+            "pred": "3-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          }
+        }
+      },
+      {
+        "comment_id": "Ugx7P17qWo23pjqxQgJ4AaABAg",
+        "author": "@edi0157",
+        "channel_url": "http://www.youtube.com/@edi0157",
+        "published_at": "2027-01-02T00:42:11Z",
+        "updated_at": "2027-01-02T00:42:11Z",
+        "submission_gmt": "2027-01-02 00:42:11 GMT",
+        "updated_gmt": "2027-01-02 00:42:11 GMT",
+        "edit_delta_str": "",
+        "lateness_str": "",
+        "timing_analysis": "Submitted 4h 42m before earliest kickoff (2027-01-02 00:42:11 GMT)",
+        "is_edited": false,
+        "has_recorded_diff": false,
+        "status": "Valid",
+        "raw_text": "Happy New Year lads! And….it turns out I build on my best performance yet (11p) by forgetting the first match lol (would have gone Everton anyway). Naming the bear after Penfold would be equal parts cool and a bit weird imo, not that he s not super dedicated but just weird to name it like an actual person, maybe put in just “Connor”? Or maybe whoever wins the predictions table gets to pick the name? Anyway, here are the rest of the predictions:\n\nBrighton 1-2 Manchester United (as you said they ARE riding high and it s a weird forfeit, everyone besides United fans hopes they lose though!)\nArsenal 2-1 Ipswich\nBrentford 1-1 Palace\nLiverpool 2-0 Coventry \nForest 1-1 Fulham\nSunderland 1-2 Hull\nBournemouth 1-3 Aston Villa\nChelsea 3-1 Newcastle\nManchester City 1-1 Spurs",
+        "original_comment_text": "Happy New Year lads! And….it turns out I build on my best performance yet (11p) by forgetting the first match lol (would have gone Everton anyway). Naming the bear after Penfold would be equal parts cool and a bit weird imo, not that he s not super dedicated but just weird to name it like an actual person, maybe put in just “Connor”? Or maybe whoever wins the predictions table gets to pick the name? Anyway, here are the rest of the predictions:\n\nBrighton 1-2 Manchester United (as you said they ARE riding high and it s a weird forfeit, everyone besides United fans hopes they lose though!)\nArsenal 2-1 Ipswich\nBrentford 1-1 Palace\nLiverpool 2-0 Coventry \nForest 1-1 Fulham\nSunderland 1-2 Hull\nBournemouth 1-3 Aston Villa\nChelsea 3-1 Newcastle\nManchester City 1-1 Spurs",
+        "revisions": [],
+        "diff_html": "",
+        "matches_found": 9,
+        "valid_matches_count": 9,
+        "late_matches_count": 0,
+        "exact_scores": 0,
+        "outcome_scores": 0,
+        "total_points": 0,
+        "fixtures": {
+          "Leeds United vs Everton": {
+            "pred": "N/A",
+            "actual": "3-1",
+            "points": 0,
+            "result": "No Prediction",
+            "is_late": true
+          },
+          "Brighton & Hove Albion vs Manchester United": {
+            "pred": "1-2",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Arsenal vs Ipswich Town": {
+            "pred": "2-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Brentford vs Crystal Palace": {
+            "pred": "1-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Liverpool vs Coventry City": {
+            "pred": "2-0",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Nottingham Forest vs Fulham": {
+            "pred": "1-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Sunderland vs Hull City": {
+            "pred": "1-2",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "AFC Bournemouth vs Aston Villa": {
+            "pred": "1-3",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Chelsea vs Newcastle United": {
+            "pred": "3-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Manchester City vs Tottenham Hotspur": {
+            "pred": "1-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          }
+        }
+      },
+      {
+        "comment_id": "Ugx7xX8ITC7OvxHzdPt4AaABAg",
+        "author": "@isaiahcys16",
+        "channel_url": "http://www.youtube.com/@isaiahcys16",
+        "published_at": "2027-01-02T00:33:33Z",
+        "updated_at": "2027-01-02T00:33:33Z",
+        "submission_gmt": "2027-01-02 00:33:33 GMT",
+        "updated_gmt": "2027-01-02 00:33:33 GMT",
+        "edit_delta_str": "",
+        "lateness_str": "",
+        "timing_analysis": "Submitted 4h 33m before earliest kickoff (2027-01-02 00:33:33 GMT)",
+        "is_edited": false,
+        "has_recorded_diff": false,
+        "status": "Valid",
+        "raw_text": "Brighton 2-1 Man United\nSunderland 2-0 Hull\nArsenal 3-0 Ipswich\nLiverpool 5-1 Coventry\nBrentford 2-0 Palace\nForest 3-1 Fulham\nBournemouth 1-2 Aston Villa\nChelsea 3-1 Newcastle \nMan City 2-2 Spurs",
+        "original_comment_text": "Brighton 2-1 Man United\nSunderland 2-0 Hull\nArsenal 3-0 Ipswich\nLiverpool 5-1 Coventry\nBrentford 2-0 Palace\nForest 3-1 Fulham\nBournemouth 1-2 Aston Villa\nChelsea 3-1 Newcastle \nMan City 2-2 Spurs",
+        "revisions": [],
+        "diff_html": "",
+        "matches_found": 9,
+        "valid_matches_count": 9,
+        "late_matches_count": 0,
+        "exact_scores": 0,
+        "outcome_scores": 0,
+        "total_points": 0,
+        "fixtures": {
+          "Leeds United vs Everton": {
+            "pred": "N/A",
+            "actual": "3-1",
+            "points": 0,
+            "result": "No Prediction",
+            "is_late": true
+          },
+          "Brighton & Hove Albion vs Manchester United": {
+            "pred": "2-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Arsenal vs Ipswich Town": {
+            "pred": "3-0",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Brentford vs Crystal Palace": {
+            "pred": "2-0",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Liverpool vs Coventry City": {
+            "pred": "5-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Nottingham Forest vs Fulham": {
+            "pred": "3-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Sunderland vs Hull City": {
+            "pred": "2-0",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "AFC Bournemouth vs Aston Villa": {
+            "pred": "1-2",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Chelsea vs Newcastle United": {
+            "pred": "3-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Manchester City vs Tottenham Hotspur": {
+            "pred": "2-2",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          }
+        }
+      },
+      {
+        "comment_id": "UgyR9ueXNQUMN96VuUt4AaABAg",
+        "author": "@francisconobre19",
+        "channel_url": "http://www.youtube.com/@francisconobre19",
+        "published_at": "2027-01-02T00:27:13Z",
+        "updated_at": "2027-01-02T00:27:13Z",
+        "submission_gmt": "2027-01-02 00:27:13 GMT",
+        "updated_gmt": "2027-01-02 00:27:13 GMT",
+        "edit_delta_str": "",
+        "lateness_str": "",
+        "timing_analysis": "Submitted 4h 27m before earliest kickoff (2027-01-02 00:27:13 GMT)",
+        "is_edited": false,
+        "has_recorded_diff": false,
+        "status": "Valid",
+        "raw_text": "Brighton 2 Man United 0\nArsenal 2 Ipswich 0\nBrentford 1 Crystal Palace 2\nLiverpool 3 Coventry 1\nNottingham Forest 0 Fulham 0\nSunderland 2 Hull City 1\nBournemouth 1 Aston Villa 3\nChelsea 2 Newcastle 3\nMan City 1 Tottenham 1",
+        "original_comment_text": "Brighton 2 Man United 0\nArsenal 2 Ipswich 0\nBrentford 1 Crystal Palace 2\nLiverpool 3 Coventry 1\nNottingham Forest 0 Fulham 0\nSunderland 2 Hull City 1\nBournemouth 1 Aston Villa 3\nChelsea 2 Newcastle 3\nMan City 1 Tottenham 1",
+        "revisions": [],
+        "diff_html": "",
+        "matches_found": 9,
+        "valid_matches_count": 9,
+        "late_matches_count": 0,
+        "exact_scores": 0,
+        "outcome_scores": 0,
+        "total_points": 0,
+        "fixtures": {
+          "Leeds United vs Everton": {
+            "pred": "N/A",
+            "actual": "3-1",
+            "points": 0,
+            "result": "No Prediction",
+            "is_late": true
+          },
+          "Brighton & Hove Albion vs Manchester United": {
+            "pred": "2-0",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Arsenal vs Ipswich Town": {
+            "pred": "2-0",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Brentford vs Crystal Palace": {
+            "pred": "1-2",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Liverpool vs Coventry City": {
+            "pred": "3-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Nottingham Forest vs Fulham": {
+            "pred": "0-0",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Sunderland vs Hull City": {
+            "pred": "2-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "AFC Bournemouth vs Aston Villa": {
+            "pred": "1-3",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Chelsea vs Newcastle United": {
+            "pred": "2-3",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Manchester City vs Tottenham Hotspur": {
+            "pred": "1-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          }
+        }
+      },
+      {
+        "comment_id": "UgwW85y7tR2vJCmpEjd4AaABAg",
+        "author": "@nonstoptown6461",
+        "channel_url": "http://www.youtube.com/@nonstoptown6461",
+        "published_at": "2027-01-02T00:03:33Z",
+        "updated_at": "2027-01-02T00:03:33Z",
+        "submission_gmt": "2027-01-02 00:03:33 GMT",
+        "updated_gmt": "2027-01-02 00:03:33 GMT",
+        "edit_delta_str": "",
+        "lateness_str": "",
+        "timing_analysis": "Submitted 4h 3m before earliest kickoff (2027-01-02 00:03:33 GMT)",
+        "is_edited": false,
+        "has_recorded_diff": false,
+        "status": "Valid",
+        "raw_text": "Shit I forgot there was a game today. \nPrediction GW19\nBrighton 1-2 Man UTD\nLiverpool 4-1 Coventry\nArsenal 3-0 Ipswich \nBrentford 2-0 Crystal Palace\nForest 1-1 Fulham\nSunderland 2-2 Hull \nBournemouth 3-1 Aston Villa\nChelsea 1-2 Newcastle\nMan City 2-0 Tottenham",
+        "original_comment_text": "Shit I forgot there was a game today. \nPrediction GW19\nBrighton 1-2 Man UTD\nLiverpool 4-1 Coventry\nArsenal 3-0 Ipswich \nBrentford 2-0 Crystal Palace\nForest 1-1 Fulham\nSunderland 2-2 Hull \nBournemouth 3-1 Aston Villa\nChelsea 1-2 Newcastle\nMan City 2-0 Tottenham",
+        "revisions": [],
+        "diff_html": "",
+        "matches_found": 9,
+        "valid_matches_count": 9,
+        "late_matches_count": 0,
+        "exact_scores": 0,
+        "outcome_scores": 0,
+        "total_points": 0,
+        "fixtures": {
+          "Leeds United vs Everton": {
+            "pred": "N/A",
+            "actual": "3-1",
+            "points": 0,
+            "result": "No Prediction",
+            "is_late": true
+          },
+          "Brighton & Hove Albion vs Manchester United": {
+            "pred": "1-2",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Arsenal vs Ipswich Town": {
+            "pred": "3-0",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Brentford vs Crystal Palace": {
+            "pred": "2-0",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Liverpool vs Coventry City": {
+            "pred": "4-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Nottingham Forest vs Fulham": {
+            "pred": "1-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Sunderland vs Hull City": {
+            "pred": "2-2",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "AFC Bournemouth vs Aston Villa": {
+            "pred": "3-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Chelsea vs Newcastle United": {
+            "pred": "1-2",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Manchester City vs Tottenham Hotspur": {
+            "pred": "2-0",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          }
+        }
+      },
+      {
+        "comment_id": "UgyWliVjM3uOKxAeu1x4AaABAg",
+        "author": "@BodgeItandLegItStudios",
+        "channel_url": "http://www.youtube.com/@BodgeItandLegItStudios",
+        "published_at": "2027-01-01T23:48:20Z",
+        "updated_at": "2027-01-01T23:48:20Z",
+        "submission_gmt": "2027-01-01 23:48:20 GMT",
+        "updated_gmt": "2027-01-01 23:48:20 GMT",
+        "edit_delta_str": "",
+        "lateness_str": "",
+        "timing_analysis": "Submitted 3h 48m before earliest kickoff (2027-01-01 23:48:20 GMT)",
+        "is_edited": false,
+        "has_recorded_diff": false,
+        "status": "Valid",
+        "raw_text": "Appreciate that I'm here after the Leeds game, but if I could get the rest of my predictions in that'd be great.\nBrighton 2 - 1 Manchester United\nArsenal 3 - 0 Ipswich\nBrentford 2 - 1 Palace\nLiverpool 3 - 1 Coventry\nForest 1 - 1 Fulham \nSunderland 2 - 1 Hull\nBournemouth 1 - 3 Aston Villa\nChelsea 2 - 1 Newcastle\nManchester City 2 - 2 Spurs",
+        "original_comment_text": "Appreciate that I'm here after the Leeds game, but if I could get the rest of my predictions in that'd be great.\nBrighton 2 - 1 Manchester United\nArsenal 3 - 0 Ipswich\nBrentford 2 - 1 Palace\nLiverpool 3 - 1 Coventry\nForest 1 - 1 Fulham \nSunderland 2 - 1 Hull\nBournemouth 1 - 3 Aston Villa\nChelsea 2 - 1 Newcastle\nManchester City 2 - 2 Spurs",
+        "revisions": [],
+        "diff_html": "",
+        "matches_found": 9,
+        "valid_matches_count": 9,
+        "late_matches_count": 0,
+        "exact_scores": 0,
+        "outcome_scores": 0,
+        "total_points": 0,
+        "fixtures": {
+          "Leeds United vs Everton": {
+            "pred": "N/A",
+            "actual": "3-1",
+            "points": 0,
+            "result": "No Prediction",
+            "is_late": true
+          },
+          "Brighton & Hove Albion vs Manchester United": {
+            "pred": "2-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Arsenal vs Ipswich Town": {
+            "pred": "3-0",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Brentford vs Crystal Palace": {
+            "pred": "2-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Liverpool vs Coventry City": {
+            "pred": "3-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Nottingham Forest vs Fulham": {
+            "pred": "1-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Sunderland vs Hull City": {
+            "pred": "2-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "AFC Bournemouth vs Aston Villa": {
+            "pred": "1-3",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Chelsea vs Newcastle United": {
+            "pred": "2-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Manchester City vs Tottenham Hotspur": {
+            "pred": "2-2",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          }
+        }
+      },
+      {
+        "comment_id": "UgxSSNN2NEJjuEAyTnF4AaABAg",
+        "author": "@Active-gamer04",
+        "channel_url": "http://www.youtube.com/@Active-gamer04",
+        "published_at": "2027-01-01T23:45:01Z",
+        "updated_at": "2027-01-01T23:45:01Z",
+        "submission_gmt": "2027-01-01 23:45:01 GMT",
+        "updated_gmt": "2027-01-01 23:45:01 GMT",
+        "edit_delta_str": "",
+        "lateness_str": "Late for 1 match(es)",
+        "timing_analysis": "Submitted 2027-01-01 23:45:01 GMT. 1 match(es) voided due to kickoff deadline, remaining matches active.",
+        "is_edited": false,
+        "has_recorded_diff": false,
+        "status": "Valid* (Late for 1 match)",
+        "raw_text": "I missed GW 18 bcuz my phone broke😢\nGW 19\nLeeds 2-1 Everton\nBrighton 4-2united \nSunderland 1-1 hull\nArsenal 3-1 Ipswich \nLiverpool 4-0 Coventry\nBrentford 1-2 palace\nForest 1-2 Fulham\nBournmouth 1-4 Villa\nChelsea 2-2 Newcastle \nMan City 3-3 spurs",
+        "original_comment_text": "I missed GW 18 bcuz my phone broke😢\nGW 19\nLeeds 2-1 Everton\nBrighton 4-2united \nSunderland 1-1 hull\nArsenal 3-1 Ipswich \nLiverpool 4-0 Coventry\nBrentford 1-2 palace\nForest 1-2 Fulham\nBournmouth 1-4 Villa\nChelsea 2-2 Newcastle \nMan City 3-3 spurs",
+        "revisions": [],
+        "diff_html": "",
+        "matches_found": 9,
+        "valid_matches_count": 8,
+        "late_matches_count": 1,
+        "exact_scores": 0,
+        "outcome_scores": 0,
+        "total_points": 0,
+        "fixtures": {
+          "Leeds United vs Everton": {
+            "pred": "2-1",
+            "actual": "3-1",
+            "points": 0,
+            "result": "Void* (Submitted after match kickoff - Not Counted)",
+            "is_late": true
+          },
+          "Brighton & Hove Albion vs Manchester United": {
+            "pred": "4-2",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Arsenal vs Ipswich Town": {
+            "pred": "3-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Brentford vs Crystal Palace": {
+            "pred": "1-2",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Liverpool vs Coventry City": {
+            "pred": "4-0",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Nottingham Forest vs Fulham": {
+            "pred": "1-2",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Sunderland vs Hull City": {
+            "pred": "1-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "AFC Bournemouth vs Aston Villa": {
+            "pred": "N/A",
+            "actual": "TBD",
+            "points": 0,
+            "result": "No Prediction",
+            "is_late": false
+          },
+          "Chelsea vs Newcastle United": {
+            "pred": "2-2",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Manchester City vs Tottenham Hotspur": {
+            "pred": "3-3",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          }
+        }
+      },
+      {
+        "comment_id": "UgxDnMprn82NAivP9qx4AaABAg",
+        "author": "@Dr.CHANCHO",
+        "channel_url": "http://www.youtube.com/@Dr.CHANCHO",
+        "published_at": "2027-01-01T23:09:56Z",
+        "updated_at": "2027-01-01T23:09:56Z",
+        "submission_gmt": "2027-01-01 23:09:56 GMT",
+        "updated_gmt": "2027-01-01 23:09:56 GMT",
+        "edit_delta_str": "",
+        "lateness_str": "Late for 1 match(es)",
+        "timing_analysis": "Submitted 2027-01-01 23:09:56 GMT. 1 match(es) voided due to kickoff deadline, remaining matches active.",
+        "is_edited": false,
+        "has_recorded_diff": false,
+        "status": "Valid* (Late for 1 match)",
+        "raw_text": "Leeds 3 - 1 Everton (already played :/)\nBrighton 3 - 0 Man U\nArsenal 2 - 1 Ipswich\nLiverpool 3 - 1 Coventry\nBrentford 2 - 0 Crystal Palace\nForest 1 - 0 Fulham\nSunderland 0 - 1 Hull\nBournemouth 1 - 1 Aston Villa\nChelsea 0 - 2 Newcastle\nMan City 1 - 3 Spurs",
+        "original_comment_text": "Leeds 3 - 1 Everton (already played :/)\nBrighton 3 - 0 Man U\nArsenal 2 - 1 Ipswich\nLiverpool 3 - 1 Coventry\nBrentford 2 - 0 Crystal Palace\nForest 1 - 0 Fulham\nSunderland 0 - 1 Hull\nBournemouth 1 - 1 Aston Villa\nChelsea 0 - 2 Newcastle\nMan City 1 - 3 Spurs",
+        "revisions": [],
+        "diff_html": "",
+        "matches_found": 10,
+        "valid_matches_count": 9,
+        "late_matches_count": 1,
+        "exact_scores": 0,
+        "outcome_scores": 0,
+        "total_points": 0,
+        "fixtures": {
+          "Leeds United vs Everton": {
+            "pred": "3-1",
+            "actual": "3-1",
+            "points": 0,
+            "result": "Void* (Submitted after match kickoff - Not Counted)",
+            "is_late": true
+          },
+          "Brighton & Hove Albion vs Manchester United": {
+            "pred": "3-0",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Arsenal vs Ipswich Town": {
+            "pred": "2-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Brentford vs Crystal Palace": {
+            "pred": "2-0",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Liverpool vs Coventry City": {
+            "pred": "3-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Nottingham Forest vs Fulham": {
+            "pred": "1-0",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Sunderland vs Hull City": {
+            "pred": "0-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "AFC Bournemouth vs Aston Villa": {
+            "pred": "1-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Chelsea vs Newcastle United": {
+            "pred": "0-2",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Manchester City vs Tottenham Hotspur": {
+            "pred": "1-3",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          }
+        }
+      },
+      {
+        "comment_id": "UgwXVgFssegJ2T2i8Ct4AaABAg",
+        "author": "@F21SP205UTMFKT",
+        "channel_url": "http://www.youtube.com/@F21SP205UTMFKT",
+        "published_at": "2027-01-01T22:37:07Z",
+        "updated_at": "2027-01-01T22:37:07Z",
+        "submission_gmt": "2027-01-01 22:37:07 GMT",
+        "updated_gmt": "2027-01-01 22:37:07 GMT",
+        "edit_delta_str": "",
+        "lateness_str": "",
+        "timing_analysis": "Submitted 2h 37m before earliest kickoff (2027-01-01 22:37:07 GMT)",
+        "is_edited": false,
+        "has_recorded_diff": false,
+        "status": "Valid",
+        "raw_text": "Leeds  Everton \r\nBrighton 2 Man United 1\r\nSunderland 1 Hull 1\r\nArsenal 4 Ipswich 0\r\nLiverpool 2 Coventry 0\r\nBrentford 2 Palace 0\r\nForest 3 Fulham 1\r\nBournemouth 1 Aston Villa 2\r\nChelsea 1 Newcastle 2\r\nMan City 1 Spurs 1",
+        "original_comment_text": "Leeds  Everton \r\nBrighton 2 Man United 1\r\nSunderland 1 Hull 1\r\nArsenal 4 Ipswich 0\r\nLiverpool 2 Coventry 0\r\nBrentford 2 Palace 0\r\nForest 3 Fulham 1\r\nBournemouth 1 Aston Villa 2\r\nChelsea 1 Newcastle 2\r\nMan City 1 Spurs 1",
+        "revisions": [],
+        "diff_html": "",
+        "matches_found": 9,
+        "valid_matches_count": 9,
+        "late_matches_count": 0,
+        "exact_scores": 0,
+        "outcome_scores": 0,
+        "total_points": 0,
+        "fixtures": {
+          "Leeds United vs Everton": {
+            "pred": "N/A",
+            "actual": "3-1",
+            "points": 0,
+            "result": "No Prediction",
+            "is_late": true
+          },
+          "Brighton & Hove Albion vs Manchester United": {
+            "pred": "2-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Arsenal vs Ipswich Town": {
+            "pred": "4-0",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Brentford vs Crystal Palace": {
+            "pred": "2-0",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Liverpool vs Coventry City": {
+            "pred": "2-0",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Nottingham Forest vs Fulham": {
+            "pred": "3-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Sunderland vs Hull City": {
+            "pred": "1-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "AFC Bournemouth vs Aston Villa": {
+            "pred": "1-2",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Chelsea vs Newcastle United": {
+            "pred": "1-2",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Manchester City vs Tottenham Hotspur": {
+            "pred": "1-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          }
+        }
+      },
+      {
+        "comment_id": "UgzFdcVr3RXS59ymr7x4AaABAg",
+        "author": "@choj619",
+        "channel_url": "http://www.youtube.com/@choj619",
+        "published_at": "2027-01-01T22:17:24Z",
+        "updated_at": "2027-01-01T22:17:24Z",
+        "submission_gmt": "2027-01-01 22:17:24 GMT",
+        "updated_gmt": "2027-01-01 22:17:24 GMT",
+        "edit_delta_str": "",
+        "lateness_str": "",
+        "timing_analysis": "Submitted 2h 17m before earliest kickoff (2027-01-01 22:17:24 GMT)",
+        "is_edited": false,
+        "has_recorded_diff": false,
+        "status": "Valid",
+        "raw_text": "Late Predictions\nBrighton 2 Man United 3\nSunderland 0 Hull City 1\nArsenal 2 Ipswich 0\nLiverpool 3 Coventry 1\nBrentford 1 Crystal Palace 1\nNottingham Forest 1 Fulham 1\nBournemouth 0 Aston Villa 2\nChelsea 2 Newcastle 1\nMan City 2 Spurs 2",
+        "original_comment_text": "Late Predictions\nBrighton 2 Man United 3\nSunderland 0 Hull City 1\nArsenal 2 Ipswich 0\nLiverpool 3 Coventry 1\nBrentford 1 Crystal Palace 1\nNottingham Forest 1 Fulham 1\nBournemouth 0 Aston Villa 2\nChelsea 2 Newcastle 1\nMan City 2 Spurs 2",
+        "revisions": [],
+        "diff_html": "",
+        "matches_found": 9,
+        "valid_matches_count": 9,
+        "late_matches_count": 0,
+        "exact_scores": 0,
+        "outcome_scores": 0,
+        "total_points": 0,
+        "fixtures": {
+          "Leeds United vs Everton": {
+            "pred": "N/A",
+            "actual": "3-1",
+            "points": 0,
+            "result": "No Prediction",
+            "is_late": true
+          },
+          "Brighton & Hove Albion vs Manchester United": {
+            "pred": "2-3",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Arsenal vs Ipswich Town": {
+            "pred": "2-0",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Brentford vs Crystal Palace": {
+            "pred": "1-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Liverpool vs Coventry City": {
+            "pred": "3-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Nottingham Forest vs Fulham": {
+            "pred": "1-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Sunderland vs Hull City": {
+            "pred": "0-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "AFC Bournemouth vs Aston Villa": {
+            "pred": "0-2",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Chelsea vs Newcastle United": {
+            "pred": "2-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Manchester City vs Tottenham Hotspur": {
+            "pred": "2-2",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          }
+        }
+      },
+      {
+        "comment_id": "Ugz6F8WhSXawCRUeenl4AaABAg",
+        "author": "@P-Rex2844",
+        "channel_url": "http://www.youtube.com/@P-Rex2844",
+        "published_at": "2027-01-01T21:56:05Z",
+        "updated_at": "2027-01-01T21:56:05Z",
+        "submission_gmt": "2027-01-01 21:56:05 GMT",
+        "updated_gmt": "2027-01-01 21:56:05 GMT",
+        "edit_delta_str": "",
+        "lateness_str": "Late for 1 match(es)",
+        "timing_analysis": "Submitted 2027-01-01 21:56:05 GMT. 1 match(es) voided due to kickoff deadline, remaining matches active.",
+        "is_edited": false,
+        "has_recorded_diff": false,
+        "status": "Valid* (Late for 1 match)",
+        "raw_text": "Leeds 0-0 Everton\nBrighton 2-1 Man Utd\nArsenal 3-1 Ipswich\nBrentford 2-0 Palace\nLiverpool 3-0 Coventry\nForest 1-1 Fulham\nSunderland 0-1 Hull\nBournemouth 1-2 Villa\nChelsea 3-1 Newcastle\nMan City 2-2 Spurs",
+        "original_comment_text": "Leeds 0-0 Everton\nBrighton 2-1 Man Utd\nArsenal 3-1 Ipswich\nBrentford 2-0 Palace\nLiverpool 3-0 Coventry\nForest 1-1 Fulham\nSunderland 0-1 Hull\nBournemouth 1-2 Villa\nChelsea 3-1 Newcastle\nMan City 2-2 Spurs",
+        "revisions": [],
+        "diff_html": "",
+        "matches_found": 10,
+        "valid_matches_count": 9,
+        "late_matches_count": 1,
+        "exact_scores": 0,
+        "outcome_scores": 0,
+        "total_points": 0,
+        "fixtures": {
+          "Leeds United vs Everton": {
+            "pred": "0-0",
+            "actual": "3-1",
+            "points": 0,
+            "result": "Void* (Submitted after match kickoff - Not Counted)",
+            "is_late": true
+          },
+          "Brighton & Hove Albion vs Manchester United": {
+            "pred": "2-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Arsenal vs Ipswich Town": {
+            "pred": "3-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Brentford vs Crystal Palace": {
+            "pred": "2-0",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Liverpool vs Coventry City": {
+            "pred": "3-0",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Nottingham Forest vs Fulham": {
+            "pred": "1-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Sunderland vs Hull City": {
+            "pred": "0-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "AFC Bournemouth vs Aston Villa": {
+            "pred": "1-2",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Chelsea vs Newcastle United": {
+            "pred": "3-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Manchester City vs Tottenham Hotspur": {
+            "pred": "2-2",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          }
+        }
+      },
+      {
+        "comment_id": "UgwCnrTuMjHaPhXSfGx4AaABAg",
+        "author": "@HangZhoulo",
+        "channel_url": "http://www.youtube.com/@HangZhoulo",
+        "published_at": "2027-01-01T21:54:56Z",
+        "updated_at": "2027-01-01T21:54:56Z",
+        "submission_gmt": "2027-01-01 21:54:56 GMT",
+        "updated_gmt": "2027-01-01 21:54:56 GMT",
+        "edit_delta_str": "",
+        "lateness_str": "",
+        "timing_analysis": "Submitted 1h 54m before earliest kickoff (2027-01-01 21:54:56 GMT)",
+        "is_edited": false,
+        "has_recorded_diff": false,
+        "status": "Valid",
+        "raw_text": "Brighton vs Man U: 3-1\r\nArsenal vs Ipswich: 3-1\r\nBrentford vs Palace: 2-0\r\nLiverpool vs Coventry: 6-0\r\nNottingham vs Fulham: 1-1\r\nSunderland vs Hull: 1-0\r\nBournemouth vs Villa: 2-3\r\nChelsea vs Newcastle: 2-1\r\nMan City vs Spurs: 2-1",
+        "original_comment_text": "Brighton vs Man U: 3-1\r\nArsenal vs Ipswich: 3-1\r\nBrentford vs Palace: 2-0\r\nLiverpool vs Coventry: 6-0\r\nNottingham vs Fulham: 1-1\r\nSunderland vs Hull: 1-0\r\nBournemouth vs Villa: 2-3\r\nChelsea vs Newcastle: 2-1\r\nMan City vs Spurs: 2-1",
+        "revisions": [],
+        "diff_html": "",
+        "matches_found": 9,
+        "valid_matches_count": 9,
+        "late_matches_count": 0,
+        "exact_scores": 0,
+        "outcome_scores": 0,
+        "total_points": 0,
+        "fixtures": {
+          "Leeds United vs Everton": {
+            "pred": "N/A",
+            "actual": "3-1",
+            "points": 0,
+            "result": "No Prediction",
+            "is_late": true
+          },
+          "Brighton & Hove Albion vs Manchester United": {
+            "pred": "3-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Arsenal vs Ipswich Town": {
+            "pred": "3-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Brentford vs Crystal Palace": {
+            "pred": "2-0",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Liverpool vs Coventry City": {
+            "pred": "6-0",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Nottingham Forest vs Fulham": {
+            "pred": "1-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Sunderland vs Hull City": {
+            "pred": "1-0",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "AFC Bournemouth vs Aston Villa": {
+            "pred": "2-3",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Chelsea vs Newcastle United": {
+            "pred": "2-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Manchester City vs Tottenham Hotspur": {
+            "pred": "2-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          }
+        }
+      },
+      {
+        "comment_id": "UgySB7ox8U89tIfuYpN4AaABAg",
+        "author": "@keelanduffy6024",
+        "channel_url": "http://www.youtube.com/@keelanduffy6024",
+        "published_at": "2027-01-01T21:54:43Z",
+        "updated_at": "2027-01-01T21:54:43Z",
+        "submission_gmt": "2027-01-01 21:54:43 GMT",
+        "updated_gmt": "2027-01-01 21:54:43 GMT",
+        "edit_delta_str": "",
+        "lateness_str": "Late for 1 match(es)",
+        "timing_analysis": "Submitted 2027-01-01 21:54:43 GMT. 1 match(es) voided due to kickoff deadline, remaining matches active.",
+        "is_edited": false,
+        "has_recorded_diff": false,
+        "status": "Valid* (Late for 1 match)",
+        "raw_text": "Leeds 2 Everton 0 (too late tho but this was my prediction)\nBrighton 2 Man United 3\nSunderland 2 Hull 0\nArsenal 5 Ipswich 0\nLiverpool 3 Coventry 3\nBrentford 1 Palace 1\nForest 1 Fulham 1\nBournemouth 2 Aston Villa 2\nChelsea 2 Newcastle 1\nMan City 1 Tottenham 2",
+        "original_comment_text": "Leeds 2 Everton 0 (too late tho but this was my prediction)\nBrighton 2 Man United 3\nSunderland 2 Hull 0\nArsenal 5 Ipswich 0\nLiverpool 3 Coventry 3\nBrentford 1 Palace 1\nForest 1 Fulham 1\nBournemouth 2 Aston Villa 2\nChelsea 2 Newcastle 1\nMan City 1 Tottenham 2",
+        "revisions": [],
+        "diff_html": "",
+        "matches_found": 10,
+        "valid_matches_count": 9,
+        "late_matches_count": 1,
+        "exact_scores": 0,
+        "outcome_scores": 0,
+        "total_points": 0,
+        "fixtures": {
+          "Leeds United vs Everton": {
+            "pred": "2-0",
+            "actual": "3-1",
+            "points": 0,
+            "result": "Void* (Submitted after match kickoff - Not Counted)",
+            "is_late": true
+          },
+          "Brighton & Hove Albion vs Manchester United": {
+            "pred": "2-3",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Arsenal vs Ipswich Town": {
+            "pred": "5-0",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Brentford vs Crystal Palace": {
+            "pred": "1-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Liverpool vs Coventry City": {
+            "pred": "3-3",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Nottingham Forest vs Fulham": {
+            "pred": "1-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Sunderland vs Hull City": {
+            "pred": "2-0",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "AFC Bournemouth vs Aston Villa": {
+            "pred": "2-2",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Chelsea vs Newcastle United": {
+            "pred": "2-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Manchester City vs Tottenham Hotspur": {
+            "pred": "1-2",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          }
+        }
+      },
+      {
+        "comment_id": "UgwYTW1h-Oi5Yg_DJg14AaABAg",
+        "author": "@run4ooo",
+        "channel_url": "http://www.youtube.com/@run4ooo",
+        "published_at": "2027-01-01T21:44:14Z",
+        "updated_at": "2027-01-01T21:44:14Z",
+        "submission_gmt": "2027-01-01 21:44:14 GMT",
+        "updated_gmt": "2027-01-01 21:44:14 GMT",
+        "edit_delta_str": "",
+        "lateness_str": "Late for 1 match(es)",
+        "timing_analysis": "Submitted 2027-01-01 21:44:14 GMT. 1 match(es) voided due to kickoff deadline, remaining matches active.",
+        "is_edited": false,
+        "has_recorded_diff": false,
+        "status": "Valid* (Late for 1 match)",
+        "raw_text": "Leeds 3-2 Everton \nBrighton 4-3 Man United \nSunderland 1-1 Hull\nArsenal 3-1 Ipswich \nLiverpool 4-1 Coventry\nBrentford 3-0 Crystal Palace \nForest 2-1 Fulham \nBournemouth 1-0 Aston Villa \nChelsea 2-1 Newcastle \nMan city 1-1 Spurs",
+        "original_comment_text": "Leeds 3-2 Everton \nBrighton 4-3 Man United \nSunderland 1-1 Hull\nArsenal 3-1 Ipswich \nLiverpool 4-1 Coventry\nBrentford 3-0 Crystal Palace \nForest 2-1 Fulham \nBournemouth 1-0 Aston Villa \nChelsea 2-1 Newcastle \nMan city 1-1 Spurs",
+        "revisions": [],
+        "diff_html": "",
+        "matches_found": 10,
+        "valid_matches_count": 9,
+        "late_matches_count": 1,
+        "exact_scores": 0,
+        "outcome_scores": 0,
+        "total_points": 0,
+        "fixtures": {
+          "Leeds United vs Everton": {
+            "pred": "3-2",
+            "actual": "3-1",
+            "points": 0,
+            "result": "Void* (Submitted after match kickoff - Not Counted)",
+            "is_late": true
+          },
+          "Brighton & Hove Albion vs Manchester United": {
+            "pred": "4-3",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Arsenal vs Ipswich Town": {
+            "pred": "3-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Brentford vs Crystal Palace": {
+            "pred": "3-0",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Liverpool vs Coventry City": {
+            "pred": "4-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Nottingham Forest vs Fulham": {
+            "pred": "2-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Sunderland vs Hull City": {
+            "pred": "1-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "AFC Bournemouth vs Aston Villa": {
+            "pred": "1-0",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Chelsea vs Newcastle United": {
+            "pred": "2-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          },
+          "Manchester City vs Tottenham Hotspur": {
+            "pred": "1-1",
+            "actual": "TBD",
+            "points": 0,
+            "result": "Pending",
+            "is_late": false
+          }
+        }
+      },
+      {
         "comment_id": "UgyCHP7QK73PgL51yQl4AaABAg",
         "author": "@thesaltylemon2407",
         "channel_url": "http://www.youtube.com/@thesaltylemon2407",
@@ -706557,7 +707927,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 0,
             "result": "Void* (Submitted after match kickoff - Not Counted)",
             "is_late": true
@@ -706654,7 +708024,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "N/A",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 0,
             "result": "No Prediction",
             "is_late": true
@@ -706751,7 +708121,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "1-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 0,
             "result": "Void* (Submitted after match kickoff - Not Counted)",
             "is_late": true
@@ -706848,7 +708218,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 0,
             "result": "Void* (Submitted after match kickoff - Not Counted)",
             "is_late": true
@@ -706945,7 +708315,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "4-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 0,
             "result": "Void* (Submitted after match kickoff - Not Counted)",
             "is_late": true
@@ -707042,7 +708412,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "N/A",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 0,
             "result": "No Prediction",
             "is_late": true
@@ -707139,7 +708509,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "1-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 0,
             "result": "Void* (Submitted after match kickoff - Not Counted)",
             "is_late": true
@@ -707230,15 +708600,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -707333,7 +708703,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "0-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -707430,7 +708800,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "1-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -707521,15 +708891,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 0,
-        "outcome_scores": 1,
-        "total_points": 1,
+        "exact_scores": 1,
+        "outcome_scores": 0,
+        "total_points": 3,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-1",
-            "actual": "2-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "3-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -707624,7 +708994,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -707715,15 +709085,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 0,
-        "outcome_scores": 1,
-        "total_points": 1,
+        "exact_scores": 1,
+        "outcome_scores": 0,
+        "total_points": 3,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-1",
-            "actual": "2-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "3-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -707812,15 +709182,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 0,
-        "outcome_scores": 1,
-        "total_points": 1,
+        "exact_scores": 1,
+        "outcome_scores": 0,
+        "total_points": 3,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-1",
-            "actual": "2-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "3-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -707909,15 +709279,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 0,
-        "outcome_scores": 1,
-        "total_points": 1,
+        "exact_scores": 1,
+        "outcome_scores": 0,
+        "total_points": 3,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-1",
-            "actual": "2-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "3-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -708012,7 +709382,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -708103,15 +709473,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -708206,7 +709576,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -708303,7 +709673,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -708400,7 +709770,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -708491,15 +709861,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -708594,7 +709964,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -708691,7 +710061,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "1-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -708782,15 +710152,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -708879,15 +710249,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -708982,7 +710352,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -709079,7 +710449,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -709170,15 +710540,15 @@
         "matches_found": 9,
         "valid_matches_count": 9,
         "late_matches_count": 0,
-        "exact_scores": 0,
-        "outcome_scores": 1,
-        "total_points": 1,
+        "exact_scores": 1,
+        "outcome_scores": 0,
+        "total_points": 3,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-1",
-            "actual": "2-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "3-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -709273,7 +710643,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -709370,7 +710740,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -709461,15 +710831,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -709558,15 +710928,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -709661,7 +711031,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -709758,7 +711128,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "1-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -709855,7 +711225,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "N/A",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 0,
             "result": "No Prediction",
             "is_late": false
@@ -709946,15 +711316,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 0,
-        "outcome_scores": 1,
-        "total_points": 1,
+        "exact_scores": 1,
+        "outcome_scores": 0,
+        "total_points": 3,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-1",
-            "actual": "2-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "3-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -710049,7 +711419,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -710140,15 +711510,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -710237,15 +711607,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -710340,7 +711710,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -710437,7 +711807,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "1-2",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -710528,15 +711898,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 0,
-        "outcome_scores": 1,
-        "total_points": 1,
+        "exact_scores": 1,
+        "outcome_scores": 0,
+        "total_points": 3,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-1",
-            "actual": "2-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "3-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -710631,7 +712001,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -710722,15 +712092,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -710819,15 +712189,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -710916,15 +712286,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -711013,15 +712383,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 0,
-        "outcome_scores": 1,
-        "total_points": 1,
+        "exact_scores": 1,
+        "outcome_scores": 0,
+        "total_points": 3,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-1",
-            "actual": "2-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "3-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -711110,15 +712480,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -711207,15 +712577,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -711304,15 +712674,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -711401,15 +712771,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -711498,15 +712868,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -711601,7 +712971,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -711698,7 +713068,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "4-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -711795,7 +713165,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -711892,7 +713262,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -711989,7 +713359,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -712080,15 +713450,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -712183,7 +713553,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "1-2",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -712280,7 +713650,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "1-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -712371,15 +713741,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -712474,7 +713844,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "0-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -712571,7 +713941,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -712668,7 +714038,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -712759,15 +714129,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 0,
-        "outcome_scores": 1,
-        "total_points": 1,
+        "exact_scores": 1,
+        "outcome_scores": 0,
+        "total_points": 3,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-1",
-            "actual": "2-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "3-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -712856,15 +714226,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 0,
-        "outcome_scores": 1,
-        "total_points": 1,
+        "exact_scores": 1,
+        "outcome_scores": 0,
+        "total_points": 3,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-1",
-            "actual": "2-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "3-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -712959,7 +714329,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -713050,15 +714420,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -713153,7 +714523,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -713250,7 +714620,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "1-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -713341,15 +714711,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -713438,15 +714808,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -713535,15 +714905,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -713632,15 +715002,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 0,
-        "outcome_scores": 1,
-        "total_points": 1,
+        "exact_scores": 1,
+        "outcome_scores": 0,
+        "total_points": 3,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-1",
-            "actual": "2-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "3-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -713735,7 +715105,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "1-2",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -713826,15 +715196,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -713929,7 +715299,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-2",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -714026,7 +715396,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "1-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -714117,15 +715487,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -714214,15 +715584,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -714311,15 +715681,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -714414,7 +715784,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "1-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -714505,15 +715875,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -714608,7 +715978,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -714705,7 +716075,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "1-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -714802,7 +716172,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "1-2",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -714899,7 +716269,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "5-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -714996,7 +716366,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -715093,7 +716463,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "0-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -715190,7 +716560,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -715281,15 +716651,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -715378,15 +716748,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -715481,7 +716851,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-3",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -715572,15 +716942,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 0,
-        "outcome_scores": 1,
-        "total_points": 1,
+        "exact_scores": 1,
+        "outcome_scores": 0,
+        "total_points": 3,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-1",
-            "actual": "2-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "3-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -715675,7 +717045,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -715772,7 +717142,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -715869,7 +717239,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -715960,15 +717330,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -716057,15 +717427,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -716154,15 +717524,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -716257,7 +717627,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "1-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -716354,7 +717724,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -716445,15 +717815,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -716542,15 +717912,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -716639,15 +718009,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 0,
-        "outcome_scores": 1,
-        "total_points": 1,
+        "exact_scores": 1,
+        "outcome_scores": 0,
+        "total_points": 3,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-1",
-            "actual": "2-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "3-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -716742,7 +718112,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -716839,7 +718209,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -716936,7 +718306,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -717027,15 +718397,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -717124,15 +718494,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -717221,15 +718591,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -717318,15 +718688,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 0,
-        "outcome_scores": 1,
-        "total_points": 1,
+        "exact_scores": 1,
+        "outcome_scores": 0,
+        "total_points": 3,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-1",
-            "actual": "2-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "3-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -717421,7 +718791,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -717518,7 +718888,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "1-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -717615,7 +718985,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "1-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -717706,15 +719076,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -717809,7 +719179,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -717900,15 +719270,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -718003,7 +719373,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -718100,7 +719470,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -718191,15 +719561,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -718288,15 +719658,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 0,
-        "outcome_scores": 1,
-        "total_points": 1,
+        "exact_scores": 1,
+        "outcome_scores": 0,
+        "total_points": 3,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-1",
-            "actual": "2-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "3-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -718385,15 +719755,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -718488,7 +719858,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -718585,7 +719955,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "4-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -718682,7 +720052,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "0-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -718779,7 +720149,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "1-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -718876,7 +720246,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -718973,7 +720343,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -719070,7 +720440,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -719161,15 +720531,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -719258,15 +720628,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -719361,7 +720731,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -719452,15 +720822,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 0,
-        "outcome_scores": 1,
-        "total_points": 1,
+        "exact_scores": 1,
+        "outcome_scores": 0,
+        "total_points": 3,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-1",
-            "actual": "2-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "3-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -719555,7 +720925,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -719652,7 +721022,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "1-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -719743,15 +721113,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 0,
-        "outcome_scores": 1,
-        "total_points": 1,
+        "exact_scores": 1,
+        "outcome_scores": 0,
+        "total_points": 3,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-1",
-            "actual": "2-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "3-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -719840,15 +721210,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -719937,15 +721307,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -720034,15 +721404,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -720131,15 +721501,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -720234,7 +721604,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -720325,15 +721695,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -720428,7 +721798,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -720525,7 +721895,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -720622,7 +721992,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "1-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -720713,15 +722083,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -720810,15 +722180,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -720913,7 +722283,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -721010,7 +722380,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "1-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -721101,15 +722471,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -721204,7 +722574,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -721301,7 +722671,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -721398,7 +722768,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "1-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -721495,7 +722865,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -721592,7 +722962,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -721689,7 +723059,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -721786,7 +723156,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "N/A",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 0,
             "result": "No Prediction",
             "is_late": false
@@ -721877,15 +723247,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -721980,7 +723350,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "4-2",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -722077,7 +723447,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -722174,7 +723544,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "1-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -722271,7 +723641,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-2",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -722362,15 +723732,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 0,
-        "outcome_scores": 1,
-        "total_points": 1,
+        "exact_scores": 1,
+        "outcome_scores": 0,
+        "total_points": 3,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-1",
-            "actual": "2-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "3-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -722465,7 +723835,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "1-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -722556,15 +723926,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -722659,7 +724029,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -722756,7 +724126,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-2",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -722847,15 +724217,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -722950,7 +724320,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -723041,15 +724411,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -723138,15 +724508,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -723235,15 +724605,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -723338,7 +724708,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -723429,15 +724799,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -723526,15 +724896,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -723629,7 +724999,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -723720,15 +725090,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -723823,7 +725193,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -723914,15 +725284,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -724017,7 +725387,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "1-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -724114,7 +725484,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "1-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -724205,15 +725575,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 0,
-        "outcome_scores": 1,
-        "total_points": 1,
+        "exact_scores": 1,
+        "outcome_scores": 0,
+        "total_points": 3,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-1",
-            "actual": "2-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "3-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -724308,7 +725678,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "1-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -724405,7 +725775,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -724496,15 +725866,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -724599,7 +725969,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -724690,15 +726060,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 0,
-        "outcome_scores": 1,
-        "total_points": 1,
+        "exact_scores": 1,
+        "outcome_scores": 0,
+        "total_points": 3,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-1",
-            "actual": "2-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "3-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -724787,15 +726157,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -724890,7 +726260,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "1-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -724987,7 +726357,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "4-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -725078,15 +726448,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -725181,7 +726551,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -725278,7 +726648,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -725369,15 +726739,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -725472,7 +726842,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -725563,15 +726933,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -725660,15 +727030,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -725757,15 +727127,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -725860,7 +727230,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -725951,15 +727321,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 0,
-        "outcome_scores": 1,
-        "total_points": 1,
+        "exact_scores": 1,
+        "outcome_scores": 0,
+        "total_points": 3,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-1",
-            "actual": "2-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "3-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -726048,15 +727418,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -726151,7 +727521,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -726242,15 +727612,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 0,
-        "outcome_scores": 1,
-        "total_points": 1,
+        "exact_scores": 1,
+        "outcome_scores": 0,
+        "total_points": 3,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-1",
-            "actual": "2-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "3-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -726345,7 +727715,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "6-8",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -726436,15 +727806,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -726539,7 +727909,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "1-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -726630,15 +728000,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -726733,7 +728103,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 0,
             "result": "Outcome (Disqualified - Edited Comment)",
             "is_late": false
@@ -726824,15 +728194,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -726921,15 +728291,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -727024,7 +728394,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -727121,7 +728491,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "0-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -727212,15 +728582,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -727309,15 +728679,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -727412,7 +728782,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -727503,15 +728873,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -727600,15 +728970,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -727703,7 +729073,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -727794,15 +729164,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -727891,15 +729261,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 0,
-        "outcome_scores": 1,
-        "total_points": 1,
+        "exact_scores": 1,
+        "outcome_scores": 0,
+        "total_points": 3,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-1",
-            "actual": "2-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "3-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -727988,15 +729358,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 0,
-        "outcome_scores": 1,
-        "total_points": 1,
+        "exact_scores": 1,
+        "outcome_scores": 0,
+        "total_points": 3,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-1",
-            "actual": "2-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "3-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -728091,7 +729461,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -728182,15 +729552,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -728285,7 +729655,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -728376,15 +729746,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 0,
-        "outcome_scores": 1,
-        "total_points": 1,
+        "exact_scores": 1,
+        "outcome_scores": 0,
+        "total_points": 3,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-1",
-            "actual": "2-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "3-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -728473,15 +729843,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 0,
-        "outcome_scores": 1,
-        "total_points": 1,
+        "exact_scores": 1,
+        "outcome_scores": 0,
+        "total_points": 3,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-1",
-            "actual": "2-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "3-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -728576,7 +729946,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "1-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -728667,15 +730037,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -728764,15 +730134,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -728867,7 +730237,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "1-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -728958,15 +730328,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -729055,15 +730425,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 0,
-        "outcome_scores": 1,
-        "total_points": 1,
+        "exact_scores": 1,
+        "outcome_scores": 0,
+        "total_points": 3,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-1",
-            "actual": "2-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "3-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -729158,7 +730528,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -729255,7 +730625,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -729346,15 +730716,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -729443,15 +730813,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 0,
-        "outcome_scores": 1,
-        "total_points": 1,
+        "exact_scores": 1,
+        "outcome_scores": 0,
+        "total_points": 3,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-1",
-            "actual": "2-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "3-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -729546,7 +730916,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -729643,7 +731013,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -729740,7 +731110,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -729837,7 +731207,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -729934,7 +731304,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "0-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -730031,7 +731401,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "1-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -730122,15 +731492,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -730225,7 +731595,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "1-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -730316,15 +731686,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -730419,7 +731789,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -730516,7 +731886,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -730607,15 +731977,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -730710,7 +732080,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -730807,7 +732177,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -730904,7 +732274,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -731001,7 +732371,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -731098,7 +732468,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -731189,15 +732559,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 0,
-        "outcome_scores": 1,
-        "total_points": 1,
+        "exact_scores": 1,
+        "outcome_scores": 0,
+        "total_points": 3,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-1",
-            "actual": "2-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "3-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -731292,7 +732662,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "0-3",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -731389,7 +732759,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -731480,15 +732850,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -731583,7 +732953,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -731674,15 +733044,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 0,
-        "outcome_scores": 1,
-        "total_points": 1,
+        "exact_scores": 1,
+        "outcome_scores": 0,
+        "total_points": 3,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-1",
-            "actual": "2-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "3-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -731777,7 +733147,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-2",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -731874,7 +733244,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "1-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -731965,15 +733335,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -732062,15 +733432,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -732165,7 +733535,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -732256,15 +733626,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 0,
-        "outcome_scores": 1,
-        "total_points": 1,
+        "exact_scores": 1,
+        "outcome_scores": 0,
+        "total_points": 3,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-1",
-            "actual": "2-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "3-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -732359,7 +733729,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "1-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -732456,7 +733826,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -732547,15 +733917,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -732650,7 +734020,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -732747,7 +734117,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -732844,7 +734214,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -732935,15 +734305,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -733038,7 +734408,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -733129,15 +734499,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -733226,15 +734596,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -733323,15 +734693,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -733420,15 +734790,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -733517,15 +734887,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -733614,15 +734984,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -733711,15 +735081,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -733808,15 +735178,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -733905,15 +735275,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -734002,15 +735372,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -734105,7 +735475,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "1-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -734196,15 +735566,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 0,
-        "outcome_scores": 1,
-        "total_points": 1,
+        "exact_scores": 1,
+        "outcome_scores": 0,
+        "total_points": 3,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-1",
-            "actual": "2-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "3-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -734293,15 +735663,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -734396,7 +735766,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -734487,15 +735857,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -734584,15 +735954,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 0,
-        "outcome_scores": 1,
-        "total_points": 1,
+        "exact_scores": 1,
+        "outcome_scores": 0,
+        "total_points": 3,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-1",
-            "actual": "2-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "3-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -734687,7 +736057,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -734778,15 +736148,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -734881,7 +736251,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false
@@ -734978,7 +736348,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "1-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -735075,7 +736445,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "1-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -735166,15 +736536,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 0,
-        "outcome_scores": 1,
-        "total_points": 1,
+        "exact_scores": 1,
+        "outcome_scores": 0,
+        "total_points": 3,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-1",
-            "actual": "2-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "3-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -735263,15 +736633,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 0,
-        "outcome_scores": 1,
-        "total_points": 1,
+        "exact_scores": 1,
+        "outcome_scores": 0,
+        "total_points": 3,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-1",
-            "actual": "2-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "3-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -735366,7 +736736,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "0-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -735457,15 +736827,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -735554,15 +736924,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 0,
-        "outcome_scores": 1,
-        "total_points": 1,
+        "exact_scores": 1,
+        "outcome_scores": 0,
+        "total_points": 3,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-1",
-            "actual": "2-0",
-            "points": 1,
-            "result": "Outcome",
+            "actual": "3-1",
+            "points": 3,
+            "result": "Exact",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -735651,15 +737021,15 @@
         "matches_found": 10,
         "valid_matches_count": 10,
         "late_matches_count": 0,
-        "exact_scores": 1,
-        "outcome_scores": 0,
-        "total_points": 3,
+        "exact_scores": 0,
+        "outcome_scores": 1,
+        "total_points": 1,
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "2-0",
-            "actual": "2-0",
-            "points": 3,
-            "result": "Exact",
+            "actual": "3-1",
+            "points": 1,
+            "result": "Outcome",
             "is_late": false
           },
           "Brighton & Hove Albion vs Manchester United": {
@@ -735754,7 +737124,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "1-1",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 0,
             "result": "Miss",
             "is_late": false
@@ -735851,7 +737221,7 @@
         "fixtures": {
           "Leeds United vs Everton": {
             "pred": "3-0",
-            "actual": "2-0",
+            "actual": "3-1",
             "points": 1,
             "result": "Outcome",
             "is_late": false

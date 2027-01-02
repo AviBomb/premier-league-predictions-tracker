@@ -24021,6 +24021,35 @@
     "admin_corrected": true
   },
   {
+    "id": "cand_gw19_Activegamer04_182",
+    "gameweek": 19,
+    "author": "@Active-gamer04",
+    "comment_id": "UgxSSNN2NEJjuEAyTnF4AaABAg",
+    "published_at": "2027-01-01T23:45:01Z",
+    "raw_line": "Bournmouth 1-4 Villa",
+    "full_comment": "I missed GW 18 bcuz my phone broke😢\nGW 19\nLeeds 2-1 Everton\nBrighton 4-2united \nSunderland 1-1 hull\nArsenal 3-1 Ipswich \nLiverpool 4-0 Coventry\nBrentford 1-2 palace\nForest 1-2 Fulham\nBournmouth 1-4 Villa\nChelsea 2-2 Newcastle \nMan City 3-3 spurs",
+    "other_predictions": {
+      "Leeds United vs Everton": "2 - 1",
+      "Brighton & Hove Albion vs Manchester United": "4 - 2",
+      "Sunderland vs Hull City": "1 - 1",
+      "Arsenal vs Ipswich Town": "3 - 1",
+      "Liverpool vs Coventry City": "4 - 0",
+      "Brentford vs Crystal Palace": "1 - 2",
+      "Nottingham Forest vs Fulham": "1 - 2",
+      "Chelsea vs Newcastle United": "2 - 2",
+      "Manchester City vs Tottenham Hotspur": "3 - 3"
+    },
+    "fixture_id": 182,
+    "home_team": "AFC Bournemouth",
+    "away_team": "Aston Villa",
+    "pred_home": 1,
+    "pred_away": 4,
+    "confidence": 100,
+    "detected_teams": "AFC Bournemouth vs Aston Villa",
+    "reason": "typo",
+    "status": "pending"
+  },
+  {
     "id": "cand_gw19_liamcassidy1834_182",
     "gameweek": 19,
     "author": "@liamcassidy1834",
